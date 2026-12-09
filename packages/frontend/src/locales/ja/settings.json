@@ -1,0 +1,183 @@
+{
+  "title": "設定",
+  "subtitle": "アカウントの設定と環境設定を管理します。",
+  "tabs": {
+    "profile": "プロフィール",
+    "billing": "サブスクリプション & 請求",
+    "referral": "友達を招待",
+    "ai": "AI設定",
+    "appearance": "外観",
+    "notifications": "通知"
+  },
+  "profile": {
+    "title": "プロフィール情報",
+    "name": "名前",
+    "email": "メール",
+    "changeAvatar": "アバターを変更",
+    "uploadProgress": "アップロード中",
+    "editName": "名前を編集",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "avatarChanged": "プロフィール写真が変更されました。",
+    "nameChanged": "名前が変更されました。",
+    "nameError": "名前の変更に失敗しました。",
+    "avatarError": "プロフィール写真のアップロードに失敗しました。",
+    "avatarTypeError": "画像ファイルのみアップロードできます。",
+    "avatarSizeError": "ファイルサイズは5MB以下にしてください。",
+    "password": {
+      "title": "パスワード変更",
+      "current": "現在のパスワード",
+      "currentPlaceholder": "現在のパスワードを入力",
+      "new": "新しいパスワード",
+      "newPlaceholder": "新しいパスワード（8文字以上）",
+      "confirm": "新しいパスワードの確認",
+      "confirmPlaceholder": "新しいパスワードを再入力",
+      "mismatch": "パスワードが一致しません",
+      "changed": "パスワードが変更されました。",
+      "error": "パスワードの変更に失敗しました。",
+      "incorrectCurrent": "現在のパスワードが正しくありません。",
+      "allRequired": "すべてのフィールドを入力してください。",
+      "minLength": "新しいパスワードは8文字以上にしてください。",
+      "submit": "パスワードを変更",
+      "showPassword": "パスワードを表示",
+      "hidePassword": "パスワードを非表示",
+      "confirmModal": {
+        "title": "パスワードを変更しますか？",
+        "description": "パスワードを変更すると、他のデバイスで再度ログインが必要になります。",
+        "confirm": "はい、変更します"
+      }
+    },
+    "security": {
+      "title": "セキュリティ",
+      "twoFactor": "二要素認証",
+      "twoFactorDesc": "アカウントのセキュリティを強化します",
+      "activate": "有効にする",
+      "enable": "2FA を有効化",
+      "disable": "2FA を無効化",
+      "enabled": "二要素認証が有効です",
+      "comingSoon": "近日公開 — 2FA 機能は今後のアップデートで提供されます。",
+      "scanQr": "認証アプリでこの QR コードをスキャンしてください",
+      "enterCode": "アプリの 6 桁コードを入力してください",
+      "verify": "確認",
+      "setupFailed": "2FA の設定に失敗しました",
+      "verifyFailed": "コードの確認に失敗しました。もう一度お試しください。",
+      "disableFailed": "2FA の無効化に失敗しました"
+    }
+  },
+  "referral": {
+    "title": "友達を招待",
+    "description": "友達を招待すると、あなたと友達の両方に50クレジットが付与されます",
+    "myLink": "マイ招待リンク",
+    "copy": "コピー",
+    "copied": "コピー済み",
+    "howItWorks": "積立方法",
+    "step1": "招待リンクを友達にシェアしてください",
+    "step2": "友達がワークスペース・チーム・キャンバスの招待を承諾すると",
+    "step3": "あなたと友達の両方が<bold>50クレジット</bold>を受け取れます！"
+  },
+  "appearance": {
+    "title": "外観",
+    "description": "D-Sket Canvas のデバイス上での表示方法をカスタマイズします。",
+    "light": "ライト",
+    "dark": "ダーク",
+    "system": "システム"
+  },
+  "notifications": {
+    "title": "通知",
+    "description": "受け取る通知の種類を選択します。",
+    "pushNotifications": "プッシュ通知",
+    "pushDescription": "キャンバスの更新やメンションに関する通知を受け取ります"
+  },
+  "language": {
+    "title": "言語と地域",
+    "description": "使用する言語と地域設定を指定します。",
+    "english": "英語",
+    "korean": "韓国語",
+    "japanese": "日本語",
+    "chinese": "中国語（簡体字）"
+  },
+  "speechLanguage": {
+    "title": "音声認識言語",
+    "description": "会議の音声認識に使用する言語を設定します。"
+  },
+  "privacy": {
+    "title": "プライバシーとセキュリティ",
+    "description": "プライバシーとセキュリティの設定を管理します。",
+    "twoFactor": "二要素認証",
+    "twoFactorDesc": "アカウントにセキュリティの追加レイヤーを設定します"
+  },
+  "aiPromptStrategy": {
+    "title": "AIプロンプト戦略",
+    "description": "AIモデルへのプロンプト送信方法を選択します。",
+    "summarize": {
+      "label": "要約して送信（デフォルト）",
+      "description": "長いプロンプトは自動的に要約されてから送信されます。クレジットを節約し、応答品質を向上させます。"
+    },
+    "raw": {
+      "label": "そのまま送信",
+      "description": "入力したプロンプトをそのままAIに送信します。詳細または精密なプロンプトを使用する場合に推奨します。"
+    }
+  },
+  "savedSuccess": "設定を保存しました！",
+  "saveChanges": "変更を保存",
+  "aiKeys": {
+    "title": "AI連携",
+    "description": "AI APIキーを登録すると、クレジットなしでAI機能をご利用いただけます。登録されたキーはAES-256-GCMで暗号化して保存されます。",
+    "badge": {
+      "connectedTitle": "APIキーが接続済みです — 無制限でご利用いただけます",
+      "connected": "マイキー接続済み",
+      "unlimited": "無制限",
+      "proLimitTitle": "Proプラン: 月50回まで無料",
+      "proLimit": "50回/月",
+      "upgradeTitle": "ProにアップグレードするかAPIキーを接続してください",
+      "upgradeRequired": "Proプランが必要です"
+    },
+    "providerSelect": "AIプロバイダーを選択",
+    "loading": "キー情報を読み込み中...",
+    "connected": "接続済み",
+    "keyRegistered": "APIキー登録済み",
+    "maskedLabel": "{{provider}} APIキー（マスク済み）",
+    "confirmDeleteLabel": "{{provider}} APIキーの削除を確認",
+    "deleteLabel": "{{provider}} APIキーを削除",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "delete": "削除",
+    "deleteWarning": "削除すると、このキーを使用したAI機能が停止します。続行するには確認を押してください。",
+    "inputLabel": "{{provider}} APIキーを入力",
+    "save": "保存",
+    "minLength": "APIキーは{{count}}文字以上で入力してください。",
+    "showKey": "APIキーを表示",
+    "hideKey": "APIキーを非表示",
+    "saved": "APIキーが安全に登録されました。",
+    "getKey": "{{provider}} APIキーを取得",
+    "error": {
+      "unauthorized": "認証に失敗しました。再度ログインしてください。",
+      "tooMany": "リクエストが多すぎます。しばらくしてから再試行してください。",
+      "invalid": "無効なAPIキー形式です。",
+      "conflict": "すでに登録済みのキーです。削除してから再登録してください。",
+      "network": "ネットワークエラーが発生しました。接続状態を確認してください。",
+      "unknown": "不明なエラーが発生しました。"
+    },
+    "disclaimer": "APIキーはAES-256-GCMで暗号化されサーバーに保存されます。各AIプロバイダーの利用規約に従い、AIダイアグラム生成目的でのみ使用されます。いつでも削除できます。",
+    "providers": {
+      "anthropic": {
+        "hint": "Claude APIキーを取得",
+        "oauthWarning": "Console APIキーのみ使用可能 (sk-ant-api...)。サブスクリプショントークンはサポートされていません。"
+      },
+      "openai": {
+        "hint": "OpenAI APIキーを取得"
+      },
+      "gemini": {
+        "hint": "Gemini APIキーを取得"
+      }
+    },
+    "defaultSettings": {
+      "title": "デフォルトAI設定",
+      "description": "AI生成パネルを開いたときに使用するデフォルトのプロバイダーとモデルを設定します。",
+      "provider": "デフォルトプロバイダー",
+      "model": "デフォルトモデル",
+      "save": "保存",
+      "saved": "デフォルト設定を保存しました。"
+    }
+  }
+}

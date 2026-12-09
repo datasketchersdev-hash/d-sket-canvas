@@ -1,0 +1,66 @@
+/* ── Markdown node prose styles ─────────────────────────────────────────────
+ * Used by MarkdownNode.tsx (ReactMarkdown view mode) and TipTapEditor.tsx
+ * ─────────────────────────────────────────────────────────────────────────── */
+
+.markdown-content h1 { font-size: 1.5em; font-weight: 700; margin: 0.5em 0 0.25em; }
+.markdown-content h2 { font-size: 1.25em; font-weight: 600; margin: 0.5em 0 0.25em; }
+.markdown-content h3 { font-size: 1.1em; font-weight: 600; margin: 0.4em 0 0.2em; }
+.markdown-content p { margin: 0.35em 0; }
+.markdown-content ul, .markdown-content ol { padding-left: 1.5em; margin: 0.35em 0; }
+.markdown-content ul { list-style-type: disc; }
+.markdown-content ol { list-style-type: decimal; }
+.markdown-content li { margin: 0.15em 0; }
+.markdown-content code { background: rgba(0,0,0,0.06); padding: 0.15em 0.3em; border-radius: 3px; font-size: 0.9em; }
+.markdown-content pre { background: rgba(0,0,0,0.06); padding: 0.75em; border-radius: 6px; overflow-x: auto; margin: 0.5em 0; }
+.markdown-content pre code { background: none; padding: 0; }
+.markdown-content blockquote { border-left: 3px solid rgba(0,0,0,0.2); padding-left: 0.75em; margin: 0.5em 0; color: rgba(0,0,0,0.6); }
+.markdown-content table { border-collapse: collapse; width: 100%; margin: 0.5em 0; }
+.markdown-content th, .markdown-content td { border: 1px solid rgba(0,0,0,0.15); padding: 0.35em 0.6em; text-align: left; }
+.markdown-content th { font-weight: 600; background: rgba(0,0,0,0.04); }
+.markdown-content a { color: #3b82f6; text-decoration: underline; }
+.markdown-content hr { border: none; border-top: 1px solid rgba(0,0,0,0.15); margin: 0.75em 0; }
+.markdown-content input[type="checkbox"] { margin-right: 0.4em; }
+
+/* Task-list items: remove default bullet */
+.markdown-content li.task-list-item { list-style: none; margin-left: -1.25em; }
+
+/* Dark mode overrides */
+.dark .markdown-content code { background: rgba(255,255,255,0.1); }
+.dark .markdown-content pre { background: rgba(255,255,255,0.1); }
+.dark .markdown-content blockquote { border-left-color: rgba(255,255,255,0.3); color: rgba(255,255,255,0.7); }
+.dark .markdown-content th, .dark .markdown-content td { border-color: rgba(255,255,255,0.15); }
+.dark .markdown-content th { background: rgba(255,255,255,0.06); }
+.dark .markdown-content a { color: #58a6ff; }
+.dark .markdown-content hr { border-top-color: rgba(255,255,255,0.15); }
+
+/* ── Mermaid diagrams (#949) ─────────────────────────────────────────────── */
+.markdown-content .mermaid-diagram svg { max-width: 100%; height: auto; }
+.dark .markdown-content .mermaid-diagram { background: #1e1e2e; }
+
+/* ── KaTeX math (#949) ───────────────────────────────────────────────────── */
+.markdown-content .katex-display-wrapper { font-size: 1.05em; }
+.markdown-content .katex { font-size: 1em; }
+/* Override KaTeX default display margin that clashes with prose flow */
+.markdown-content .katex-display { margin: 0; overflow-x: auto; overflow-y: hidden; }
+
+/* ── highlight.js — GitHub-like theme (light) ───────────────────────────── */
+.markdown-content .hljs { display: block; overflow-x: auto; padding: 0.75em 1em; border-radius: 6px; background: #f6f8fa; color: #24292e; font-size: 0.85em; line-height: 1.5; }
+.markdown-content .hljs-comment, .markdown-content .hljs-quote { color: #6a737d; font-style: italic; }
+.markdown-content .hljs-keyword, .markdown-content .hljs-selector-tag, .markdown-content .hljs-addition { color: #d73a49; }
+.markdown-content .hljs-number, .markdown-content .hljs-string, .markdown-content .hljs-meta .hljs-meta-string, .markdown-content .hljs-literal, .markdown-content .hljs-doctag, .markdown-content .hljs-regexp { color: #032f62; }
+.markdown-content .hljs-title, .markdown-content .hljs-section, .markdown-content .hljs-name, .markdown-content .hljs-selector-id, .markdown-content .hljs-selector-class { color: #6f42c1; font-weight: 600; }
+.markdown-content .hljs-attribute, .markdown-content .hljs-attr, .markdown-content .hljs-variable, .markdown-content .hljs-template-variable, .markdown-content .hljs-class .hljs-title, .markdown-content .hljs-type { color: #005cc5; }
+.markdown-content .hljs-symbol, .markdown-content .hljs-bullet, .markdown-content .hljs-subst, .markdown-content .hljs-meta, .markdown-content .hljs-meta .hljs-keyword, .markdown-content .hljs-selector-attr, .markdown-content .hljs-selector-pseudo, .markdown-content .hljs-link { color: #e36209; }
+.markdown-content .hljs-built_in, .markdown-content .hljs-deletion { color: #005cc5; }
+.markdown-content .hljs-emphasis { font-style: italic; }
+.markdown-content .hljs-strong { font-weight: 700; }
+
+/* ── highlight.js — dark theme ──────────────────────────────────────────── */
+.dark .markdown-content .hljs { background: #161b22; color: #e6edf3; }
+.dark .markdown-content .hljs-comment, .dark .markdown-content .hljs-quote { color: #8b949e; }
+.dark .markdown-content .hljs-keyword, .dark .markdown-content .hljs-selector-tag, .dark .markdown-content .hljs-addition { color: #ff7b72; }
+.dark .markdown-content .hljs-number, .dark .markdown-content .hljs-string, .dark .markdown-content .hljs-meta .hljs-meta-string, .dark .markdown-content .hljs-literal, .dark .markdown-content .hljs-doctag, .dark .markdown-content .hljs-regexp { color: #a5d6ff; }
+.dark .markdown-content .hljs-title, .dark .markdown-content .hljs-section, .dark .markdown-content .hljs-name, .dark .markdown-content .hljs-selector-id, .dark .markdown-content .hljs-selector-class { color: #d2a8ff; font-weight: 600; }
+.dark .markdown-content .hljs-attribute, .dark .markdown-content .hljs-attr, .dark .markdown-content .hljs-variable, .dark .markdown-content .hljs-template-variable, .dark .markdown-content .hljs-class .hljs-title, .dark .markdown-content .hljs-type { color: #79c0ff; }
+.dark .markdown-content .hljs-symbol, .dark .markdown-content .hljs-bullet, .dark .markdown-content .hljs-subst, .dark .markdown-content .hljs-meta, .dark .markdown-content .hljs-meta .hljs-keyword, .dark .markdown-content .hljs-selector-attr, .dark .markdown-content .hljs-selector-pseudo, .dark .markdown-content .hljs-link { color: #ffa657; }
+.dark .markdown-content .hljs-built_in, .dark .markdown-content .hljs-deletion { color: #79c0ff; }

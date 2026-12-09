@@ -1,0 +1,90 @@
+# D-Sket Canvas - Backend Dockerfile
+# NestJS + TypeScript (Monorepo, pnpm)
+
+# =============================================================================
+# Stage 1: Dependencies
+# =============================================================================
+FROM node:24-alpine AS deps
+
+WORKDIR /app
+
+# Install dependencies for native modules (bcrypt, sharp, etc.)
+RUN apk add --no-cache libc6-compat python3 make g++
+
+# Enable pnpm via corepack
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+
+# Copy root workspace manifests
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+
+# Copy all workspace package.json files (pnpm install needs them all)
+COPY packages/backend/package.json ./packages/backend/
+
+# Install all dependencies
+RUN pnpm install --frozen-lockfile --filter @d-sket/canvas-backend...
+
+# =============================================================================
+# Stage 2: Builder
+# =============================================================================
+FROM node:24-alpine AS builder
+
+WORKDIR /app
+
+# Install build dependencies
+RUN apk add --no-cache python3 make g++
+
+# Enable pnpm via corepack
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+
+# Copy dependencies from deps stage
+COPY --from=deps /app/node_modules ./node_modules
+COPY --from=deps /app/packages/backend/node_modules ./packages/backend/node_modules
+
+# Copy source code
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+COPY packages/backend ./packages/backend
+
+# Build the backend application
+RUN pnpm --filter @d-sket/canvas-backend build
+
+# =============================================================================
+# Stage 3: Production Runner
+# =============================================================================
+FROM node:24-alpine AS runner
+
+WORKDIR /app
+
+ENV NODE_ENV=production
+
+# Install runtime dependencies only
+RUN apk add --no-cache dumb-init wget ffmpeg
+
+# Create non-root user for security
+RUN addgroup --system --gid 1001 nodejs && \
+    adduser --system --uid 1001 nestjs
+
+# Copy built application and preserve the pnpm workspace layout.
+#
+# Runtime code is executed from the backend package directory so package-local
+# pnpm symlinks such as packages/backend/node_modules/@sentry/nestjs resolve
+# correctly against the copied root /app/node_modules/.pnpm store.
+COPY --from=builder --chown=nestjs:nodejs /app/node_modules ./node_modules
+COPY --from=builder --chown=nestjs:nodejs /app/packages/backend/node_modules ./packages/backend/node_modules
+COPY --from=builder --chown=nestjs:nodejs /app/packages/backend/dist ./packages/backend/dist
+COPY --from=builder --chown=nestjs:nodejs /app/packages/backend/package.json ./packages/backend/package.json
+
+WORKDIR /app/packages/backend
+
+USER nestjs
+
+EXPOSE 3000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 \
+    CMD wget --no-verbose --tries=1 --spider http://localhost:3000/api/v1/health/live || exit 1
+
+# Use dumb-init to handle PID 1 and signal handling
+ENTRYPOINT ["dumb-init", "--"]
+
+# Start the application
+CMD ["node", "dist/main.js"]

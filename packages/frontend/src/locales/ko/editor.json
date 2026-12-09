@@ -1,0 +1,166 @@
+{
+  "canvasGeneratedSuccess": "캔버스가 성공적으로 생성되었습니다!",
+  "loading": "캔버스 로딩 중...",
+  "failedToLoad": "캔버스를 불러오는데 실패했습니다",
+  "goBackHome": "홈으로 돌아가기",
+  "canvasCrashed": "캔버스에 오류가 발생했습니다",
+  "tryAgain": "다시 시도",
+  "goHome": "홈으로",
+  "undone": "실행 취소: {{description}}",
+  "redone": "다시 실행: {{description}}",
+  "itemsDeleted": "{{count}}개 항목 삭제됨",
+  "undo": "실행 취소",
+  "restoringVersion": "버전 복원 중...",
+  "history": {
+    "title": "히스토리",
+    "refresh": "히스토리 새로고침",
+    "close": "히스토리 닫기",
+    "searchPlaceholder": "히스토리 검색...",
+    "filters": "필터",
+    "clearAll": "전체 해제",
+    "filterByUser": "사용자별 필터",
+    "allUsers": "전체 사용자",
+    "filterByType": "유형별 필터",
+    "noHistory": "히스토리가 없습니다",
+    "startEditing": "편집을 시작하면 변경사항이 여기에 표시됩니다",
+    "noMatchingEntries": "필터와 일치하는 항목이 없습니다",
+    "loadingHistory": "히스토리 로딩 중...",
+    "loadMore": "더 보기",
+    "entries": "{{count}}개 항목",
+    "currentVersion": "현재: v{{version}}",
+    "changes_one": "{{count}}개 변경",
+    "changes_other": "{{count}}개 변경",
+    "loadError": "히스토리 로드 실패",
+    "retry": "재시도",
+    "today": "오늘",
+    "yesterday": "어제",
+    "clearFilters": "필터 초기화",
+    "active": "활성"
+  },
+  "comment": {
+    "panelTitle": "댓글",
+    "placeholder": "댓글을 입력하세요...",
+    "send": "전송",
+    "reply": "답글",
+    "edit": "수정",
+    "delete": "삭제",
+    "resolve": "해결",
+    "unresolve": "미해결",
+    "show": "댓글 보기",
+    "hide": "댓글 숨기기"
+  },
+  "export": {
+    "title": "내보내기",
+    "import": "가져오기"
+  },
+  "ai": {
+    "title": "AI 생성",
+    "diagramType": "다이어그램 유형",
+    "describe": "설명",
+    "describePlaceholder": "생성하고 싶은 다이어그램을 설명해주세요...",
+    "generate": "생성",
+    "promptTooShort": "프롬프트는 최소 {{count}}자 이상이어야 합니다",
+    "promptTooLong": "프롬프트가 최대 길이 {{count}}자를 초과했습니다",
+    "availableCredits": "사용 가능한 크레딧",
+    "getMoreCredits": "크레딧 충전",
+    "estimatedCost": "예상 비용:",
+    "credits": "크레딧",
+    "balance": "잔액:",
+    "creditBreakdown": "크레딧 내역",
+    "subscription": "구독:",
+    "purchased": "구매:",
+    "bonus": "보너스:",
+    "expiringSoon": "곧 만료:",
+    "lowCreditWarning": "크레딧이 부족합니다. 충전을 고려해 주세요.",
+    "criticalCreditWarning": "크레딧이 거의 소진되었습니다! 계속 생성하려면 충전해 주세요.",
+    "noTemplates": "선택한 유형에 대한 템플릿이 없습니다"
+  },
+  "autoSave": {
+    "blocked": "반복 실패로 자동 저장이 비활성화되었습니다. 변경사항을 잃지 않으려면 직접 저장하세요.",
+    "saveNow": "지금 저장"
+  },
+  "guest": {
+    "bannerTitle": "체험 모드",
+    "bannerMessage": "편집 내용은 이 브라우저에 저장됩니다. 워크스페이스 저장, 공유, AI, 회의는 로그인 후 사용할 수 있습니다.",
+    "signIn": "로그인",
+    "continueEditing": "계속 편집",
+    "gateTitle": "{{action}} 기능은 로그인이 필요합니다",
+    "gateMessage": "체험 모드에서는 로컬 캔버스 편집만 지원합니다. 로그인하는 동안 현재 작업은 이 브라우저에 유지됩니다.",
+    "claimTitle": "체험 캔버스를 저장할까요?",
+    "claimMessage": "이 브라우저에 체험 모드 작업이 남아 있습니다. 워크스페이스에 저장하면 다른 기기에서도 계속 편집할 수 있습니다.",
+    "claimSummary": "{{name}} · 노드 {{count}}개",
+    "saveToWorkspace": "워크스페이스에 저장",
+    "later": "나중에",
+    "discard": "삭제",
+    "claimSuccess": "체험 캔버스를 워크스페이스에 저장했습니다.",
+    "claimError": "체험 캔버스 저장 실패",
+    "nodeLimitTitle": "체험 모드 노드 한도에 도달했습니다",
+    "nodeLimitMessage": "노드 {{count}}개 이상 만들려면 로그인해 주세요.",
+    "actions": {
+      "ai": "AI",
+      "history": "히스토리",
+      "meeting": "회의",
+      "share": "공유",
+      "save": "워크스페이스 저장"
+    }
+  },
+  "minimap": {
+    "show": "미니맵 보기",
+    "hide": "미니맵 숨기기"
+  },
+  "grid": {
+    "show": "그리드 보기",
+    "hide": "그리드 숨기기"
+  },
+  "connection": {
+    "tapToConnect": "연결할 노드를 탭하세요"
+  },
+  "selection": {
+    "nodesSelected_one": "노드 {{count}}개 선택됨",
+    "nodesSelected_other": "노드 {{count}}개 선택됨"
+  },
+  "importPosition": {
+    "title": "캔버스에서 위치를 선택하세요",
+    "hint": "클릭하여 노드 배치 위치 지정",
+    "cancel": "취소"
+  },
+  "upload": {
+    "dropHere": "이미지를 여기에 놓으세요",
+    "supportedFormats": "지원 형식: PNG, JPG, GIF, WebP, SVG",
+    "uploading": "{{total}}개 중 {{current}}번째 파일 업로드 중...",
+    "complete": "{{total}}개 파일 업로드 완료",
+    "error": "업로드 실패: {{message}}"
+  },
+  "conflict": {
+    "types": {
+      "content": "내용 충돌",
+      "position": "위치 충돌",
+      "delete": "삭제 충돌",
+      "edit": "편집 충돌"
+    },
+    "descriptions": {
+      "content": "같은 요소의 내용을 동시에 수정했습니다. 어떤 변경 사항을 적용할지 선택해 주세요.",
+      "position": "같은 노드를 동시에 이동했습니다. 최종 위치를 선택해 주세요.",
+      "delete": "다른 사용자가 삭제한 요소를 수정하려 했습니다. 어떻게 처리할지 선택해 주세요.",
+      "default": "다른 사용자와 동시에 편집이 발생했습니다."
+    },
+    "keepMine": "내 변경 유지",
+    "useServer": "서버 버전 사용",
+    "tryMerge": "병합 시도",
+    "recommended": "권장",
+    "mergeHint": "두 변경 사항의 필드가 겹치지 않아 자동으로 병합할 수 있습니다.",
+    "mergePreview": "병합 결과 미리보기",
+    "cancel": "취소",
+    "apply": "적용",
+    "close": "닫기"
+  },
+  "ws": {
+    "disconnected": {
+      "title": "실시간 연결이 끊겼습니다",
+      "message": "협업이 일시 중단됩니다. 재연결을 시도하고 있습니다. 나가기 전에 저장 상태를 확인해 주세요."
+    },
+    "reconnected": {
+      "title": "실시간 연결이 복구되었습니다"
+    }
+  }
+}

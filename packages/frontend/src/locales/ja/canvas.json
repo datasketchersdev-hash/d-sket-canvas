@@ -1,0 +1,618 @@
+{
+  "saveRecovery": {
+  "title": "保存の競合",
+  "preserved": "両方のバージョンをこのブラウザに保存しました。適用する変更を選択するか、両方をダウンロードしてください。",
+  "memoryOnly": "両方のバージョンはメモリにあります。離れる前にダウンロードしてください。",
+  "mine": "自分のバージョン",
+  "server": "サーバーのバージョン",
+  "download": "両方をダウンロード",
+  "useServer": "サーバーを使用",
+  "reapply": "変更を再適用",
+  "revoked": "アクセス取消 — 下書きは保存済み"
+},
+  "cardMenu": {
+    "open": "開く",
+    "openInNewTab": "新しいタブで開く",
+    "rename": "名前を変更",
+    "duplicate": "複製",
+    "moveToFolder": "フォルダへ移動",
+    "share": "共有",
+    "export": "エクスポート",
+    "delete": "削除",
+    "canvasOptions": "キャンバスオプション"
+  },
+  "rename": {
+    "title": "キャンバス名を変更",
+    "description": "このキャンバスの新しい名前を入力してください。",
+    "label": "キャンバス名",
+    "placeholder": "キャンバス名を入力",
+    "submit": "変更"
+  },
+  "delete": {
+    "title": "キャンバスを削除",
+    "description": "「{{name}}」を削除してよろしいですか？この操作は元に戻せません。",
+    "confirm": "削除"
+  },
+  "settings": {
+    "title": "キャンバス設定",
+    "description": "キャンバスの設定を変更します",
+    "close": "閉じる",
+    "cancel": "キャンセル",
+    "canvasName": "キャンバス名",
+    "canvasNamePlaceholder": "キャンバス名を入力",
+    "minimap": {
+      "title": "ミニマップ",
+      "showMinimap": "ミニマップを表示",
+      "showMinimapDesc": "ミニマップ概要パネルを表示します"
+    },
+    "grid": {
+      "title": "グリッド設定",
+      "showGrid": "グリッドを表示",
+      "showGridDesc": "キャンバス上にグリッド線を表示します",
+      "snapToGrid": "グリッドにスナップ",
+      "snapToGridDesc": "移動時にノードをグリッドに合わせます",
+      "gridSize": "グリッドサイズ"
+    },
+    "saveChanges": "変更を保存"
+  },
+  "commandPalette": {
+    "placeholder": "コマンドを検索...",
+    "empty": "結果が見つかりません",
+    "recentlyUsed": "最近使用したもの",
+    "recentAutoSave": "最近のコマンドを自動保存",
+    "navigate": "ナビゲート",
+    "execute": "実行",
+    "ariaLabel": "コマンドパレット",
+    "categories": {
+      "addNode": "ノードを追加",
+      "ai": "AI",
+      "file": "ファイル",
+      "tool": "ツール",
+      "canvas": "キャンバス"
+    },
+    "actions": {
+      "aiGenerate": "AIダイアグラムを生成",
+      "export": "エクスポート",
+      "import": "インポート",
+      "save": "保存",
+      "settings": "設定",
+      "share": "共有",
+      "history": "履歴",
+      "templates": "テンプレート",
+      "newCanvas": "新しいキャンバス",
+      "goHome": "ホームへ",
+      "fitView": "全体表示",
+      "toggleGrid": "グリッド切替",
+      "toggleComment": "コメント切替",
+      "undo": "元に戻す",
+      "redo": "やり直す"
+    },
+    "nodes": {
+      "text": "テキストノードを追加",
+      "sticky": "付箋を追加",
+      "file": "ファイルノードを追加",
+      "link": "リンクノードを追加",
+      "group": "グループノードを追加",
+      "embed": "埋め込みノードを追加",
+      "markdown": "Markdownノードを追加",
+      "erdEntity": "ERDエンティティを追加",
+      "flowchartDecision": "フローチャート条件分岐を追加",
+      "flowchartStart": "フローチャート開始を追加",
+      "flowchartEnd": "フローチャート終了を追加",
+      "flowchartProcess": "フローチャートプロセスを追加",
+      "mindmapRoot": "マインドマップルートを追加",
+      "mindmapBranch": "マインドマップブランチを追加",
+      "mindmapLeaf": "マインドマップリーフを追加",
+      "sequenceParticipant": "シーケンス参加者を追加",
+      "orgProfile": "組織図プロフィールを追加",
+      "timelineEvent": "タイムラインイベントを追加",
+      "timelineMilestone": "タイムラインマイルストーンを追加"
+    }
+  },
+  "nodeSearch": {
+    "placeholder": "ノードを検索... (Enter: 次へ, Shift+Enter: 前へ)",
+    "ariaLabel": "ノード検索",
+    "inputAriaLabel": "検索ワードを入力",
+    "prevResult": "前の結果",
+    "nextResult": "次の結果",
+    "close": "検索を閉じる",
+    "noResults": "0",
+    "noResultsHint": "検索結果が見つかりません。別のキーワードをお試しください。"
+  },
+  "contextMenu": {
+    "ariaLabel": "ノードメニュー",
+    "copy": "コピー",
+    "duplicate": "複製",
+    "convertType": "タイプ変換",
+    "changeColor": "色を変更",
+    "aiAnalyze": "AIで分析",
+    "delete": "削除",
+    "convertSubMenu": {
+      "backLabel": "タイプ変換"
+    }
+  },
+  "toolbar": {
+    "backToHome": "ホームに戻る",
+    "save": "保存",
+    "saving": "保存中...",
+    "savedJustNow": "たった今保存しました",
+    "savedMinutesAgo": "{{count}}分前に保存",
+    "savedAt": "{{time}}に保存",
+    "notSavedYet": "未保存",
+    "connected": "接続中",
+    "disconnected": "切断",
+    "aiGenerate": "AI生成",
+    "importCanvas": "キャンバスをインポート",
+    "exportCanvas": "キャンバスをエクスポート",
+    "viewHistory": "履歴を表示 (Ctrl+H)",
+    "hideGrid": "グリッドを非表示",
+    "showGrid": "グリッドを表示",
+    "hideComments": "コメントを非表示",
+    "showComments": "コメントを表示",
+    "voiceEnhancement": {
+      "label": "音声強化",
+      "connected": "接続済み",
+      "connecting": "接続中",
+      "reconnecting": "再接続中",
+      "disconnected": "切断"
+    }
+  },
+  "share": {
+    "title": "「{{name}}」を共有",
+    "description": "このキャンバスで共同作業するメンバーやチームを招待します",
+    "tabs": {
+      "people": "メンバー",
+      "link": "リンク",
+      "teams": "チーム",
+      "embed": "埋め込み"
+    },
+    "embed": {
+      "noLinks": "共有リンクがありません",
+      "noLinksDesc": "埋め込みコードを取得するには、まず共有リンクを作成してください",
+      "selectLink": "埋め込むリンクを選択",
+      "embedUrl": "埋め込みURL",
+      "iframeCode": "iframeコード",
+      "copy": "コピー",
+      "copied": "コピーしました！",
+      "hint": "このコードをウェブサイトやブログに貼り付けてキャンバスを埋め込みます。"
+    },
+    "createLink": "共有リンクを作成",
+    "createLinkDesc": "リンクがあれば誰でもアクセスできます",
+    "createLinkButton": "リンクを作成",
+    "noShareLinks": "共有リンクはまだありません",
+    "noShareLinksDesc": "リンクを作成してこのキャンバスを共有しましょう",
+    "noPermissions": "アクセス権を持つユーザーがいません。メンバーを招待して共同作業を始めましょう。",
+    "noTeamPermissions": "アクセス権を持つチームがありません。チームにアクセス権を付与して共同作業を始めましょう。",
+    "removeAccess": "アクセス権を削除",
+    "downloadHtml": "HTMLダウンロード"
+  },
+  "collaboration": {
+    "nodesSelected": "{{count}}個のノードを選択中",
+    "selectPosition": "キャンバス上の配置位置を選択してください",
+    "clickToPlace": "クリックしてノードの配置位置を指定",
+    "onlyYou": "自分だけ",
+    "collaboratorsTitle": "コラボレーター ({{count}})",
+    "moreCollaborators": "他{{count}}人"
+  },
+  "error": {
+    "failedToCreate": "キャンバスの作成に失敗しました",
+    "failedToLoad": "キャンバスの読み込みに失敗しました",
+    "failedToRename": "キャンバス名の変更に失敗しました",
+    "failedToDuplicate": "キャンバスの複製に失敗しました",
+    "failedToDelete": "キャンバスの削除に失敗しました",
+    "loadTimeout": "キャンバスの読み込みがタイムアウトしました。もう一度お試しください。"
+  },
+  "upload": {
+    "dropImagesHere": "ここに画像をドロップ",
+    "supportedFormats": "対応形式: PNG、JPG、GIF、WebP、SVG",
+    "uploading": "画像をアップロード中...",
+    "onlyImages": "画像ファイルのみ対応しています"
+  },
+  "generation": {
+    "success": "キャンバスの生成が完了しました！",
+    "generatingCanvas": "キャンバスを生成中",
+    "initializing": "初期化中...",
+    "cancelGeneration": "生成をキャンセル",
+    "cancelling": "キャンセル中...",
+    "generationFailed": "生成に失敗しました",
+    "generationComplete": "生成完了",
+    "createdNodesAndEdges": "{{nodeCount}}個のノードと{{edgeCount}}個のエッジを作成しました",
+    "nodesCreated": "{{count}}個のノードを作成",
+    "edgesCreated": "{{count}}個のエッジを作成",
+    "latestNodes": "最新のノード",
+    "generating": "生成中..."
+  },
+  "templates": {
+    "createNew": "新しいキャンバス",
+    "createNewDesc": "テンプレートを選択するか、空白のキャンバスから始めましょう",
+    "close": "閉じる",
+    "blankCanvas": "空白のキャンバス",
+    "blankCanvasDesc": "自由にゼロから始める",
+    "orSelectTemplate": "またはテンプレートを選択",
+    "proRequired": "Proプランが必要です",
+    "proOnlyTemplate": "Pro限定テンプレート",
+    "proOnlyDesc": "{{name}}はProプラン以上でご利用いただけます。",
+    "upgradeButton": "Proにアップグレード",
+    "viewFreeTemplates": "無料テンプレートを見る",
+    "use": "使用",
+    "loadError": "テンプレートの読み込みに失敗しました。接続を確認してもう一度お試しください。",
+    "retry": "再試行"
+  },
+  "edge": {
+    "solid": "実線",
+    "dotted": "点線",
+    "dashed": "破線",
+    "noDirection": "方向なし（─）",
+    "singleDirection": "一方向（→）",
+    "bothDirections": "双方向（↔）",
+    "thin": "細い（1px）",
+    "medium": "普通（2px）",
+    "thick": "太い（4px）",
+    "addLabel": "ラベルを追加",
+    "deleteEdge": "エッジを削除",
+    "bezier": "曲線",
+    "straight": "直線",
+    "smoothstep": "スムーズステップ",
+    "step": "ステップ"
+  },
+  "mobileToolbar": {
+    "ariaLabel": "モバイルツールバー",
+    "undo": "元に戻す",
+    "redo": "やり直す",
+    "hand": "手のひら",
+    "select": "選択",
+    "fitView": "全体表示"
+  },
+  "mobileUtilityBar": {
+    "toggleGrid": "グリッド切替",
+    "hideGrid": "グリッドを隠す",
+    "showGrid": "グリッドを表示",
+    "fitView": "全体表示",
+    "search": "コマンド検索",
+    "toggleComments": "コメント切替",
+    "hideComments": "コメントを隠す",
+    "showComments": "コメントを表示",
+    "share": "共有",
+    "mic": "会議を開始",
+    "micActive": "会議中",
+    "micDisabled": "会議中はマイク無効",
+    "openMeetingPanel": "会議パネルを開く",
+    "collapseMeetingPanel": "会議パネルを折りたたむ",
+    "more": "その他",
+    "import": "インポート",
+    "export": "エクスポート",
+    "settings": "キャンバス設定"
+  },
+  "floatingToolbar": {
+    "lassoActive": "なげなわ選択モード（有効）— タップして無効化",
+    "lassoInactive": "なげなわ選択モード — タップして有効化",
+    "undo": "元に戻す (Ctrl+Z)",
+    "redo": "やり直す (Ctrl+Shift+Z)",
+    "fitView": "画面に合わせる"
+  },
+  "nodePalette": {
+    "ariaLabel": "ノードパレット",
+    "collapse": "折りたたむ",
+    "expand": "展開する",
+    "collapsePalette": "パレットを折りたたむ",
+    "expandPalette": "パレットを展開する",
+    "dragToAdd": "ドラッグして追加",
+    "addNode": "{{label}}ノードを追加",
+    "addNodeShortcut": "{{label}}ノードを追加（{{shortcut}}）",
+    "selectMode": "ダイアグラムモードを選択",
+    "aiGenerateHint": "AIでダイアグラムを生成",
+    "modes": {
+      "free": "フリー",
+      "flowchart": "フローチャート",
+      "mindmap": "マインドマップ",
+      "erd": "ERD",
+      "sequence": "シーケンス",
+      "orgchart": "組織図",
+      "timeline": "タイムライン"
+    },
+    "sections": {
+      "basic": "基本",
+      "flowchart": "フローチャート",
+      "mindmap": "マインドマップ",
+      "erd": "ERD",
+      "sequence": "シーケンス",
+      "orgChart": "組織図",
+      "timeline": "タイムライン"
+    },
+    "types": {
+      "text": {
+        "label": "テキスト",
+        "description": "テキストメモを追加"
+      },
+      "file": {
+        "label": "ファイル",
+        "description": "画像またはファイルを追加"
+      },
+      "link": {
+        "label": "リンク",
+        "description": "URLリンクを追加"
+      },
+      "group": {
+        "label": "グループ",
+        "description": "ノードをグループ化"
+      },
+      "sticky": {
+        "label": "付箋",
+        "description": "付箋を追加"
+      },
+      "embed": {
+        "label": "YouTube",
+        "description": "YouTube動画を埋め込む"
+      },
+      "markdown": {
+        "label": "Markdown",
+        "description": "Markdownドキュメントを追加"
+      },
+      "flowchart-start": {
+        "label": "開始",
+        "description": "フローチャート開始ノード"
+      },
+      "flowchart-end": {
+        "label": "終了",
+        "description": "フローチャート終了ノード"
+      },
+      "flowchart-decision": {
+        "label": "条件",
+        "description": "条件分岐"
+      },
+      "flowchart-process": {
+        "label": "プロセス",
+        "description": "処理ステップ"
+      },
+      "mindmap-root": {
+        "label": "ルート",
+        "description": "中心テーマ"
+      },
+      "mindmap-branch": {
+        "label": "ブランチ",
+        "description": "サブテーマ"
+      },
+      "mindmap-leaf": {
+        "label": "リーフ",
+        "description": "末端テーマ"
+      },
+      "erd-entity": {
+        "label": "エンティティ",
+        "description": "データベースエンティティ"
+      },
+      "sequence-participant": {
+        "label": "参加者",
+        "description": "シーケンス参加者"
+      },
+      "org-profile": {
+        "label": "プロフィール",
+        "description": "組織図プロフィール"
+      },
+      "timeline-event": {
+        "label": "イベント",
+        "description": "タイムラインイベント"
+      },
+      "timeline-milestone": {
+        "label": "マイルストーン",
+        "description": "タイムラインマイルストーン"
+      }
+    }
+  },
+  "gestureOnboarding": {
+    "ariaLabel": "ジェスチャー操作ガイド",
+    "title": "ジェスチャーガイド",
+    "subtitle": "D-Sket Canvas タッチ操作",
+    "move": {
+      "label": "移動",
+      "description": "ノードをタップして選択、空白部分をスワイプしてパン"
+    },
+    "dragNode": {
+      "label": "ノードを移動",
+      "description": "長押しした後にドラッグしてノードを移動"
+    },
+    "zoom": {
+      "label": "ズーム",
+      "description": "2本指でピンチしてズームイン・アウト"
+    },
+    "dismiss": "了解"
+  },
+  "onboarding": {
+    "steps": {
+      "addNode": {
+        "title": "ノードを追加",
+        "description": "パレットからドラッグするか、キャンバスをダブルクリックしてノードを追加します。テキスト、画像、リンクなど様々なノードが使えます。"
+      },
+      "aiGenerate": {
+        "title": "AIでダイアグラム生成",
+        "description": "AI Generateボタンでプロンプトを入力するだけで、AIが自動的にダイアグラムを生成します。マインドマップ、フローチャート、ERDなどを作成してみましょう！"
+      },
+      "meeting": {
+        "title": "リアルタイム会議機能",
+        "description": "会議ボタンを押すと、音声認識で会議内容をリアルタイムでダイアグラムに変換します。話者識別とAI要約にも対応しています。"
+      },
+      "share": {
+        "title": "チームと共有",
+        "description": "共有ボタンでチームメンバーを招待し、リアルタイムで一緒に編集しましょう。カーソル位置と選択状態がリアルタイムで同期されます。"
+      }
+    },
+    "complete": {
+      "title": "チュートリアル完了！",
+      "description": "D-SKET Canvasのすべての機能を自由に使ってみましょう。"
+    },
+    "skip": "スキップ",
+    "next": "次へ",
+    "start": "始めましょう！"
+  },
+  "meetingDialog": {
+    "cancel": "キャンセル",
+    "start": "会議を開始",
+    "insufficientCredits": "クレジットが不足しています。AI要約には{{required}}クレジットが必要ですが、現在{{balance}}クレジットです。"
+  },
+  "shareLink": {
+    "expired": "期限切れ",
+    "expires": "{{date}} 有効期限",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "twitterText": "D-Sket Canvasでこのキャンバスを確認してください！",
+    "twitterTextWithName": "\"{{name}}\" — D-Sket Canvasで確認",
+    "kakaoDesc": "D-Sketで作ったキャンバスを見てください！",
+    "passwordProtected": "パスワード保護",
+    "uses": "{{count}}{{max}} 使用",
+    "active": "アクティブ",
+    "inactive": "非アクティブ",
+    "deleteLink": "リンクを削除"
+  },
+  "connection": {
+    "connected": {
+      "label": "接続済み",
+      "description": "リアルタイム同期が有効です"
+    },
+    "connecting": {
+      "label": "接続中",
+      "description": "接続を確立しています..."
+    },
+    "reconnecting": {
+      "label": "再接続中",
+      "description": "接続が切断されました。再接続しています..."
+    },
+    "disconnected": {
+      "label": "切断済み",
+      "description": "サーバーに接続されていません"
+    },
+    "reconnectAttempt": "{{max}}回中{{current}}回目の試行",
+    "pendingSync": "{{count}}件の変更が同期待ちです"
+  },
+  "import": {
+    "importing": "データをインポート中..."
+  },
+  "meeting": {
+    "transcript": {
+      "waiting": "音声認識の待機中..."
+    }
+  },
+  "comment": {
+    "loading": "コメントを読み込み中...",
+    "empty": {
+      "title": "まだコメントがありません",
+      "description": "コメントを追加して会話を始めましょう"
+    },
+    "addComment": "コメントを追加",
+    "error": {
+      "create": "コメントを投稿できませんでした",
+      "edit": "コメントを編集できませんでした",
+      "delete": "コメントを削除できませんでした",
+      "resolve": "コメントのステータスを変更できませんでした",
+      "reaction": "リアクションを追加できませんでした"
+    }
+  },
+  "templateGallery": {
+    "loading": "テンプレートを読み込み中",
+    "error": {
+      "title": "テンプレートの読み込みに失敗しました",
+      "description": "接続状態を確認して、もう一度お試しください。",
+      "retry": "再試行"
+    },
+    "sortPopular": "人気順",
+    "sortLatest": "最新順",
+    "usageCount": "{{usage}}回使用",
+    "use": "使用"
+  },
+  "zoom": {
+    "controls": "ズームコントロール",
+    "zoomOut": "縮小",
+    "zoomOutTitle": "縮小 (-)",
+    "resetTitle": "100%にリセット",
+    "levelAriaLabel": "ズームレベル {{level}}%、クリックしてリセット",
+    "zoomIn": "拡大",
+    "zoomInTitle": "拡大 (+)",
+    "fitView": "画面に合わせる",
+    "fitViewTitle": "画面に合わせる (F)"
+  },
+  "ai": {
+    "chat": {
+      "empty": {
+        "title": "AIアシスタント",
+        "description": "キャンバスについて質問したり、ダイアグラム生成をリクエストしてください。"
+      },
+      "creditEstimateFailed": "クレジット見積もりを取得できません。実際の使用量は異なる場合があります。",
+      "clearChat": "会話をクリア",
+      "close": "AIチャットを閉じる"
+    }
+  },
+  "nodes": {
+    "lockedBy": "{{userName}}がロック中",
+    "doubleClickToEdit": "ダブルクリックして編集",
+    "enterText": "テキストを入力...",
+    "writeANote": "メモを書く...",
+    "enterMarkdown": "Markdownを入力...",
+    "doubleClickToEditMarkdown": "ダブルクリックしてMarkdownを編集",
+    "markdownLabel": "Markdown",
+    "enterUrl": "URLを入力...",
+    "noUrl": "URLなし",
+    "openLink": "開く",
+    "enterYouTubeUrl": "YouTube URLを入力...",
+    "pasteYouTubeUrlHint": "YouTube URLを貼り付けてEnterを押す",
+    "doubleClickToAddYouTube": "ダブルクリックしてYouTube URLを追加",
+    "playVideo": "動画を再生",
+    "openVideoInNewTab": "新しいタブで動画を開く",
+    "openVideo": "開く",
+    "youtubeVideoTitle": "YouTube動画",
+    "videoThumbnail": "動画サムネイル",
+    "defaultGroupLabel": "グループ",
+    "erdEditHint": "1行目: エンティティ名 | PK/FK prefix | 名前: 型 | Ctrl+Enterで保存、Escでキャンセル",
+    "erdAttributeEditAriaLabel": "ERD属性を編集",
+    "erdDoubleClickToEdit": "ダブルクリックして属性を編集",
+    "fileUploadHint": "ファイルをドラッグまたは\nダブルクリックしてアップロード",
+    "mindmapDefaultRoot": "トピック",
+    "mindmapDefaultBranch": "ブランチ",
+    "mindmapDefaultSubtopic": "サブトピック",
+    "mindmapDefaultDetail": "詳細",
+    "mindmapCollapse": "折りたたむ",
+    "mindmapExpand": "展開する",
+    "orgDefaultMember": "メンバー",
+    "orgDoubleClickToEdit": "ダブルクリックして編集",
+    "orgEditHint": "1行: 名前  2行: 役職  3行: 部署 | Ctrl+Enterで保存、Escでキャンセル",
+    "orgEditAriaLabel": "組織図プロフィールを編集",
+    "orgPlaceholder": "名前\n役職 / 役割\n部署",
+    "sequenceDefaultParticipant": "参加者",
+    "flowchartDefaultProcess": "プロセス",
+    "flowchartDefaultStart": "開始",
+    "flowchartDefaultEnd": "終了",
+    "flowchartDefaultDecision": "条件?"
+  },
+  "nodeTypeChanger": {
+    "showMore": "もっと見る",
+    "showLess": "閉じる",
+    "aiAssistant": "AIアシスタント"
+  },
+  "mobileNodeBar": {
+    "undo": "元に戻す",
+    "redo": "やり直す",
+    "switchToPointer": "ポインターモードに切替",
+    "selectMode": "選択モード",
+    "categories": {
+      "flowchart": "フローチャート",
+      "mindmap": "マインドマップ",
+      "erd": "ERD",
+      "etc": "その他"
+    }
+  },
+  "aiReview": {
+    "title": "AI生成結果の確認",
+    "subtitle": "{{accepted}}/{{total}}ノード選択中",
+    "selectAll": "全選択",
+    "deselectAll": "全解除",
+    "rejectAll": "全拒否",
+    "acceptSelected": "承認 ({{count}})"
+  },
+  "dialog": {
+    "cancel": "キャンセル",
+    "start": "会議を開始"
+  },
+  "watermark": {
+    "upgradeToRemove": "Pro にアップグレードしてウォーターマークを削除"
+  },
+  "exportDialog": {
+    "saveBeforeExport": "エクスポートする前に変更を保存してください。"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "beta": {
+    "title": "Free beta",
+    "remaining": "{{remaining}} of {{total}} minutes left",
+    "remainingWithSeconds": "{{remaining}}m {{seconds}}s left of {{total}} minutes",
+    "expires": "Until {{date}}",
+    "openMeeting": "Open meeting",
+    "meetingError": "Couldn't open a meeting canvas. Please try again.",
+    "couponLabel": "Coupon code",
+    "redeem": "Apply",
+    "retryCoupon": "Retry coupon",
+    "couponApplied": "Coupon applied.",
+    "couponRedeemed": "Coupon redeemed",
+    "couponErrors": {
+      "format": "Check for a coupon code with letters, digits, underscores or hyphens.",
+      "invalid": "We couldn't find this coupon.",
+      "expired": "This coupon has expired.",
+      "exhausted": "This coupon has reached its redemption limit.",
+      "used": "A coupon has already been applied to this account.",
+      "disabled": "Beta coupons are currently unavailable.",
+      "request": "Couldn't apply the coupon. Please try again shortly."
+    },
+    "survey": {
+      "title": "Optional survey",
+      "open": "Start survey",
+      "description": "Your answers help us improve Canvas. Answer any questions you choose.",
+      "privacy": "Privacy Policy",
+      "skip": "Skip survey",
+      "skipQuestion": "Skip this question",
+      "close": "Do this later",
+      "progress": "Survey progress",
+      "back": "Back",
+      "next": "Next",
+      "clear": "Clear choice",
+      "finish": "Finish",
+      "submit": "Save answers",
+      "error": "Couldn't save your survey choice. Please try again.",
+      "questions": {
+        "role": { "label": "What kind of work do you mainly do?", "options": { "product": "Product and planning", "engineering": "Engineering and technology", "design": "Design", "operations": "Operations and management", "education": "Education and research", "other": "Other" } },
+        "meetingType": { "label": "What meetings would you use Canvas for?", "options": { "team": "Regular team meetings", "project": "Project meetings", "customer": "Customer meetings", "interview": "Interviews", "class": "Classes and study groups", "other": "Other" } },
+        "frequency": { "label": "How often do you organize meeting notes?", "options": { "rare": "Rarely", "monthly": "1–3 times per month", "weekly_low": "1–2 times per week", "weekly_high": "3 or more times per week" } },
+        "attendees": { "label": "How many people usually join?", "options": { "solo": "Just me", "small": "2–5 people", "medium": "6–15 people", "large": "16 or more people" } },
+        "workflow": { "label": "How do you organize meetings today?", "options": { "manual": "Write notes or documents manually", "transcription": "Use transcription or meeting notes", "ai": "Summarize with AI", "none": "I don't usually organize notes", "other": "Other" } },
+        "priority": { "label": "What is the most useful outcome for you?", "options": { "flow": "A diagram of how the conversation flowed", "actions": "Decisions and action items", "speakers": "Each speaker's views", "share": "Meeting materials to share or export" } }
+      }
+    }
+  },
+  "search": {
+    "placeholder": "Search canvases...",
+    "ariaLabel": "Search canvases",
+    "resultsFor": "Search results for \"{{query}}\"",
+    "clear": "Clear"
+  },
+  "sort": {
+    "label": "Sort by",
+    "modified": "Modified",
+    "created": "Created",
+    "name": "Name"
+  },
+  "view": {
+    "grid": "Grid view",
+    "list": "List view"
+  },
+  "actions": {
+    "newFolder": "New Folder",
+    "newCanvas": "New Canvas",
+    "creating": "Creating...",
+    "createCanvas": "Create Canvas",
+    "createFailed": "Failed to create canvas",
+    "defaultCanvasName": "Untitled Canvas"
+  },
+  "dnd": {
+    "movedToFolder": "Canvas moved to folder",
+    "movedToHome": "Canvas moved to Home",
+    "moveFailed": "Failed to move canvas"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "sections": {
+    "folders": "Folders",
+    "canvases": "Canvases"
+  },
+  "empty": {
+    "noResults": "No results found",
+    "tryDifferent": "Try a different search term",
+    "folderEmpty": "This folder is empty",
+    "noCanvases": "No canvases yet",
+    "getStarted": "Create your first canvas or folder to get started",
+    "createFirstCanvas": "Create Your First Canvas",
+    "hintAI": "AI auto-generation",
+    "hintTemplate": "Start from template",
+    "hintDrag": "Drag & drop",
+    "readyToStart": "Ready to get started?",
+    "chooseStart": "Choose how you'd like to create your first canvas",
+    "blankCanvas": "Blank Canvas",
+    "blankCanvasDesc": "Start from scratch",
+    "mindmap": "Mind Map",
+    "mindmapDesc": "Connect your ideas",
+    "flowchart": "Flowchart",
+    "flowchartDesc": "Visualize processes",
+    "browseAll": "All Templates",
+    "browseAllDesc": "50+ professional templates"
+  },
+  "welcome": {
+    "title": "Welcome to D-SKET Canvas!",
+    "description": "Visualize ideas, create diagrams with AI, and collaborate in real-time.",
+    "createFirst": "Create My First Canvas",
+    "creating": "Creating...",
+    "skip": "I'll look around first",
+    "sampleCanvasName": "My First Canvas",
+    "browseTemplates": "Browse Templates",
+    "startBlank": "Start with Blank Canvas",
+    "featAI": "AI Generation",
+    "featAIDesc": "Generate diagrams automatically from text prompts",
+    "featTemplates": "50+ Templates",
+    "featTemplatesDesc": "Professional templates for work, education & dev",
+    "featCollab": "Real-time Collaboration",
+    "featCollabDesc": "Edit canvas simultaneously with your team"
+  },
+  "card": {
+    "nodes": "{{count}} nodes"
+  },
+  "help": {
+    "title": "Help Center",
+    "subtitle": "Find answers to common questions and learn how to use D-Sket Canvas.",
+    "searchPlaceholder": "Search for help...",
+    "faq": "Frequently Asked Questions",
+    "noResults": "No results found for \"{{query}}\"",
+    "keyboardShortcuts": "Keyboard Shortcuts",
+    "quickLinks": "Quick Links",
+    "documentation": "Documentation",
+    "communityForum": "Community Forum",
+    "needMoreHelp": "Need more help?",
+    "supportTeamDesc": "Our support team is here to help you.",
+    "contactSupport": "Contact Support",
+    "shortcuts": {
+      "createCanvas": "Create new canvas",
+      "saveCanvas": "Save canvas",
+      "undo": "Undo",
+      "redo": "Redo",
+      "panCanvas": "Pan canvas",
+      "zoom": "Zoom in/out",
+      "deleteSelected": "Delete selected",
+      "selectAll": "Select all",
+      "duplicateSelected": "Duplicate selected"
+    }
+  },
+  "invitation": {
+    "title": "Pending Invitations",
+    "invitedYou": "{{name}} invited you to join {{target}}",
+    "asRole": "as {{role}}",
+    "accept": "Accept",
+    "decline": "Decline",
+    "expired": "Expired",
+    "expiresTomorrow": "Expires tomorrow",
+    "expiresInDays": "Expires in {{count}} days",
+    "expiresOn": "Expires on {{date}}"
+  },
+  "pagination": {
+    "previous": "Previous page",
+    "next": "Next page",
+    "page": "Page {{page}}"
+  },
+  "folderMenu": {
+    "changeColor": "Change Color",
+    "changeIcon": "Change Icon",
+    "moveTo": "Move to...",
+    "deleteTitle": "Delete Folder",
+    "deleteDescription": "Delete \"{{name}}\"? Canvases inside will be moved to root. This cannot be undone.",
+    "deleteSuccess": "Folder deleted",
+    "deleteError": "Failed to delete folder"
+  }
+}

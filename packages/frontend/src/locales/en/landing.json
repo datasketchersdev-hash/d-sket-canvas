@@ -1,0 +1,271 @@
+{
+  "seo": {
+    "title": "D-Sket Canvas — Live Meeting Transcription and Diagrams",
+    "description": "Transcribe meetings live and organize the discussion into diagrams by agenda. Keep editing the same canvas with your team after the meeting.",
+    "ogTitle": "D-Sket Canvas — Live Meeting Transcription and Diagrams",
+    "ogDescription": "Transcribe meetings live and organize the discussion into diagrams by agenda. Keep editing the same canvas with your team after the meeting.",
+    "jsonLdDescription": "Transcribe meetings live and organize the discussion into diagrams by agenda. Keep editing the same canvas with your team after the meeting.",
+    "priceCurrency": "USD"
+  },
+  "header": {
+    "login": "Sign in",
+    "tryDemo": "Try demo",
+    "installApp": "Install app",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "badge": "Meetings to Diagrams, AI Canvas",
+    "headline1": "Meetings into",
+    "headline2": "Diagrams",
+    "subheadline1": "AI instantly transforms meeting discussions into flowcharts and mindmaps.",
+    "subheadline2": "Edit in real-time with your team. See complex discussions at a glance.",
+    "ctaPrimary": "Start Free",
+    "ctaTrial": "Try without signing in",
+    "ctaLogin": "Sign in",
+    "trustNote": "No credit card required · 3 canvases free",
+    "aiConnecting": "AI is connecting...",
+    "flowVoiceMeeting": "Voice meeting",
+    "flowAiStructure": "AI structuring",
+    "flowDiagram": "Diagram"
+  },
+  "designPricing": {
+    "title": "Pricing",
+    "description": "Start with a free account. You can choose a paid plan after signing up.",
+    "interval": "Billing period",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "plan": "Plan",
+    "monthlyPrice": "Monthly price",
+    "annualPrice": "Annual total",
+    "perMonth": "/ mo",
+    "perYear": "/ yr",
+    "credits": "Monthly credits",
+    "members": "Team size limit",
+    "canvases": "Canvases per workspace",
+    "unlimited": "Unlimited",
+    "register": "Create a free account",
+    "tryGuest": "Try without signing up",
+    "loading": "Checking availability…",
+    "noPlans": "No plans are available to display."
+  },
+  "betaPricing": {
+    "title": "Free public beta",
+    "description": "Use Canvas during the public beta without payment.",
+    "allowances": "Meeting transcription allowances",
+    "standardTitle": "Standard transcription allowance",
+    "couponTitle": "Coupon transcription allowance",
+    "minutes": "{{minutes}} minutes",
+    "standardValidity": "Available for {{days}} days from the first grant.",
+    "couponValidity": "Available for {{days}} days after you redeem a valid coupon.",
+    "couponTerms": "Each account can redeem one coupon. The coupon allowance replaces the standard allowance.",
+    "limitsAfterLogin": "Sign in to check the usage limits for meetings and AI features.",
+    "terms": "Terms of Service"
+  },
+  "pricing": {
+    "title": "Simple pricing",
+    "subtitle": "Start free, upgrade when you need to",
+    "loadError": "Failed to load plans. Please try again.",
+    "free": "Free",
+    "pro": "Pro",
+    "freePriceLabel": "$0",
+    "proPriceLabel": "$7.90",
+    "proPriceSuffix": "/mo",
+    "freeDesc": "For individuals and trial",
+    "proDesc": "For teams getting serious",
+    "ctaFree": "Start Free",
+    "ctaPro": "Start Pro",
+    "compareTitle": "Compare plans",
+    "rows": {
+      "canvases": "Canvases",
+      "aiPerMonth": "AI generations / mo",
+      "collaboration": "Real-time collaboration",
+      "versionHistory": "Version history",
+      "export": "Export",
+      "watermark": "Watermark",
+      "support": "Support"
+    },
+    "freeValues": {
+      "canvases": "3",
+      "aiPerMonth": "3",
+      "collaboration": "-",
+      "versionHistory": "-",
+      "export": "PNG/SVG",
+      "watermark": "Yes",
+      "support": "Community"
+    },
+    "proValues": {
+      "canvases": "100",
+      "aiPerMonth": "50",
+      "collaboration": "Unlimited",
+      "versionHistory": "30 days",
+      "export": "PNG/SVG/PDF",
+      "watermark": "None",
+      "support": "Priority"
+    }
+  },
+  "common": {
+    "retry": "Retry"
+  },
+  "mobileCta": {
+    "startFree": "Start for free"
+  },
+  "designWorkflow": {
+    "title": "A beta launch on one canvas",
+    "intro": "The team agreed to launch on Friday. Here’s how the conversation connects to the work that follows.",
+    "caption": "Beta launch meeting in the editor",
+    "alt": "D-Sket Canvas editor showing the discussion, decisions and follow-up tasks for a beta launch",
+    "expand": "Enlarge editor view",
+    "fit": "Fit to screen",
+    "actual": "Actual size",
+    "close": "Close",
+    "steps": {
+      "record": {
+        "title": "Discussion",
+        "text": "The team agreed to open the beta after checking payments."
+      },
+      "organize": {
+        "title": "Decision",
+        "text": "Open the beta at 10 AM on Friday."
+      },
+      "share": {
+        "title": "Next steps",
+        "text": "Check the payment and refund flows by Thursday and invite testers on Friday morning."
+      }
+    }
+  },
+  "howItWorks": {
+    "badge": "Get started in 3 steps",
+    "title": "It's that easy",
+    "subtitle": "Start right away, no complex setup needed.",
+    "steps": {
+      "prompt": {
+        "title": "One prompt",
+        "desc": "Enter your idea in natural language. You can write in any language.",
+        "example": "\"Create a sign-up flow\""
+      },
+      "generate": {
+        "title": "AI generates instantly",
+        "desc": "AI automatically configures nodes, edges, and layouts. Under 10 seconds.",
+        "example": "Flowchart · Mindmap · ER Diagram"
+      },
+      "collaborate": {
+        "title": "Complete with your team",
+        "desc": "Invite teammates with a single link. Edit together with real-time cursors and comments.",
+        "example": "Share link → Real-time co-editing"
+      }
+    }
+  },
+  "features": {
+    "badge": "Core Features",
+    "title": "From meetings to diagrams, all in one place",
+    "subtitle": "AI structures your meetings, your team completes them together.",
+    "ai": {
+      "title": "AI Diagram Generation",
+      "desc": "Auto-generate flowcharts, mindmaps, and ER diagrams from a single prompt in 10 seconds.",
+      "tags": [
+        "Prompt generation",
+        "Auto layout",
+        "10s completion"
+      ]
+    },
+    "meeting": {
+      "title": "Real-time Meeting Structuring",
+      "desc": "AI analyzes voice meeting content in real-time and converts key topics into diagrams.",
+      "tags": [
+        "Voice recognition",
+        "Topic extraction",
+        "Auto conversion"
+      ]
+    },
+    "collaboration": {
+      "title": "Team Collaboration",
+      "desc": "Invite teammates with one link. Edit together with live cursors, comments, and version history.",
+      "tags": [
+        "Live cursors",
+        "Comments",
+        "Access control"
+      ]
+    },
+    "diagramTypes": {
+      "title": "10+ Diagram Types",
+      "desc": "Flowcharts, mindmaps, ERD, org charts, sequence diagrams and more.",
+      "tags": [
+        "Flowchart",
+        "Mindmap",
+        "ERD",
+        "Org chart"
+      ]
+    }
+  },
+  "socialProof": {
+    "badge": "Growing fast",
+    "title": "The canvas makers choose",
+    "subtitle": "From startups to universities to freelancers — bring your ideas to life with D-SKET Canvas",
+    "stats": {
+      "users": "Beta users",
+      "canvases": "Canvases created",
+      "aiGenerations": "AI diagrams generated"
+    },
+    "trustedBy": "Teams already using it",
+    "testimonials": [
+      {
+        "name": "Minsu Kim",
+        "role": "Startup PM",
+        "quote": "Brainstorming time cut in half — AI generates mindmaps instantly. Real-time co-editing made our meetings so much more productive."
+      },
+      {
+        "name": "Yuki Tanaka",
+        "role": "UX Designer",
+        "quote": "Prompt one line and get a flowchart — that's magic. I use it every day for user journey mapping. Real-time collaboration makes remote design reviews seamless."
+      },
+      {
+        "name": "Seoyeon Lee",
+        "role": "Freelance Developer",
+        "quote": "Converting specs directly to an ERD I can show clients on the spot is invaluable. The voice meeting → diagram feature is genuinely revolutionary."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Start right now",
+    "subtitle": "Start free, upgrade when you need",
+    "button": "Create a Free Canvas",
+    "trustNote": "No credit card required · Free plan always available"
+  },
+  "footer": {
+    "copyright": "© 2025 D-Sket Canvas. All rights reserved.",
+    "login": "Sign in",
+    "getStartedFree": "Get started free"
+  },
+  "designNav": {
+    "skip": "Skip to content",
+    "primary": "Main menu",
+    "signup": "Sign up",
+    "footer": "Footer menu",
+    "top": "Back to top"
+  },
+  "designHero": {
+    "titleLine1": "After the meeting,",
+    "titleLine2": "see what’s next.",
+    "description": "Turn meeting decisions and follow-ups into a shared canvas, then pick up the work together.",
+    "cta": "Try editing without signing up",
+    "seeCanvas": "See an example canvas",
+    "accessNote": "Sign in to record meetings, generate diagrams with AI, and share with your team."
+  },
+  "designUseCases": {
+    "title": "Make the next step clear",
+    "cases": {
+      "record": {
+        "title": "Planning meetings",
+        "description": "Keep the direction you agreed on and the questions you still need to answer in one place."
+      },
+      "organize": {
+        "title": "Customer feedback",
+        "description": "Connect recurring comments, then decide what to fix first."
+      },
+      "share": {
+        "title": "Team workshops",
+        "description": "Connect everyone’s ideas and start the next task on the option your team picked."
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+export const FILE_REPOSITORY = Symbol('FILE_REPOSITORY');
+export const THUMBNAIL_REPOSITORY = Symbol('THUMBNAIL_REPOSITORY');

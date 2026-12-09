@@ -1,0 +1,292 @@
+{
+  "title": "請求と購読",
+  "subtitle": "購読プランの管理、クレジットの購入、お支払い履歴の確認ができます。",
+  "tabs": {
+    "overview": "概要",
+    "plans": "プラン",
+    "credits": "クレジット",
+    "history": "履歴"
+  },
+  "payment": {
+    "success": "お支払いが完了しました",
+    "successDesc": "お支払いが正常に処理されました。",
+    "successDescSubscription": "購読が有効になりました。Proの全機能をご利用ください。",
+    "successDescCredit": "クレジットがアカウントに追加されました。",
+    "verificationFailed": "支払いの確認に失敗しました",
+    "verificationFailedDesc": "支払い確認中にエラーが発生しました。サポートにお問い合わせください。",
+    "canceled": "お支払いがキャンセルされました",
+    "canceledDesc": "お支払いが完了しませんでした。もう一度お試しください。",
+    "initiateFailed": "お支払いを開始できませんでした。もう一度お試しください。",
+    "cancelPendingFailed": "以前の決済のキャンセルに失敗しました。しばらくしてからもう一度お試しください。",
+    "pendingConflictTitle": "以前の決済が処理中です",
+    "pendingConflictDesc": "以前の決済をキャンセルして新しい購読決済を開始しますか？",
+    "cancelingPending": "キャンセル中...",
+    "cancelAndRetry": "以前の決済をキャンセルして再試行",
+    "pendingConflictDescGeneric": "以前の決済をキャンセルして新しい決済を開始しますか？",
+    "close": "閉じる",
+    "closeError": "エラーを閉じる",
+    "unknownError": "決済中に不明なエラーが発生しました。しばらくしてから再試行してください。",
+    "serviceUnavailable": "決済サービスに一時的な問題が発生しています。しばらくしてから再試行してください。",
+    "genericError": "決済中にエラーが発生しました。しばらくしてから再試行してください。"
+  },
+  "plans": {
+    "monthly": "月額",
+    "yearly": "年額",
+    "yearlyDiscount": "17%オフ",
+    "popular": "人気",
+    "currentPlan": "現在のプラン",
+    "perMonth": "月",
+    "perYear": "年",
+    "monthlyEquivalent": "{{price}}/月（年間{{percent}}%節約）",
+    "freeForever": "永久無料",
+    "startFree": "無料で始める",
+    "upgrade": "アップグレード",
+    "contactSales": "営業に問い合わせ",
+    "monthlyCreditsLabel": "毎月500クレジット自動チャージ",
+    "loadError": "プランの読み込みに失敗しました",
+    "loadErrorDesc": "しばらくしてからもう一度お試しください。",
+    "allPlansInclude": "すべてのプランに基本的なキャンバス編集、エクスポート、テンプレート機能が含まれます。",
+    "features": {
+      "monthlyCredits": "月間クレジット",
+      "maxTeamMembers": "チームメンバー",
+      "maxWorkspaces": "ワークスペース",
+      "maxCanvasesPerWorkspace": "ワークスペースあたりのキャンバス数",
+      "maxStorageMb": "ストレージ",
+      "aiPriority": "AI優先度",
+      "realtimeCollaboration": "リアルタイム共同編集",
+      "versionHistory": "バージョン履歴",
+      "historyRetentionDays": "履歴保持期間",
+      "exportEnabled": "エクスポート",
+      "apiAccess": "APIアクセス",
+      "customBranding": "カスタムブランディング",
+      "prioritySupport": "優先サポート",
+      "ssoEnabled": "SSO認証"
+    },
+    "featureValues": {
+      "included": "あり",
+      "notIncluded": "なし",
+      "unlimited": "無制限",
+      "normal": "標準",
+      "high": "高",
+      "highest": "最高",
+      "notSupported": "非対応",
+      "oneYear": "1年",
+      "days": "{{count}}日"
+    }
+  },
+  "credits": {
+    "title": "クレジットを購入",
+    "subtitle": "AIキャンバス生成に使用するクレジットを購入します",
+    "credit": "クレジット",
+    "bonus": "+{{count}}ボーナス",
+    "mostPopular": "最も人気",
+    "discount": "{{percent}}%オフ",
+    "perCredit": "{{price}}/クレジット",
+    "purchase": "購入",
+    "processing": "処理中...",
+    "note": "クレジットは購入後すぐに反映され、有効期間は1年です。",
+    "loadError": "クレジットパッケージの読み込みに失敗しました",
+    "loadErrorDesc": "しばらくしてからもう一度お試しください。",
+    "refundNote": "未使用のクレジットは購入後7日以内に返金申請が可能です。",
+    "explainer": {
+      "title": "クレジットとは？",
+      "subtitle": "AI機能使用時に消費されるポイントです",
+      "unit": "クレジット",
+      "costs": {
+        "meetingStart": "ミーティング開始",
+        "speechRecognition": "音声認識",
+        "aiStructuring": "AI構造化",
+        "aiSummary": "AIサマリー"
+      },
+      "example": {
+        "title": "Pro 500クレジットで",
+        "desc": "30分の音声認識ミーティングを約20回実施できます"
+      },
+      "separatePurchase": "サブスクなしでクレジットのみ購入可能",
+      "buyNow": "クレジット購入"
+    }
+  },
+  "history": {
+    "title": "お支払い履歴",
+    "totalSummary": "合計{{count}}件・累計{{amount}}",
+    "filters": "フィルター",
+    "status": "ステータス:",
+    "type": "種別:",
+    "all": "すべて",
+    "noHistory": "お支払い履歴はありません",
+    "columns": {
+      "paymentInfo": "支払い情報",
+      "status": "ステータス",
+      "amount": "金額",
+      "date": "日付",
+      "receipt": "領収書"
+    },
+    "statusLabels": {
+      "completed": "完了",
+      "pending": "保留中",
+      "processing": "処理中",
+      "failed": "失敗",
+      "refunded": "返金済み",
+      "canceled": "キャンセル",
+      "disputed": "紛争中"
+    },
+    "methodLabels": {
+      "card": "カード",
+      "bankTransfer": "銀行振込",
+      "virtualAccount": "仮想口座",
+      "mobile": "携帯電話決済",
+      "easyPay": "簡単決済"
+    },
+    "typeLabels": {
+      "subscription": "購読",
+      "creditPurchase": "クレジット購入",
+      "addon": "アドオン",
+      "refund": "返金"
+    },
+    "refund": "返金",
+    "loadError": "支払い履歴を読み込めませんでした",
+    "action": {
+      "retryPayment": "再決済",
+      "pendingDesc": "処理中..."
+    }
+  },
+  "usage": {
+    "plan": "{{name}}プラン",
+    "activeSubscription": "有効な購読",
+    "trialing": "トライアル期間",
+    "canceledNote": "キャンセル済み（現在の期間終了時に失効）",
+    "inactive": "無効",
+    "creditUsage": "クレジット使用状況",
+    "used": "{{percent}}%使用済み",
+    "remaining": "{{count}}残り",
+    "lowCredits": "クレジットが少なくなっています",
+    "upgradeToPro": "Proにアップグレード",
+    "buyCredits": "クレジットを購入",
+    "thisMonthSpent": "今月",
+    "totalSpent": "累計合計:",
+    "paymentCount": "支払い回数",
+    "count": "",
+    "nextBilling": "次回請求",
+    "noScheduledPayment": "予定された支払いはありません",
+    "expectedAmount": "予定金額:",
+    "recentPayments": "最近のお支払い",
+    "billingInterval": {
+      "yearly": "年額",
+      "monthly": "月額"
+    },
+    "autoRenew": "自動更新",
+    "daysUntilRenewal": "{{count}}日後に更新",
+    "autoRenewOff": "自動更新オフ",
+    "expires": "{{date}}に失効",
+    "loadError": "使用量データを読み込めませんでした",
+    "loading": "使用量データを読み込み中…",
+    "retry": "再試行"
+  },
+  "trial": {
+    "inline": {
+      "title": "Pro 14日間無料トライアル",
+      "subtitle": "500クレジット、チームコラボレーション、AI優先処理 — カード登録不要ですぐ開始",
+      "starting": "開始中...",
+      "start": "無料トライアルを開始"
+    },
+    "cta": {
+      "title": "{{days}}日間無料Proトライアル",
+      "subtitle": "クレジットカード不要でProの全機能をお試しください。",
+      "button": "{{days}}日間無料トライアルを開始"
+    },
+    "active": {
+      "title": "Proトライアル中 · 残り{{days}}日",
+      "expiresOn": "{{date}}にトライアル終了",
+      "upgradeCta": "Proにアップグレード"
+    },
+    "expired": {
+      "title": "無料トライアルが終了しました",
+      "subtitle": "Proを購読して引き続きご利用ください。",
+      "upgradeCta": "Proを購読"
+    },
+    "started": {
+      "message": "Proトライアルが開始されました！Pro機能をご利用いただけます。"
+    },
+    "errors": {
+      "alreadyUsed": "すでに無料トライアルをご利用いただきました。",
+      "startFailed": "トライアルの開始に失敗しました。もう一度お試しください。"
+    }
+  },
+  "subscription": {
+    "planName": "{{name}}プラン",
+    "billing": "請求",
+    "free": "無料",
+    "status": {
+      "active": "有効",
+      "trialing": "トライアル中",
+      "canceled": "キャンセル済み",
+      "pastDue": "支払い遅延",
+      "expired": "期限切れ"
+    },
+    "canceledWarning": "購読がキャンセルされました",
+    "canceledUntil": "{{date}}まで現在のプランをご利用いただけます。",
+    "currentPeriod": "現在の期間",
+    "autoRenew": "自動更新",
+    "on": "オン",
+    "off": "オフ",
+    "change": "変更",
+    "monthlyCredits": "月間クレジット",
+    "changePlan": "プランを変更",
+    "cancelSubscription": "購読をキャンセル",
+    "reactivate": "購読を再開",
+    "pastDue": {
+      "title": "決済失敗 — 購読リスク",
+      "description": "最後の決済が処理されませんでした。購読を継続するには、お支払い方法を更新してください。",
+      "updatePayment": "お支払い方法を更新"
+    },
+    "cancel": {
+      "title": "購読をキャンセル",
+      "description": "本当にキャンセルしますか？現在の請求期間終了までサービスをご利用いただけます。",
+      "reasonLabel": "キャンセル理由（任意）",
+      "reasonPlaceholder": "改善のためご意見をお聞かせください",
+      "immediate": "即時キャンセル（残り期間の返金なし）",
+      "goBack": "戻る",
+      "confirm": "購読をキャンセル",
+      "reasonTooLong": "キャンセル理由は500文字以内にしてください"
+    },
+    "changePlanDialog": {
+      "title": "プランを変更",
+      "description": "新しいプランを選択してください。アップグレードは即時反映、ダウングレードは現在の期間終了後に反映されます。",
+      "monthly": "月額",
+      "yearly": "年額",
+      "creditsPerMonth": "{{amount}}クレジット/月"
+    },
+    "planChangeSuccess": "プランが正常に変更されました",
+    "errors": {
+      "cancelFailed": "購読のキャンセルに失敗しました",
+      "reactivateFailed": "購読の再開に失敗しました",
+      "settingsChangeFailed": "設定の更新に失敗しました",
+      "planChangeFailed": "プランの変更に失敗しました"
+    },
+    "billingLabel": {
+      "yearly": "年額請求",
+      "monthly": "月額請求"
+    },
+    "perMonth": "月",
+    "perYear": "年"
+  },
+  "usageInfo": {
+    "close": "閉じる",
+    "credits": {
+      "title": "クレジット使用量",
+      "body": "AI 機能(ダイアグラム生成・AI レポート等)の利用時にクレジットが消費されます。毎月のサブスクリプションプランに応じてクレジットが更新され、不足した場合は追加購入できます。"
+    },
+    "monthlySpent": {
+      "title": "今月の支出",
+      "body": "今月決済された総額です。サブスクリプション料金と追加クレジット購入を含みます。返金された金額は除外されます。"
+    },
+    "paymentCount": {
+      "title": "決済回数",
+      "body": "全期間の総決済回数です。サブスクリプション更新・クレジット購入・返金の件数すべてを含みます。"
+    },
+    "nextBilling": {
+      "title": "次回請求日",
+      "body": "次回サブスクリプション更新予定日と予定請求金額です。自動更新がオフの場合、その日付でサブスクリプションが終了します。"
+    }
+  }
+}

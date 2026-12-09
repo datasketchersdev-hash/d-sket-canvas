@@ -1,0 +1,107 @@
+# D-Sket Canvas - Frontend Dockerfile
+# React 18 + Vite Build (Monorepo, pnpm)
+
+# =============================================================================
+# Stage 1: Dependencies
+# =============================================================================
+FROM node:24-alpine AS deps
+
+WORKDIR /app
+
+# Install dependencies for native modules
+RUN apk add --no-cache libc6-compat
+
+# Enable pnpm via corepack
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+
+# Copy root workspace manifests
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+
+# Copy all workspace package.json files used by frontend (pnpm needs them all)
+COPY packages/frontend/package.json ./packages/frontend/
+COPY packages/frontend/eslint-plugin-local ./packages/frontend/eslint-plugin-local
+COPY packages/design-system/package.json ./packages/design-system/
+
+# Install dependencies (frontend + transitive workspace deps)
+RUN pnpm install --frozen-lockfile --filter @d-sket/canvas-frontend...
+
+# =============================================================================
+# Stage 2: Builder
+# =============================================================================
+FROM node:24-alpine AS builder
+
+WORKDIR /app
+
+# Enable pnpm via corepack
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+
+# Copy dependencies from deps stage
+COPY --from=deps /app/node_modules ./node_modules
+COPY --from=deps /app/packages/frontend/node_modules ./packages/frontend/node_modules
+COPY --from=deps /app/packages/design-system/node_modules ./packages/design-system/node_modules
+
+# Copy source code (frontend + design-system workspace)
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+COPY packages/frontend ./packages/frontend
+COPY packages/design-system ./packages/design-system
+COPY docs/legal/canvas-beta-terms.ko.md docs/legal/canvas-beta-privacy.ko.md ./docs/legal/
+
+# Build arguments for environment
+ARG VITE_API_URL=/api
+ARG VITE_WS_URL
+ARG VITE_APP_ENV=production
+ARG VITE_SITE_URL
+ARG VITE_CANVAS_TERMS_URL
+ARG VITE_CANVAS_PRIVACY_URL
+ARG VITE_CANVAS_GOOGLE_OAUTH_ENABLED
+ARG VITE_GA_MEASUREMENT_ID
+ARG VITE_SENTRY_DSN
+ARG VITE_SENTRY_TEST_PROBE_ENABLED=false
+
+ENV VITE_API_URL=${VITE_API_URL}
+ENV VITE_WS_URL=${VITE_WS_URL}
+ENV VITE_APP_ENV=${VITE_APP_ENV}
+ENV VITE_SITE_URL=${VITE_SITE_URL}
+ENV VITE_CANVAS_TERMS_URL=${VITE_CANVAS_TERMS_URL}
+ENV VITE_CANVAS_PRIVACY_URL=${VITE_CANVAS_PRIVACY_URL}
+ENV VITE_CANVAS_GOOGLE_OAUTH_ENABLED=${VITE_CANVAS_GOOGLE_OAUTH_ENABLED}
+ENV VITE_GA_MEASUREMENT_ID=${VITE_GA_MEASUREMENT_ID}
+ENV VITE_SENTRY_DSN=${VITE_SENTRY_DSN}
+ENV VITE_SENTRY_TEST_PROBE_ENABLED=${VITE_SENTRY_TEST_PROBE_ENABLED}
+
+# Build the frontend application
+RUN pnpm --filter @d-sket/canvas-frontend build
+
+# =============================================================================
+# Stage 3: Production Runner (nginx)
+# =============================================================================
+FROM nginx:alpine AS runner
+
+# Remove default nginx config
+RUN rm /etc/nginx/conf.d/default.conf
+
+# Copy custom nginx config
+COPY docker/nginx-main.conf /etc/nginx/nginx.conf
+COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+
+# Copy built assets
+COPY --from=builder /app/packages/frontend/dist /usr/share/nginx/html
+
+# Create non-root user
+RUN addgroup -g 1001 -S nodejs && \
+    adduser -S vite -u 1001 -G nodejs && \
+    chown -R vite:nodejs /usr/share/nginx/html && \
+    chown -R vite:nodejs /var/cache/nginx && \
+    chown -R vite:nodejs /var/log/nginx && \
+    touch /var/run/nginx.pid && \
+    chown -R vite:nodejs /var/run/nginx.pid
+
+USER vite
+
+EXPOSE 3000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+    CMD wget --no-verbose --tries=1 --spider http://localhost:3000/ || exit 1
+
+CMD ["nginx", "-g", "daemon off;"]

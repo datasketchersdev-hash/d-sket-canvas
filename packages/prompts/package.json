@@ -1,0 +1,8 @@
+{
+  "name": "@d-sket/prompts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI prompt templates — YAML source of truth for all LLM prompts",
+  "main": "loader.ts",
+  "types": "loader.ts"
+}

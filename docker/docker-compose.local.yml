@@ -1,0 +1,7 @@
+# Only the application is published in the normal development stack.
+services:
+  postgres:
+    ports: !reset []
+
+  redis:
+    ports: !reset []

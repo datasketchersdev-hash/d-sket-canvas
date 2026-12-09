@@ -1,0 +1,51 @@
+{
+  "extends": "@istanbuljs/nyc-config-typescript",
+  "all": true,
+  "check-coverage": true,
+  "statements": 80,
+  "branches": 75,
+  "functions": 80,
+  "lines": 80,
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "**/*.spec.ts",
+    "**/*.e2e-spec.ts",
+    "**/*.mock.ts",
+    "**/__tests__/**",
+    "**/__mocks__/**",
+    "src/**/*.module.ts",
+    "src/**/*.dto.ts",
+    "src/**/*.entity.ts",
+    "src/**/*.interface.ts",
+    "src/**/*.decorator.ts",
+    "src/**/*.guard.ts",
+    "src/**/*.strategy.ts",
+    "src/**/*.filter.ts",
+    "src/**/*.interceptor.ts",
+    "src/**/*.pipe.ts",
+    "src/main.ts",
+    "src/**/index.ts",
+    "node_modules/**",
+    "dist/**",
+    "coverage/**",
+    "test/**"
+  ],
+  "reporter": [
+    "text-summary",
+    "lcov",
+    "html"
+  ],
+  "report-dir": "coverage",
+  "temp-dir": ".nyc_output",
+  "per-file": true,
+  "source-map": true,
+  "instrument": true,
+  "watermarks": {
+    "lines": [70, 80],
+    "functions": [70, 80],
+    "branches": [65, 75],
+    "statements": [70, 80]
+  }
+}

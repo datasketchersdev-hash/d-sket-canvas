@@ -1,0 +1,57 @@
+D-SKET Canvas Public Use License 1.0
+
+Copyright (c) 2026 Data Sketchers Co., Ltd. (주식회사 데이터스케쳐스)
+
+1. Scope
+
+This license applies to the first-party software and documentation that the
+copyright holder releases with this license (the "Software"). Third-party
+software, assets, and other materials remain subject to their respective
+licenses and notices. This license does not limit any rights independently
+granted to you under a prior license for a copy you already received.
+
+2. Permitted use
+
+You may use, copy, and modify the Software for personal or other
+noncommercial purposes. Organizations, including companies, may deploy and
+modify the Software for their own internal operations. An operator acting
+on the organization's behalf may manage that deployment for the
+organization's internal users, including in the organization's private cloud
+or on an organization-controlled domain.
+
+In ordinary internal operations, you may share work products created with
+the Software, including exported files and read-only links, with outside
+recipients such as customers. That permission is subject to Section 4.
+
+3. Redistribution
+
+You may redistribute copies of the Software and modified versions free of
+charge for use under this license, including in public forks. Keep this
+license, applicable copyright notices, and third-party notices with each
+copy. Clearly identify any modifications you distribute. You may not grant
+recipients broader rights to the Software than this license grants you.
+
+4. Separate commercial license
+
+Prior written permission from the copyright holder is required to sell,
+resell, commercially license, or offer the Software as a commercial product
+or service, including under a white-label arrangement. You also need prior
+written permission to provide your customers with hosted access to editing,
+AI, or speech-to-text features, including through an API, or to charge for
+using the Software to process customers' meeting recordings, transcripts,
+or reports, even if you only deliver the resulting files or read-only links.
+
+5. Trademarks
+
+This license does not authorize use of the copyright holder's trademarks or
+branding to suggest endorsement, sponsorship, or affiliation. You may use
+the product name for factual attribution.
+
+6. Disclaimer and limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. THE COPYRIGHT HOLDER AND CONTRIBUTORS ARE NOT LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM OR RELATED TO THE
+SOFTWARE OR ITS USE, WHETHER IN CONTRACT, TORT OR OTHERWISE.

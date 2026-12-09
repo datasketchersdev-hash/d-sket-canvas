@@ -1,0 +1,368 @@
+/* ── Design System Globals (@d-sket/design-system) ────────────────────────
+ * 이 패키지에 속한 글로벌 스타일. 디자인 토큰/베이스/유틸 포함.
+ * 도메인 전용 CSS(diagram/landing/markdown 등)는 frontend가 별도로 import.
+ * ─────────────────────────────────────────────────────────────────────────── */
+@import './glass.css';
+@import './animations.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /*
+   * #892: 팔레트 CSS 변수(--color-primary-*, --color-secondary-* 등)는
+   * tailwind.config.ts의 PALETTE 상수 + paletteVarsPlugin이 자동 생성.
+   * 여기에 수동 선언하지 않는다 — Single Source of Truth.
+   */
+  :root {
+    /* AI Gradients & Effects */
+    --gradient-ai: linear-gradient(135deg, #0088ff 0%, #8b5cf6 50%, #06b6d4 100%);
+    --gradient-ai-hover: linear-gradient(135deg, #006dcc 0%, #7c3aed 50%, #0891b2 100%);
+    --glow-ai: 0 0 20px rgba(0, 136, 255, 0.4), 0 0 40px rgba(139, 92, 246, 0.2);
+    --glow-ai-intense: 0 0 30px rgba(0, 136, 255, 0.6), 0 0 60px rgba(139, 92, 246, 0.3),
+      0 0 90px rgba(6, 182, 212, 0.2);
+
+    /* Canvas Node Colors */
+    --color-canvas-1: #ef4444;
+    --color-canvas-2: #f97316;
+    --color-canvas-3: #eab308;
+    --color-canvas-4: #22c55e;
+    --color-canvas-5: #06b6d4;
+    --color-canvas-6: #a855f7;
+
+    /* Light Mode Surface & Background */
+    --color-background: #ffffff;
+    --color-background-secondary: #fafafa;
+    --color-surface: #ffffff;
+    --color-surface-elevated: #ffffff;
+    --color-surface-hover: #f4f4f5;
+    --color-surface-raised: #ffffff;
+    --color-surface-overlay: rgba(0, 0, 0, 0.5);
+
+    /* Brand default (alias for primary-500 — used in arbitrary opacity utilities) */
+    --color-primary: #0088ff;
+
+    /* Channel-format aliases (R G B) for utilities that need opacity modifiers.
+     * Tailwind 3.4 cannot inject <alpha-value> into a hex CSS variable, so the
+     * preset wires bg-/ring-/border-X to rgb(var(--color-X-rgb) / <alpha-value>).
+     * Keep the hex var above for direct CSS use; keep the -rgb in sync per mode. */
+    --color-primary-rgb: 0 136 255;
+    --color-background-rgb: 255 255 255;
+    --color-background-secondary-rgb: 250 250 250;
+    --color-surface-rgb: 255 255 255;
+    --color-surface-hover-rgb: 244 244 245;
+    --color-surface-raised-rgb: 255 255 255;
+    --color-text-tertiary-rgb: 113 113 122;
+
+    /* Glassmorphism — canvas editor UI panels
+     * Tier 1 (side panels): bg-[var(--glass-bg-panel)] + backdrop-blur-xl
+     * Tier 2 (floating bars): bg-[var(--glass-bg-bar)] + backdrop-blur-xl
+     * Tier 3 (popups/menus): bg-[var(--glass-bg-popup)] + backdrop-blur-xl
+     * Border: border-[var(--glass-border)]
+     */
+    --glass-bg-panel: rgba(255, 255, 255, 0.85);
+    --glass-bg-bar:   rgba(255, 255, 255, 0.80);
+    --glass-bg-popup: rgba(255, 255, 255, 0.92);
+    --glass-border:   rgba(228, 228, 231, 0.40);
+
+    /* Light Mode Text Colors */
+    --color-text-primary: #18181b;
+    --color-text-secondary: #52525b;
+    --color-text-tertiary: #71717a;
+    --color-text-disabled: #a1a1aa;
+    --color-text-inverse: #ffffff;
+    --color-text-link: #0088ff;
+    --color-text-link-hover: #006dcc;
+
+    /* Filled action buttons are neutral. Brand colors remain available to the product. */
+    --color-button-primary: #18181b;
+    --color-button-primary-foreground: #ffffff;
+    --color-button-primary-hover: #27272a;
+    --color-button-primary-active: #09090b;
+    --color-button-primary-border: transparent;
+    --color-button-focus: #52525b;
+    --color-button-selected: #e4e4e7;
+    --color-button-selected-foreground: #18181b;
+    --color-button-selected-border: #a1a1aa;
+
+    /* Light Mode Border Colors */
+    --color-border: #e4e4e7;
+    --color-border-strong: #d4d4d8;
+    --color-border-focus: #0088ff;
+    --color-border-error: #ef4444;
+
+    /* Interactive States */
+    --color-hover: rgba(0, 136, 255, 0.08);
+    --color-active: rgba(0, 136, 255, 0.12);
+    --color-selected: rgba(0, 136, 255, 0.16);
+    --color-focus-ring: rgba(0, 136, 255, 0.4);
+
+    /* Landing CTA Gradient (#995) */
+    --gradient-cta: linear-gradient(135deg, #0055aa 0%, #6d28d9 50%, #155e75 100%);
+
+    /* Landing Step Badge & Icon Backgrounds (#995)
+     * badge = number badge (12% opacity), icon = icon wrapper (10% opacity)
+     */
+    --color-primary-badge-bg: color-mix(in srgb, #0088ff 12%, transparent);
+    --color-secondary-badge-bg: color-mix(in srgb, #8b5cf6 12%, transparent);
+    --color-primary-icon-bg: color-mix(in srgb, #0088ff 10%, transparent);
+    --color-secondary-icon-bg: color-mix(in srgb, #8b5cf6 10%, transparent);
+
+    /* Snap Guide Line Colors (#676) */
+    --snap-guide-center: #f43f5e;
+    --snap-guide-edge:   #3b82f6;
+
+    /* Component Shadows — design tokens (디자인 시스템 추출 시 함께 이동)
+     * 컴포넌트에서 인라인 rgba()를 쓰지 말고 이 변수만 참조한다:
+     *   shadow-[var(--shadow-node-selected)]
+     */
+    --shadow-node-selected: 0 0 12px rgba(59, 130, 246, 0.3);
+    --shadow-mindmap-root: 0 0 20px rgba(99, 102, 241, 0.5);
+    --shadow-dialog-glow: 0 0 40px rgba(139, 92, 246, 0.08);
+    --shadow-bottomsheet-glow: 0 -4px 30px rgba(139, 92, 246, 0.08);
+    --shadow-pricing-premium: 0 0 40px rgba(0, 136, 255, 0.2), 0 0 80px rgba(147, 51, 234, 0.1);
+    --shadow-cta-glow: 0 0 20px rgba(0, 136, 255, 0.3);
+  }
+
+  /* Dark Mode (Developer-First Strategy) */
+  [data-theme='dark'],
+  .dark {
+    /* Brand Colors (GitHub-style brightness) */
+    --color-primary-500: #58a6ff;
+    --color-secondary-500: #a78bfa;
+    --color-accent-500: #56d4dd;
+
+    /* AI Gradient (Dark Mode optimized) */
+    --gradient-ai: linear-gradient(135deg, #58a6ff 0%, #a78bfa 50%, #56d4dd 100%);
+    --glow-ai: 0 0 20px rgba(88, 166, 255, 0.4), 0 0 40px rgba(167, 139, 250, 0.2);
+
+    /* Dark Mode Surface & Background (GitHub Dark) */
+    --color-background: #0d1117;
+    --color-background-secondary: #161b22;
+    --color-surface: #161b22;
+    --color-surface-elevated: #21262d;
+    --color-surface-hover: #1c2128;
+    --color-surface-raised: #21262d;
+    --color-surface-overlay: rgba(0, 0, 0, 0.8);
+
+    /* Brand default — dark variant of primary */
+    --color-primary: #58a6ff;
+
+    /* Channel-format aliases — dark mode values */
+    --color-primary-rgb: 88 166 255;
+    --color-background-rgb: 13 17 23;
+    --color-background-secondary-rgb: 22 27 34;
+    --color-surface-rgb: 22 27 34;
+    --color-surface-hover-rgb: 28 33 40;
+    --color-surface-raised-rgb: 33 38 45;
+    --color-text-tertiary-rgb: 110 118 129;
+
+    /* Dark Mode Text Colors */
+    --color-text-primary: #f0f6fc;
+    --color-text-secondary: #8b949e;
+    --color-text-tertiary: #6e7681;
+    --color-text-disabled: #484f58;
+    --color-text-inverse: #0d1117;
+    --color-text-link: #58a6ff;
+
+    --color-button-primary: #303036;
+    --color-button-primary-foreground: #fafafa;
+    --color-button-primary-hover: #404047;
+    --color-button-primary-active: #242429;
+    --color-button-primary-border: #707079;
+    --color-button-focus: #d4d4d8;
+    --color-button-selected: #3f3f46;
+    --color-button-selected-foreground: #fafafa;
+    --color-button-selected-border: #71717a;
+
+    /* Dark Mode Border Colors */
+    --color-border: #21262d;
+    --color-border-strong: #30363d;
+
+    /* Dark Mode Interactive States */
+    --color-hover: rgba(88, 166, 255, 0.12);
+    --color-active: rgba(88, 166, 255, 0.16);
+    --color-selected: rgba(88, 166, 255, 0.2);
+
+    /* Dark Mode Canvas Node Colors */
+    --color-canvas-1: #f97583;
+    --color-canvas-2: #ffab70;
+    --color-canvas-3: #ffdf5d;
+    --color-canvas-4: #85e89d;
+    --color-canvas-5: #79c0ff;
+    --color-canvas-6: #b392f0;
+
+    /* Dark Mode Glassmorphism — lighter opacity to prevent "too dark" effect.
+     * --color-surface in dark mode is #161b22; at full opacity it is very dark
+     * over a canvas background. Lower opacity lets the canvas show through,
+     * creating the intended frosted-glass look.
+     */
+    --glass-bg-panel: rgba(22, 27, 34, 0.75);
+    --glass-bg-bar:   rgba(22, 27, 34, 0.70);
+    --glass-bg-popup: rgba(22, 27, 34, 0.82);
+    --glass-border:   rgba(33, 38, 45, 0.50);
+
+    /* Landing Step Badge & Icon Backgrounds — dark mode variants (#995) */
+    --color-primary-badge-bg: color-mix(in srgb, #58a6ff 12%, transparent);
+    --color-secondary-badge-bg: color-mix(in srgb, #a78bfa 12%, transparent);
+    --color-primary-icon-bg: color-mix(in srgb, #58a6ff 10%, transparent);
+    --color-secondary-icon-bg: color-mix(in srgb, #a78bfa 10%, transparent);
+
+    /* Snap Guide Line Colors — brighter tones for dark canvas (#676) */
+    --snap-guide-center: #fb7185;
+    --snap-guide-edge:   #60a5fa;
+
+    /* Component Shadows — Dark Mode 변형 (light 대비 약간 밝은 톤) */
+    --shadow-node-selected: 0 0 12px rgba(96, 165, 250, 0.3);
+    /* mindmap-root, dialog/bottomsheet/pricing/cta는 보라/파랑 글로우라 light 값 그대로 사용 */
+  }
+
+  /* Base HTML/Body Styles */
+  html {
+    @apply antialiased;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+      sans-serif;
+  }
+
+  body {
+    @apply min-h-screen;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    /* Theme transition — always-on for body itself */
+    transition: background-color 300ms ease, color 300ms ease;
+  }
+
+  /*
+   * Theme transition — broad property animation
+   *
+   * The .theme-transitioning class is added to <html> for exactly 320ms when
+   * applyTheme() is called. This covers all descendant elements without
+   * permanently overriding component-level transitions.
+   *
+   * CSS custom properties cannot themselves be animated, so we transition
+   * the concrete properties that consume them.
+   */
+  .theme-transitioning,
+  .theme-transitioning *,
+  .theme-transitioning *::before,
+  .theme-transitioning *::after {
+    transition-property: background-color, color, border-color, fill, stroke, box-shadow, opacity;
+    transition-duration: 300ms;
+    transition-timing-function: ease;
+  }
+
+  /* Respect user's reduced-motion preference */
+  @media (prefers-reduced-motion: reduce) {
+    body {
+      transition: none;
+    }
+
+    .theme-transitioning,
+    .theme-transitioning *,
+    .theme-transitioning *::before,
+    .theme-transitioning *::after {
+      transition: none !important;
+    }
+  }
+
+  /* Scrollbar Styling */
+  ::-webkit-scrollbar {
+    @apply w-2 h-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: var(--color-background-secondary);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--color-border-strong);
+    @apply rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-text-tertiary);
+  }
+
+  /* Focus Outline — ring 제거, border-strong만 유지 (#996) */
+  *:focus-visible {
+    @apply outline-none;
+    border-color: var(--color-border-strong);
+  }
+}
+
+@layer components {
+  /* Button Base */
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg font-medium transition-all duration-200;
+    @apply disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  /* Card */
+  .card {
+    @apply rounded-xl border;
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+  }
+
+  .card-elevated {
+    @apply rounded-xl border shadow-lg;
+    background-color: var(--color-surface-elevated);
+    border-color: var(--color-border);
+  }
+
+  /* Input Base */
+  .input {
+    @apply w-full rounded-lg border px-3 py-2 text-sm transition-colors;
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+    color: var(--color-text-primary);
+  }
+
+  .input:focus {
+    border-color: var(--color-border-strong);
+  }
+
+  .input::placeholder {
+    color: var(--color-text-tertiary);
+  }
+
+  /* Legacy CSS button uses the same action colors as the React component. */
+  .btn-ai {
+    @apply btn;
+    background-color: var(--color-button-primary);
+    color: var(--color-button-primary-foreground);
+    box-shadow: inset 0 0 0 1px var(--color-button-primary-border);
+  }
+
+  .btn-ai:hover {
+    background-color: var(--color-button-primary-hover);
+  }
+
+  .btn-ai:active {
+    background-color: var(--color-button-primary-active);
+  }
+
+  .btn-ai:focus-visible {
+    outline: 2px solid var(--color-button-focus);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  /* Text utilities */
+  .text-gradient-ai {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-ai);
+  }
+
+  /* Animation utilities */
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+
+  @keyframes glow {
+    from { box-shadow: var(--glow-ai); }
+    to   { box-shadow: var(--glow-ai-intense); }
+  }
+}

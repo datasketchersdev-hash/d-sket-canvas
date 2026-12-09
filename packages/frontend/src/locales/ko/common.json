@@ -1,0 +1,274 @@
+{
+  "appName": "D-Sket Canvas",
+  "analytics": {
+    "title": "선택 분석",
+    "description": "서비스 개선을 위해 방문한 화면 유형과 기능 이용 여부를 Google Analytics에 보낼 수 있습니다. 선택은 언제든 변경할 수 있습니다.",
+    "decline": "허용 안 함",
+    "accept": "분석 허용",
+    "privacy": "개인정보 처리방침",
+    "settings": "분석 설정"
+  },
+  "loading": "로딩 중...",
+  "save": "저장",
+  "cancel": "취소",
+  "confirm": "확인",
+  "delete": "삭제",
+  "edit": "편집",
+  "close": "닫기",
+  "done": "완료",
+  "back": "뒤로",
+  "next": "다음",
+  "previous": "이전",
+  "search": "검색",
+  "filter": "필터",
+  "reset": "초기화",
+  "retry": "다시 시도",
+  "enable": "활성화",
+  "disable": "비활성화",
+  "create": "생성",
+  "duplicate": "복제",
+  "rename": "이름 변경",
+  "move": "이동",
+  "share": "공유",
+  "export": "내보내기",
+  "import": "가져오기",
+  "open": "열기",
+  "openInNewTab": "새 탭에서 열기",
+  "profile": "프로필",
+  "signOut": "로그아웃",
+  "noResults": "결과가 없습니다",
+  "error": {
+    "generic": "오류가 발생했습니다",
+    "unexpected": "예상치 못한 오류가 발생했습니다.",
+    "tryAgain": "다시 시도해 주세요.",
+    "failedToLoad": "불러오기에 실패했습니다. 나중에 다시 시도해 주세요.",
+    "somethingWentWrong": "문제가 발생했습니다"
+  },
+  "nav": {
+    "home": "홈",
+    "settings": "설정",
+    "help": "도움말",
+    "helpCenter": "도움말 센터",
+    "billing": "결제"
+  },
+  "notification": {
+    "title": "알림",
+    "markAllRead": "모두 읽음 처리",
+    "noNotifications": "알림이 없습니다",
+    "allCaughtUp": "모든 알림을 확인했습니다!",
+    "loadMore": "더 보기",
+    "viewAll": "모든 알림 보기"
+  },
+  "time": {
+    "justNow": "방금",
+    "minutesAgo": "{{count}}분 전",
+    "hoursAgo": "{{count}}시간 전",
+    "today": "오늘",
+    "yesterday": "어제"
+  },
+  "pagination": {
+    "page": "페이지 {{current}} / {{total}}"
+  },
+  "notFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "description": "요청하신 페이지가 존재하지 않거나 이동되었습니다.",
+    "goHome": "홈으로 돌아가기",
+    "logoAriaLabel": "D-Sket Canvas 홈으로 이동"
+  },
+  "login": "로그인",
+  "share_viewer": {
+    "loading": "캔버스를 불러오는 중...",
+    "readOnly": "이 캔버스는 읽기 전용입니다",
+    "openInEditor": "편집기에서 열기",
+    "goBack": "D-Sket으로 돌아가기",
+    "viewInEditor": "편집기에서 전체 내용을 확인하세요",
+    "passwordProtected": "비밀번호로 보호된 링크",
+    "enterPassword": "계속하려면 비밀번호를 입력하세요",
+    "passwordPlaceholder": "비밀번호 입력",
+    "incorrectPassword": "비밀번호가 올바르지 않습니다.",
+    "passwordFailed": "비밀번호 확인에 실패했습니다.",
+    "verifying": "확인 중...",
+    "enter": "입장하기",
+    "canvas": "캔버스",
+    "error": {
+      "expired": "이 링크는 만료됐습니다",
+      "expiredDesc": "공유 링크의 유효 기간이 지났습니다. 링크를 다시 요청해 주세요.",
+      "revoked": "이 링크는 비활성화됐습니다",
+      "revokedDesc": "공유 링크가 취소됐습니다. 링크를 다시 요청해 주세요.",
+      "maxUses": "사용 한도를 초과한 링크입니다",
+      "maxUsesDesc": "이 공유 링크의 최대 접속 횟수에 도달했습니다. 링크를 다시 요청해 주세요.",
+      "notFound": "유효하지 않은 공유 링크입니다",
+      "notFoundDesc": "링크가 존재하지 않거나 만료됐습니다.",
+      "unknown": "공유 링크를 열 수 없습니다",
+      "unknownDesc": "알 수 없는 오류가 발생했습니다. 잠시 후 다시 시도해 주세요."
+    },
+    "role": {
+      "owner": "오너",
+      "editor": "편집",
+      "commenter": "댓글",
+      "viewer": "보기 전용"
+    },
+    "cta": {
+      "message": "나만의 캔버스를 D-Sket으로 무료로 만들어보세요",
+      "action": "무료로 시작하기",
+      "dismiss": "배너 닫기"
+    },
+    "tooManyAttempts": "너무 많이 시도했습니다. 잠시 후 다시 시도해 주세요.",
+    "seconds": "초",
+    "wait": "후 재시도"
+  },
+  "invitation": {
+    "loading": "초대를 불러오는 중...",
+    "invalid": "유효하지 않은 초대",
+    "invalidLink": "유효하지 않은 초대 링크",
+    "failedToLoad": "초대를 불러오지 못했습니다",
+    "failedToAccept": "초대를 수락하지 못했습니다",
+    "failedToDecline": "초대를 거절하지 못했습니다",
+    "goHome": "홈으로",
+    "accepted": "초대를 수락했습니다",
+    "declined": "초대를 거절했습니다",
+    "acceptedDesc": "이제 {{name}}의 {{role}}입니다. 이동 중...",
+    "declinedDesc": "이 초대를 거절했습니다. 이동 중...",
+    "expired": "만료된 초대",
+    "expiredDesc": "이 초대가 만료되었습니다. {{name}}에게 새 초대를 요청해 주세요.",
+    "youreInvited": "초대받았습니다!",
+    "invitedToJoin": "{{name}}님이 참여를 초대했습니다",
+    "asRole": "{{role}} 역할",
+    "invitedBy": "초대한 사람",
+    "unknownInviter": "알 수 없는 사용자",
+    "expiresIn": "이 초대는 {{time}} 후 만료됩니다",
+    "decline": "거절",
+    "accept": "수락",
+    "signInToAccept": "로그인하여 수락",
+    "noAccount": "아직 계정이 없으신가요?",
+    "signUp": "회원가입",
+    "goToCanvas": "D-Sket Canvas로 이동",
+    "expiration": {
+      "expired": "만료됨",
+      "lessThanHour": "1시간 미만",
+      "hours": "{{count}}시간",
+      "oneDay": "1일",
+      "days": "{{count}}일"
+    },
+    "type": {
+      "workspace": "워크스페이스",
+      "team": "팀",
+      "canvas": "캔버스",
+      "item": "항목"
+    },
+    "unknown": {
+      "workspace": "알 수 없는 워크스페이스",
+      "team": "알 수 없는 팀",
+      "canvas": "알 수 없는 캔버스",
+      "item": "알 수 없음"
+    }
+  },
+  "oauth": {
+    "authFailed": "인증 실패",
+    "oauthFailed": "OAuth 인증에 실패했습니다",
+    "invalidCallback": "잘못된 OAuth 콜백 — 필수 매개변수가 누락되었습니다",
+    "invalidProvider": "잘못된 OAuth 제공자",
+    "failedToComplete": "OAuth 로그인을 완료하지 못했습니다",
+    "authVerifyFailed": "인증 확인에 실패했습니다. 다시 로그인해 주세요.",
+    "tryAgain": "다시 시도",
+    "goHome": "홈으로",
+    "completingSignIn": "로그인 완료 중...",
+    "processing": "인증 처리 중...",
+    "checkAuthTimeout": "인증 확인 시간이 초과되었습니다. 다시 시도해 주세요."
+  },
+  "creditDisplay": {
+    "availableCredits": "사용 가능한 크레딧",
+    "criticalWarning": "크레딧이 부족합니다! 계속 생성하려면 추가 구매하세요.",
+    "lowWarning": "크레딧이 부족해지고 있습니다. 추가 구매를 고려해보세요.",
+    "breakdown": "크레딧 내역",
+    "subscription": "구독:",
+    "purchased": "구매:",
+    "bonus": "보너스:",
+    "expiringSoon": "곧 만료:",
+    "thisMonth": "이번 달:",
+    "usedOf": "{{limit}} 중 {{used}} 사용",
+    "getMoreCredits": "크레딧 추가 구매"
+  },
+  "offline": {
+    "restored": "인터넷 연결이 복원되었습니다.",
+    "disconnected": "인터넷 연결이 끊어졌습니다. 일부 기능이 제한될 수 있습니다.",
+    "dismiss": "오프라인 알림 닫기"
+  },
+  "canvasLoader": {
+    "loading": "캔버스 불러오는 중",
+    "preparing": "워크스페이스를 준비하는 중..."
+  },
+  "pendingInvitations": {
+    "title": "받은 초대",
+    "invitedToJoin": "{{name}}님이 {{target}}에 초대했습니다",
+    "fetchError": "초대 목록을 불러오지 못했습니다. 나중에 다시 시도해 주세요.",
+    "expiration": {
+      "expired": "만료됨",
+      "tomorrow": "내일 만료",
+      "inDays": "{{count}}일 후 만료",
+      "onDate": "{{date}}에 만료"
+    }
+  },
+  "nodes": "노드",
+  "node_one": "노드",
+  "node_other": "노드",
+  "edges": "엣지",
+  "edge_one": "엣지",
+  "edge_other": "엣지",
+  "planLimit": {
+    "canvas": {
+      "title": "캔버스 한도에 도달했습니다",
+      "desc": "Free 플랜에서는 캔버스를 최대 {{limit}}개까지 만들 수 있습니다.",
+      "descNoLimit": "Free 플랜의 캔버스 한도에 도달했습니다."
+    },
+    "member": {
+      "title": "팀원 한도에 도달했습니다",
+      "desc": "Free 플랜에서는 팀원을 최대 {{limit}}명까지 초대할 수 있습니다.",
+      "descNoLimit": "Free 플랜의 팀원 초대 한도에 도달했습니다."
+    },
+    "workspace": {
+      "title": "워크스페이스 한도에 도달했습니다",
+      "desc": "Free 플랜에서는 워크스페이스를 최대 {{limit}}개까지 만들 수 있습니다.",
+      "descNoLimit": "Free 플랜의 워크스페이스 한도에 도달했습니다."
+    },
+    "proFeatures": "Pro 플랜 혜택",
+    "highlights": {
+      "unlimitedCanvases": "무제한 캔버스",
+      "unlimitedMembers": "무제한 팀원 초대",
+      "aiPriority": "AI 우선 처리",
+      "versionHistory": "버전 기록"
+    },
+    "upgrade": "Pro로 업그레이드",
+    "dismiss": "나중에"
+  },
+  "errorCodes": {
+    "UNAUTHORIZED": "인증이 필요합니다",
+    "TOKEN_EXPIRED": "세션이 만료됐습니다. 다시 로그인해 주세요.",
+    "CREDIT_INSUFFICIENT": "크레딧이 부족합니다",
+    "CANVAS_NOT_FOUND": "캔버스를 찾을 수 없습니다",
+    "CANVAS_ACCESS_DENIED": "이 캔버스에 접근할 권한이 없습니다",
+    "CANVAS_EMPTY": "캔버스가 비어있습니다. 노드를 추가한 후 다시 시도해주세요.",
+    "PRO_PLAN_REQUIRED": "Pro 플랜이 필요합니다",
+    "SHARE_LINK_EXPIRED": "이 공유 링크는 만료됐습니다",
+    "SHARE_LINK_REVOKED": "이 공유 링크는 비활성화됐습니다",
+    "SHARE_LINK_PASSWORD_REQUIRED": "이 링크는 비밀번호로 보호되어 있습니다",
+    "AI_GENERATION_FAILED": "AI 생성에 실패했습니다. 다시 시도해주세요.",
+    "AI_OVERLOADED": "AI 서비스가 현재 과부하 상태입니다. 잠시 후 다시 시도해주세요.",
+    "URL_TIMEOUT": "URL 요청 시간이 초과됐습니다",
+    "URL_UNREACHABLE": "URL에 접근할 수 없습니다",
+    "HOST_UNRESOLVABLE": "호스트 이름을 확인할 수 없습니다",
+    "HOST_PRIVATE_NETWORK": "내부 네트워크 주소로의 요청은 허용되지 않습니다",
+    "VALIDATION_ERROR": "입력값이 올바르지 않습니다",
+    "INTERNAL_ERROR": "내부 오류가 발생했습니다",
+    "RATE_LIMIT_EXCEEDED": "요청이 너무 많습니다. 잠시 후 다시 시도해주세요."
+  },
+  "exportInProgress": "내보내는 중...",
+  "exportComplete": "내보내기 완료",
+  "folderTree": {
+    "ariaLabel": "폴더 트리",
+    "empty": {
+      "title": "폴더가 없습니다",
+      "description": "폴더를 만들어 캔버스를 정리해보세요"
+    }
+  }
+}

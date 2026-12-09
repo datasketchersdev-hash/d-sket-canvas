@@ -1,0 +1,57 @@
+# Self-hosted Canvas. Combine with docker-compose.yml using ./dev.sh prodlike.
+services:
+  postgres:
+    ports: !reset []
+
+  redis:
+    ports: !reset []
+
+  app:
+    restart: unless-stopped
+    networks:
+      - d-sket-canvas-network
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.fullstack
+      args:
+        VITE_API_URL: /api/v1
+        VITE_APP_ENV: production
+        VITE_SITE_URL: ${FRONTEND_URL:-http://localhost:3000}
+        VITE_CANVAS_TERMS_URL: ${VITE_CANVAS_TERMS_URL:-}
+        VITE_CANVAS_PRIVACY_URL: ${VITE_CANVAS_PRIVACY_URL:-}
+        VITE_CANVAS_GOOGLE_OAUTH_ENABLED: ${VITE_CANVAS_GOOGLE_OAUTH_ENABLED:-false}
+    env_file: ../.env
+    environment:
+      NODE_ENV: production
+      PAYMENTS_ENABLED: ${PAYMENTS_ENABLED:-false}
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:?Set JWT_REFRESH_SECRET in .env}
+      STORAGE_SECRET: ${STORAGE_SECRET:?Set STORAGE_SECRET in .env}
+      AI_ENCRYPTION_KEY: ${AI_ENCRYPTION_KEY:?Set AI_ENCRYPTION_KEY in .env}
+      PORT: 3000
+      DATABASE_HOST: postgres
+      REDIS_HOST: redis
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:3000}
+      CORS_ORIGINS: ${FRONTEND_URL:-http://localhost:3000}
+      WS_CORS_ORIGINS: ${FRONTEND_URL:-http://localhost:3000}
+      STORAGE_BASE_URL: ${STORAGE_BASE_URL:-${FRONTEND_URL:-http://localhost:3000}/api/v1/storage}
+    ports:
+      - "127.0.0.1:${CANVAS_HTTP_PORT:-3000}:3000"
+    volumes:
+      - app_logs:/app/packages/backend/logs
+      - app_storage:/app/packages/backend/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/v1/health/ready').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      start_period: 30s
+      retries: 5
+
+volumes:
+  app_logs: {}
+  app_storage: {}

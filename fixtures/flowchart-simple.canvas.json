@@ -1,0 +1,14 @@
+{
+  "nodes": [
+    { "id": "A", "type": "flowchart-start", "position": { "x": 0, "y": 0 }, "data": { "label": "Start", "type": "flowchart-start" } },
+    { "id": "B", "type": "flowchart-process", "position": { "x": 0, "y": 100 }, "data": { "label": "Process", "type": "flowchart-process" } },
+    { "id": "C", "type": "flowchart-decision", "position": { "x": 0, "y": 200 }, "data": { "label": "Decision", "type": "flowchart-decision" } },
+    { "id": "D", "type": "flowchart-end", "position": { "x": 100, "y": 300 }, "data": { "label": "End", "type": "flowchart-end" } }
+  ],
+  "edges": [
+    { "source": "A", "target": "B" },
+    { "source": "B", "target": "C" },
+    { "source": "C", "target": "D", "data": { "label": "Yes" } },
+    { "source": "C", "target": "B", "data": { "label": "No" } }
+  ]
+}

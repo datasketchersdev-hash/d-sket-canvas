@@ -1,0 +1,174 @@
+{
+  "beta": {
+    "title": "無料ベータ",
+    "remaining": "{{total}}分のうち残り{{remaining}}分",
+    "remainingWithSeconds": "{{total}}分のうち残り{{remaining}}分{{seconds}}秒",
+    "expires": "{{date}}まで",
+    "openMeeting": "会議を開く",
+    "meetingError": "会議用キャンバスを開けませんでした。もう一度お試しください。",
+    "couponLabel": "クーポンコード",
+    "redeem": "適用",
+    "retryCoupon": "クーポンの適用を再試行",
+    "couponApplied": "クーポンを適用しました。",
+    "couponRedeemed": "クーポン適用済み",
+    "couponErrors": {
+      "format": "英数字、アンダースコア、ハイフンで構成されるクーポンコードをご確認ください。",
+      "invalid": "クーポンが見つかりませんでした。",
+      "expired": "クーポンの有効期限が切れています。",
+      "exhausted": "クーポンの利用上限に達しました。",
+      "used": "このアカウントには既にクーポンが適用されています。",
+      "disabled": "現在ベータクーポンを利用できません。",
+      "request": "クーポンを適用できませんでした。しばらくしてからもう一度お試しください。"
+    },
+    "survey": {
+      "title": "任意のアンケート",
+      "open": "アンケートを開始",
+      "description": "回答は製品の改善に活用します。答えたい項目だけを選択してください。",
+      "privacy": "プライバシーポリシー",
+      "skip": "アンケートをスキップ",
+      "skipQuestion": "この質問をスキップ",
+      "close": "後で回答する",
+      "progress": "アンケートの進捗",
+      "back": "戻る",
+      "next": "次へ",
+      "clear": "選択を解除",
+      "finish": "終了",
+      "submit": "回答を保存",
+      "error": "アンケートの状態を保存できませんでした。もう一度お試しください。",
+      "questions": {
+        "role": { "label": "主にどのような仕事をしていますか？", "options": { "product": "企画・製品", "engineering": "開発・技術", "design": "デザイン", "operations": "運用・管理", "education": "教育・研究", "other": "その他" } },
+        "meetingType": { "label": "どのような会議で使いたいですか？", "options": { "team": "チームの定例会議", "project": "プロジェクト会議", "customer": "顧客との打ち合わせ", "interview": "インタビュー", "class": "授業・勉強会", "other": "その他" } },
+        "frequency": { "label": "会議の内容をどのくらいの頻度で整理しますか？", "options": { "rare": "ほとんど整理しない", "monthly": "月に1〜3回", "weekly_low": "週に1〜2回", "weekly_high": "週に3回以上" } },
+        "attendees": { "label": "通常は何人で参加しますか？", "options": { "solo": "自分だけ", "small": "2〜5人", "medium": "6〜15人", "large": "16人以上" } },
+        "workflow": { "label": "今はどうやって整理していますか？", "options": { "manual": "手書きのメモや文書", "transcription": "文字起こしや議事録ツール", "ai": "AIで要約", "none": "特に整理していない", "other": "その他" } },
+        "priority": { "label": "会議後に最も必要なものは何ですか？", "options": { "flow": "会話の流れを示す図", "actions": "決定事項と次の作業", "speakers": "発言者ごとの意見", "share": "共有・出力できる会議資料" } }
+      }
+    }
+  },
+  "search": {
+    "placeholder": "キャンバスを検索...",
+    "ariaLabel": "キャンバスを検索",
+    "resultsFor": "「{{query}}」の検索結果",
+    "clear": "クリア"
+  },
+  "sort": {
+    "label": "並び替え",
+    "modified": "更新日時",
+    "created": "作成日時",
+    "name": "名前"
+  },
+  "view": {
+    "grid": "グリッド表示",
+    "list": "リスト表示"
+  },
+  "actions": {
+    "newFolder": "新しいフォルダー",
+    "newCanvas": "新しいキャンバス",
+    "creating": "作成中...",
+    "createCanvas": "キャンバスを作成する",
+    "createFailed": "キャンバスの作成に失敗しました",
+    "defaultCanvasName": "タイトルなしキャンバス"
+  },
+  "dnd": {
+    "movedToFolder": "キャンバスをフォルダーに移動しました",
+    "movedToHome": "キャンバスをホームに移動しました",
+    "moveFailed": "キャンバスの移動に失敗しました"
+  },
+  "breadcrumb": {
+    "home": "ホーム"
+  },
+  "sections": {
+    "folders": "フォルダー",
+    "canvases": "キャンバス"
+  },
+  "empty": {
+    "noResults": "結果が見つかりませんでした",
+    "tryDifferent": "別の検索キーワードをお試しください",
+    "folderEmpty": "このフォルダーは空です",
+    "noCanvases": "キャンバスはまだありません",
+    "getStarted": "最初のキャンバスまたはフォルダーを作成して始めましょう",
+    "createFirstCanvas": "最初のキャンバスを作成",
+    "hintAI": "AI自動生成",
+    "hintTemplate": "テンプレートから開始",
+    "hintDrag": "ドラッグ＆ドロップ",
+    "readyToStart": "さあ始めましょう",
+    "chooseStart": "最初のキャンバスの作り方を選んでください",
+    "blankCanvas": "空白のキャンバス",
+    "blankCanvasDesc": "自由に始める",
+    "mindmap": "マインドマップ",
+    "mindmapDesc": "アイデアをつなぐ",
+    "flowchart": "フローチャート",
+    "flowchartDesc": "プロセスを可視化",
+    "browseAll": "全テンプレート",
+    "browseAllDesc": "50以上の専門テンプレート"
+  },
+  "welcome": {
+    "title": "D-SKET Canvasへようこそ！",
+    "description": "アイデアを視覚化し、AIでダイアグラムを作成し、リアルタイムでコラボレーションしましょう。",
+    "createFirst": "最初のキャンバスを作成",
+    "creating": "作成中...",
+    "skip": "まず見て回ります",
+    "sampleCanvasName": "最初のキャンバス",
+    "browseTemplates": "テンプレートで始める",
+    "startBlank": "空白のキャンバスで始める",
+    "featAI": "AI自動生成",
+    "featAIDesc": "テキストプロンプトからダイアグラムを自動生成",
+    "featTemplates": "豊富なテンプレート",
+    "featTemplatesDesc": "業務・教育・開発向けの専門テンプレート",
+    "featCollab": "リアルタイム協働",
+    "featCollabDesc": "チームメンバーと同時にキャンバスを編集"
+  },
+  "card": {
+    "nodes": "{{count}} ノード"
+  },
+  "help": {
+    "title": "ヘルプセンター",
+    "subtitle": "よくある質問への回答を見つけて、D-Sket Canvas の使い方を学びましょう。",
+    "searchPlaceholder": "ヘルプを検索...",
+    "faq": "よくある質問",
+    "noResults": "「{{query}}」に一致する結果が見つかりませんでした",
+    "keyboardShortcuts": "キーボードショートカット",
+    "quickLinks": "クイックリンク",
+    "documentation": "ドキュメント",
+    "communityForum": "コミュニティフォーラム",
+    "needMoreHelp": "さらにサポートが必要ですか？",
+    "supportTeamDesc": "サポートチームがお手伝いします。",
+    "contactSupport": "サポートに連絡する",
+    "shortcuts": {
+      "createCanvas": "新しいキャンバスを作成する",
+      "saveCanvas": "キャンバスを保存する",
+      "undo": "元に戻す",
+      "redo": "やり直す",
+      "panCanvas": "キャンバスをパンする",
+      "zoom": "ズームイン/アウト",
+      "deleteSelected": "選択中を削除する",
+      "selectAll": "すべて選択する",
+      "duplicateSelected": "選択中を複製する"
+    }
+  },
+  "invitation": {
+    "title": "保留中の招待",
+    "invitedYou": "{{name}} から {{target}} への参加招待が届いています",
+    "asRole": "{{role}} として",
+    "accept": "承諾する",
+    "decline": "辞退する",
+    "expired": "期限切れ",
+    "expiresTomorrow": "明日期限切れ",
+    "expiresInDays": "{{count}} 日後に期限切れ",
+    "expiresOn": "{{date}} に期限切れ"
+  },
+  "pagination": {
+    "previous": "前のページ",
+    "next": "次のページ",
+    "page": "{{page}} ページ"
+  },
+  "folderMenu": {
+    "changeColor": "カラー変更",
+    "changeIcon": "アイコン変更",
+    "moveTo": "移動...",
+    "deleteTitle": "フォルダを削除",
+    "deleteDescription": "\"{{name}}\" を削除しますか？内部のキャンバスはルートに移動します。この操作は取り消せません。",
+    "deleteSuccess": "フォルダを削除しました",
+    "deleteError": "フォルダの削除に失敗しました"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "title": "Settings",
+  "subtitle": "Manage your account settings and preferences.",
+  "tabs": {
+    "profile": "Profile",
+    "billing": "Subscription & Billing",
+    "referral": "Invite Friends",
+    "ai": "AI Settings",
+    "appearance": "Appearance",
+    "notifications": "Notifications"
+  },
+  "profile": {
+    "title": "Profile Info",
+    "name": "Name",
+    "email": "Email",
+    "changeAvatar": "Change avatar",
+    "uploadProgress": "Uploading",
+    "editName": "Edit name",
+    "save": "Save",
+    "cancel": "Cancel",
+    "avatarChanged": "Profile photo updated.",
+    "nameChanged": "Name updated.",
+    "nameError": "Failed to update name.",
+    "avatarError": "Failed to upload profile photo.",
+    "avatarTypeError": "Only image files can be uploaded.",
+    "avatarSizeError": "File must be 5MB or less.",
+    "password": {
+      "title": "Change Password",
+      "current": "Current Password",
+      "currentPlaceholder": "Enter current password",
+      "new": "New Password",
+      "newPlaceholder": "New password (8+ characters)",
+      "confirm": "Confirm New Password",
+      "confirmPlaceholder": "Re-enter new password",
+      "mismatch": "Passwords do not match",
+      "changed": "Password changed successfully.",
+      "error": "Failed to change password.",
+      "incorrectCurrent": "Current password is incorrect.",
+      "allRequired": "All fields are required.",
+      "minLength": "New password must be at least 8 characters.",
+      "submit": "Change Password",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "confirmModal": {
+        "title": "Change Password?",
+        "description": "Are you sure you want to change your password? You will need to log in again on other devices.",
+        "confirm": "Yes, Change"
+      }
+    },
+    "security": {
+      "title": "Security",
+      "twoFactor": "Two-Factor Authentication",
+      "twoFactorDesc": "Add an extra layer of security to your account",
+      "activate": "Activate",
+      "enable": "Enable 2FA",
+      "disable": "Disable 2FA",
+      "enabled": "Two-factor authentication is enabled",
+      "comingSoon": "Coming soon — 2FA support will be available in a future update.",
+      "scanQr": "Scan this QR code with your authenticator app",
+      "enterCode": "Enter the 6-digit code from your app",
+      "verify": "Verify",
+      "setupFailed": "Failed to set up 2FA",
+      "verifyFailed": "Failed to verify code. Please try again.",
+      "disableFailed": "Failed to disable 2FA"
+    }
+  },
+  "referral": {
+    "title": "Invite Friends",
+    "description": "Invite friends and you both earn 50 credits",
+    "myLink": "My Referral Link",
+    "copy": "Copy",
+    "copied": "Copied",
+    "howItWorks": "How It Works",
+    "step1": "Share your referral link with friends",
+    "step2": "When your friend accepts the workspace/team/canvas invite",
+    "step3": "You and your friend both receive <bold>50 credits</bold>!"
+  },
+  "appearance": {
+    "title": "Appearance",
+    "description": "Customize how D-Sket Canvas looks on your device.",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "description": "Choose what notifications you want to receive.",
+    "pushNotifications": "Push Notifications",
+    "pushDescription": "Receive notifications about canvas updates and mentions"
+  },
+  "language": {
+    "title": "Language & Region",
+    "description": "Set your preferred language and regional settings.",
+    "english": "English",
+    "korean": "Korean",
+    "japanese": "Japanese",
+    "chinese": "Chinese (Simplified)"
+  },
+  "speechLanguage": {
+    "title": "Speech Recognition Language",
+    "description": "Set the language for meeting speech recognition."
+  },
+  "privacy": {
+    "title": "Privacy & Security",
+    "description": "Manage your privacy and security settings.",
+    "twoFactor": "Two-Factor Authentication",
+    "twoFactorDesc": "Add an extra layer of security to your account"
+  },
+  "aiPromptStrategy": {
+    "title": "AI Prompt Strategy",
+    "description": "Choose how your prompt is sent to the AI model.",
+    "summarize": {
+      "label": "Summarize then send (default)",
+      "description": "Long prompts are automatically summarized before being sent. Saves credits and improves response quality."
+    },
+    "raw": {
+      "label": "Send as-is",
+      "description": "Prompt is sent to the AI exactly as you typed it. Recommended for detailed or precise prompts."
+    }
+  },
+  "savedSuccess": "Settings saved successfully!",
+  "saveChanges": "Save Changes",
+  "aiKeys": {
+    "title": "AI API Key Management",
+    "description": "Register your API key to use AI features without limits. Keys are stored encrypted with AES-256-GCM.",
+    "badge": {
+      "connectedTitle": "Your API Key is connected — unlimited usage",
+      "connected": "My Key Connected",
+      "unlimited": "Unlimited",
+      "proLimitTitle": "Pro plan: 50 free uses per month",
+      "proLimit": "50/month",
+      "upgradeTitle": "Upgrade to Pro or connect your API Key",
+      "upgradeRequired": "Pro Plan Required"
+    },
+    "providerSelect": "Select AI provider",
+    "loading": "Loading key info...",
+    "connected": "Connected",
+    "keyRegistered": "API Key registered",
+    "maskedLabel": "{{provider}} API Key (masked)",
+    "confirmDeleteLabel": "Confirm delete {{provider}} API Key",
+    "deleteLabel": "Delete {{provider}} API Key",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "deleteWarning": "Deleting this key will stop AI features using it. Press confirm to continue.",
+    "inputLabel": "Enter {{provider}} API Key",
+    "save": "Save",
+    "minLength": "API Key must be at least {{count}} characters",
+    "showKey": "Show API Key",
+    "hideKey": "Hide API Key",
+    "saved": "API Key has been securely registered.",
+    "getKey": "Get {{provider}} API Key",
+    "error": {
+      "unauthorized": "Authentication failed. Please sign in again.",
+      "tooMany": "Too many requests. Please try again later.",
+      "invalid": "Invalid API Key format.",
+      "conflict": "Key already registered. Delete it first to re-register.",
+      "network": "Network error. Please check your connection.",
+      "unknown": "An unknown error occurred."
+    },
+    "disclaimer": "Your API key is encrypted with AES-256-GCM and stored on our server. It is used solely for AI diagram generation in accordance with each provider's terms of service. You can delete it at any time.",
+    "providers": {
+      "anthropic": {
+        "hint": "Get Claude API Key",
+        "oauthWarning": "Console API Key only (sk-ant-api...). Subscription tokens are not supported."
+      },
+      "openai": { "hint": "Get OpenAI API Key" },
+      "gemini": { "hint": "Get Gemini API Key" }
+    },
+    "defaultSettings": {
+      "title": "Default AI Settings",
+      "description": "Set the default provider and model used when opening the AI Generate panel.",
+      "provider": "Default provider",
+      "model": "Default model",
+      "save": "Save",
+      "saved": "Default settings saved."
+    }
+  }
+}

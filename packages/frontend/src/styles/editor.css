@@ -1,0 +1,117 @@
+/* Keep the mobile editor from inheriting the page's larger 100vh minimum height. */
+@media (max-width: 767px) {
+  html:has(.editor-viewport),
+  html:has(.editor-viewport) body {
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+}
+/* Meeting agenda diagram uses the editor surface and the existing React Flow nodes. */
+.meeting-agenda-view,
+.meeting-agenda-insight {
+  --meeting-insight-bg: #f6f2fc;
+  --meeting-insight-border: #d9cbe9;
+  --meeting-insight-divider: #e2d7ef;
+  --meeting-insight-accent: #6543a0;
+}
+
+.dark .meeting-agenda-view,
+.dark .meeting-agenda-insight {
+  --meeting-insight-bg: #1a1825;
+  --meeting-insight-border: #484154;
+  --meeting-insight-divider: #383044;
+  --meeting-insight-accent: #c2acff;
+}
+
+.meeting-agenda-node {
+  min-height: 62px;
+  border: 1px solid #5598ab;
+  border-radius: 8px;
+  background: #e9f4f8;
+  color: var(--color-text-primary);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.meeting-agenda-node[data-tone='violet'] {
+  border-color: #8f7abf;
+  background: #f1edfb;
+}
+
+.dark .meeting-agenda-node {
+  background: #101f29;
+}
+
+.dark .meeting-agenda-node[data-tone='violet'] {
+  background: #1a192c;
+}
+
+.meeting-agenda-node[data-kind='topic'] {
+  min-height: 84px;
+  border-width: 2px;
+  border-radius: 50%;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .meeting-agenda-node[data-kind='detail'],
+  .meeting-agenda-node[data-kind='topic'] {
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+
+  .meeting-agenda-node[data-kind='detail'] .meeting-agenda-label,
+  .meeting-agenda-node[data-kind='topic'] .meeting-agenda-label {
+    -webkit-line-clamp: 4;
+  }
+}
+
+.meeting-agenda-node[data-kind='check'] {
+  min-height: 35px;
+  border-color: #d6b16f;
+  background: #fff8e6;
+  color: #725719;
+  font-size: 0.8125rem;
+}
+
+.meeting-agenda-node[data-kind='check'] > :is(button, div) {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.dark .meeting-agenda-node[data-kind='check'] {
+  border-color: #41392f;
+  background: #201e1c;
+  color: #f4c371;
+}
+
+.meeting-agenda-insight {
+  border: 1px solid var(--meeting-insight-border);
+  border-radius: 8px;
+  background: var(--meeting-insight-bg);
+  color: var(--color-text-primary);
+}
+
+.meeting-agenda-view .react-flow__node-text {
+  pointer-events: auto !important;
+}
+
+.meeting-agenda-view .react-flow__controls-button {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  fill: currentColor;
+}
+
+.meeting-agenda-accent {
+  color: var(--meeting-insight-accent);
+}
+
+.meeting-agenda-view button:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: 2px;
+}

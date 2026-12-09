@@ -1,0 +1,98 @@
+# Docker Compose configuration for test database
+# Usage:
+#   docker compose -f docker/docker-compose.test.yml up -d
+#   docker compose -f docker/docker-compose.test.yml run --rm test-runner
+
+services:
+  test-runner:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.backend
+      target: builder
+    working_dir: /app/packages/backend
+    command: >
+      sh -lc "pnpm test --runInBand --forceExit src/gateways/__tests__/*.spec.ts"
+    environment:
+      NODE_ENV: test
+      TEST_DATABASE_HOST: test-db
+      TEST_DATABASE_PORT: 5432
+      TEST_DATABASE_USER: test
+      TEST_DATABASE_PASSWORD: test
+      TEST_DATABASE_NAME: dsket_test
+      TEST_REDIS_HOST: test-redis
+      TEST_REDIS_PORT: 6379
+    depends_on:
+      test-db:
+        condition: service_healthy
+      test-redis:
+        condition: service_healthy
+    networks:
+      - test-network
+
+  test-db:
+    image: postgres:15-alpine
+    container_name: dsket-test-db
+    environment:
+      POSTGRES_DB: dsket_test
+      POSTGRES_USER: test
+      POSTGRES_PASSWORD: test
+      # Performance optimizations for testing
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+    ports:
+      - "5433:5432"
+    # Use tmpfs for faster I/O (data is not persisted)
+    tmpfs:
+      - /var/lib/postgresql/data
+    # Health check for container readiness
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U test -d dsket_test"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 256M
+    # PostgreSQL performance tuning for tests
+    command: >
+      postgres
+      -c shared_buffers=128MB
+      -c max_connections=100
+      -c work_mem=4MB
+      -c maintenance_work_mem=64MB
+      -c effective_cache_size=256MB
+      -c synchronous_commit=off
+      -c fsync=off
+      -c full_page_writes=off
+      -c log_statement=none
+      -c log_min_messages=warning
+    networks:
+      - test-network
+
+  # Optional: Redis for testing cache operations
+  test-redis:
+    image: redis:7-alpine
+    container_name: dsket-test-redis
+    ports:
+      - "6380:6379"
+    tmpfs:
+      - /data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+    networks:
+      - test-network
+
+networks:
+  test-network:
+    driver: bridge

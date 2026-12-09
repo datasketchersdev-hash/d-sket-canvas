@@ -1,0 +1,116 @@
+/* ─── Diagram Type Visual Differentiation (#31/#32) ─────────────────────── */
+
+/* Flowchart — blue/indigo palette, structured */
+.diagram-flowchart .react-flow__node {
+  --diagram-accent: var(--color-primary-500);
+}
+
+/* Mindmap — warm purple/violet, organic */
+.diagram-mindmap .react-flow__node {
+  --diagram-accent: var(--color-secondary-500);
+}
+
+/* ERD — teal/emerald, technical */
+.diagram-erd .react-flow__node {
+  --diagram-accent: var(--color-accent-500);
+}
+
+/* Sequence — amber/orange, sequential */
+.diagram-sequence .react-flow__node {
+  --diagram-accent: var(--color-warning-500);
+}
+
+/* Flowchart edges: step (right-angle) connectors */
+.diagram-flowchart .react-flow__edge-path {
+  stroke: var(--color-primary-400);
+}
+
+/* Mindmap edges: organic bezier, thinner */
+.diagram-mindmap .react-flow__edge-path {
+  stroke: var(--color-secondary-400);
+  stroke-width: 1.5;
+}
+
+/* ERD edges: straight lines, technical */
+.diagram-erd .react-flow__edge-path {
+  stroke: var(--color-accent-600);
+}
+
+/* Sequence edges: dashed step connectors */
+.diagram-sequence .react-flow__edge-path {
+  stroke: var(--color-warning-500);
+  stroke-dasharray: 6 3;
+}
+
+/* ─── Multi-select: hide individual node selection UI ────────────────────── */
+
+/* 다중 선택 시 개별 노드 선택 UI 숨기기 — 바운딩 박스만 표시 */
+.multi-select .react-flow__node.selected {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.multi-select .react-flow__node.selected .react-flow__resize-control {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.multi-select .react-flow__node.selected [class*="ring-primary"] {
+  --tw-ring-opacity: 0 !important;
+}
+
+/* ─── 1-hop 하이라이트 모드 (#1143) ──────────────────────────────────────── */
+
+/* 선택된 노드 자체 — 기존 selected 스타일 유지, 명시적 opacity 1 */
+.react-flow__node.one-hop-selected {
+  opacity: 1;
+  transition: opacity 0.15s ease;
+}
+
+/* 직접 연결된(1-hop) 이웃 노드 */
+.react-flow__node.one-hop-neighbor {
+  opacity: 1;
+  transition: opacity 0.15s ease;
+}
+
+/* 연관 없는 노드 — dim */
+.react-flow__node.one-hop-dimmed {
+  opacity: 0.2;
+  transition: opacity 0.15s ease;
+}
+
+/* 직접 연결된 엣지 */
+.react-flow__edge.one-hop-edge-neighbor .react-flow__edge-path,
+.react-flow__edge.one-hop-edge-neighbor .react-flow__edge-interaction {
+  opacity: 1;
+  transition: opacity 0.15s ease;
+}
+
+/* 연관 없는 엣지 — dim */
+.react-flow__edge.one-hop-dimmed .react-flow__edge-path,
+.react-flow__edge.one-hop-dimmed .react-flow__edge-interaction {
+  opacity: 0.1;
+  transition: opacity 0.15s ease;
+}
+
+/* ─── ReactFlow 캔버스 커서 스타일 — Obsidian 스타일 ─────────────────────── */
+
+.react-flow__pane {
+  cursor: default !important;
+}
+
+/* 가운데/오른쪽 버튼으로 드래그 시 grab 커서 */
+.react-flow__pane.dragging {
+  cursor: grabbing !important;
+}
+
+/* Handle 커서 - 손가락 (연결 표시) */
+.react-flow__handle.connectionindicator {
+  cursor: pointer !important;
+}
+
+/* 연결 중일 때도 pointer 유지 */
+.react-flow__handle.connectingfrom,
+.react-flow__handle.connectingto {
+  cursor: pointer !important;
+}

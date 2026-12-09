@@ -1,0 +1,166 @@
+{
+  "canvasGeneratedSuccess": "キャンバスが正常に生成されました！",
+  "loading": "キャンバスを読み込み中...",
+  "failedToLoad": "キャンバスの読み込みに失敗しました",
+  "goBackHome": "ホームに戻る",
+  "canvasCrashed": "キャンバスがクラッシュしました",
+  "tryAgain": "再試行する",
+  "goHome": "ホームに戻る",
+  "undone": "元に戻しました: {{description}}",
+  "redone": "やり直しました: {{description}}",
+  "itemsDeleted": "{{count}}件のアイテムが削除されました",
+  "undo": "元に戻す",
+  "restoringVersion": "バージョンを復元中...",
+  "history": {
+    "title": "履歴",
+    "refresh": "履歴を更新する",
+    "close": "履歴を閉じる",
+    "searchPlaceholder": "履歴を検索...",
+    "filters": "フィルター",
+    "clearAll": "すべてクリア",
+    "filterByUser": "ユーザーで絞り込む",
+    "allUsers": "すべてのユーザー",
+    "filterByType": "種類で絞り込む",
+    "noHistory": "履歴はまだありません",
+    "startEditing": "編集を開始すると変更内容がここに表示されます",
+    "noMatchingEntries": "フィルターに一致するエントリーがありません",
+    "loadingHistory": "履歴を読み込み中...",
+    "loadMore": "さらに読み込む",
+    "entries": "{{count}} 件のエントリー",
+    "currentVersion": "現在: v{{version}}",
+    "changes_one": "{{count}} 件の変更",
+    "changes_other": "{{count}} 件の変更",
+    "loadError": "履歴の読み込みに失敗しました",
+    "retry": "再試行",
+    "today": "今日",
+    "yesterday": "昨日",
+    "clearFilters": "フィルターをクリア",
+    "active": "アクティブ"
+  },
+  "comment": {
+    "panelTitle": "コメント",
+    "placeholder": "コメントを入力...",
+    "send": "送信",
+    "reply": "返信",
+    "edit": "編集",
+    "delete": "削除",
+    "resolve": "解決済みにする",
+    "unresolve": "未解決に戻す",
+    "show": "コメントを表示",
+    "hide": "コメントを非表示"
+  },
+  "export": {
+    "title": "エクスポート",
+    "import": "インポート"
+  },
+  "ai": {
+    "title": "AI 生成",
+    "diagramType": "ダイアグラムの種類",
+    "describe": "説明",
+    "describePlaceholder": "作成したいものを説明してください...",
+    "generate": "生成する",
+    "promptTooShort": "プロンプトは {{count}} 文字以上入力してください",
+    "promptTooLong": "プロンプトが最大文字数 {{count}} を超えています",
+    "availableCredits": "利用可能なクレジット",
+    "getMoreCredits": "クレジットを追加購入する",
+    "estimatedCost": "推定コスト:",
+    "credits": "クレジット",
+    "balance": "残高:",
+    "creditBreakdown": "クレジット内訳",
+    "subscription": "サブスクリプション:",
+    "purchased": "購入済み:",
+    "bonus": "ボーナス:",
+    "expiringSoon": "まもなく期限切れ:",
+    "lowCreditWarning": "クレジットが少なくなっています。追加購入をご検討ください。",
+    "criticalCreditWarning": "クレジットが残りわずかです！生成を続けるには追加購入してください。",
+    "noTemplates": "選択した種類のテンプレートがありません"
+  },
+  "autoSave": {
+    "blocked": "繰り返しの失敗により自動保存が無効になりました。変更を失わないよう手動で保存してください。",
+    "saveNow": "今すぐ保存"
+  },
+  "guest": {
+    "bannerTitle": "ゲストモード",
+    "bannerMessage": "編集内容はこのブラウザに保存されます。ワークスペース保存、共有、AI、会議はログイン後に使えます。",
+    "signIn": "ログイン",
+    "continueEditing": "編集を続ける",
+    "gateTitle": "{{action}} を使うにはログインが必要です",
+    "gateMessage": "ゲストモードではローカルのキャンバス編集のみ利用できます。ログイン中も現在の作業はこのブラウザに保持されます。",
+    "claimTitle": "ゲストキャンバスを保存しますか？",
+    "claimMessage": "このブラウザにゲストモードの作業があります。ワークスペースに保存すると他の端末でも編集を続けられます。",
+    "claimSummary": "{{name}}・{{count}} 個のノード",
+    "saveToWorkspace": "ワークスペースに保存",
+    "later": "後で",
+    "discard": "削除",
+    "claimSuccess": "ゲストキャンバスをワークスペースに保存しました。",
+    "claimError": "ゲストキャンバスの保存に失敗しました",
+    "nodeLimitTitle": "ゲストモードのノード上限に達しました",
+    "nodeLimitMessage": "{{count}} 個を超えるノードを作成するにはログインしてください。",
+    "actions": {
+      "ai": "AI",
+      "history": "履歴",
+      "meeting": "会議",
+      "share": "共有",
+      "save": "ワークスペース保存"
+    }
+  },
+  "minimap": {
+    "show": "ミニマップを表示",
+    "hide": "ミニマップを非表示"
+  },
+  "grid": {
+    "show": "グリッドを表示",
+    "hide": "グリッドを非表示"
+  },
+  "connection": {
+    "tapToConnect": "接続するノードをタップしてください"
+  },
+  "selection": {
+    "nodesSelected_one": "{{count}} 個のノードを選択中",
+    "nodesSelected_other": "{{count}} 個のノードを選択中"
+  },
+  "importPosition": {
+    "title": "キャンバスで位置を選択してください",
+    "hint": "クリックしてノードを配置",
+    "cancel": "キャンセル"
+  },
+  "upload": {
+    "dropHere": "画像をここにドロップ",
+    "supportedFormats": "対応形式: PNG、JPG、GIF、WebP、SVG",
+    "uploading": "{{total}} 個中 {{current}} 個目のファイルをアップロード中...",
+    "complete": "{{total}} 個のファイルのアップロードが完了しました",
+    "error": "アップロード失敗: {{message}}"
+  },
+  "ws": {
+    "disconnected": {
+      "title": "リアルタイム接続が切れました",
+      "message": "共同編集を一時停止しています。再接続を試みています。画面を離れる前に保存状況を確認してください。"
+    },
+    "reconnected": {
+      "title": "リアルタイム接続が復旧しました"
+    }
+  },
+  "conflict": {
+    "types": {
+      "content": "内容の競合",
+      "position": "位置の競合",
+      "delete": "削除の競合",
+      "edit": "編集の競合"
+    },
+    "descriptions": {
+      "content": "同じ要素の内容が同時に編集されました。どの変更を適用するか選択してください。",
+      "position": "同じノードが同時に移動されました。最終的な位置を選択してください。",
+      "delete": "他のユーザーが削除した要素を編集しようとしました。処理方法を選択してください。",
+      "default": "他のユーザーと同時に編集が発生しました。"
+    },
+    "keepMine": "自分の変更を保持",
+    "useServer": "サーバーバージョンを使用",
+    "tryMerge": "マージを試みる",
+    "recommended": "推奨",
+    "mergeHint": "両方の変更のフィールドが重複していないため、自動的にマージできます。",
+    "mergePreview": "マージ結果のプレビュー",
+    "cancel": "キャンセル",
+    "apply": "適用",
+    "close": "閉じる"
+  }
+}

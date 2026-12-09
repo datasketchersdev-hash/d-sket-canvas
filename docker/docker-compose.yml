@@ -1,0 +1,151 @@
+# D-Sket Canvas infrastructure. Application layers are in docker-compose.dev.yml and docker-compose.app.yml.
+
+# 공통 볼륨/네트워크/재시작 정책을 재사용하기 위한 YAML 앵커
+x-dsket-infra-service: &dsket_infra_service
+  restart: unless-stopped
+  networks:
+    - d-sket-canvas-network
+
+services:
+  # ==========================================================================
+  # PostgreSQL Database
+  # ==========================================================================
+  postgres:
+    <<: *dsket_infra_service
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: ${DATABASE_USER:-canvas}
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD:?Set DATABASE_PASSWORD in .env}
+      POSTGRES_DB: ${DATABASE_NAME:-canvas_dev}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ==========================================================================
+  # Redis Cache & Pub/Sub
+  # ==========================================================================
+  redis:
+    <<: *dsket_infra_service
+    image: redis:7-alpine
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ==========================================================================
+  # Redis Commander (Redis GUI - Optional)
+  # ==========================================================================
+  redis-commander:
+    <<: *dsket_infra_service
+    image: rediscommander/redis-commander:latest
+    environment:
+      REDIS_HOSTS: local:redis:6379
+    ports:
+      - "127.0.0.1:8081:8081"
+    depends_on:
+      - redis
+    profiles:
+      - tools
+
+  # ==========================================================================
+  # pgAdmin (PostgreSQL GUI - Optional)
+  # ==========================================================================
+  pgadmin:
+    <<: *dsket_infra_service
+    image: dpage/pgadmin4:latest
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@canvas.local
+      PGADMIN_DEFAULT_PASSWORD: admin
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+    ports:
+      - "127.0.0.1:5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      - postgres
+    profiles:
+      - tools
+
+  # ==========================================================================
+  # Whisper STT Server (Self-hosted faster-whisper)
+  # ==========================================================================
+  # CPU mode (default) — 로컬 개발/CI용
+  whisper:
+    profiles: [local-whisper]
+    <<: *dsket_infra_service
+    build:
+      context: ../services/whisper
+      dockerfile: Dockerfile
+    environment:
+      WHISPER_MODEL: base
+      WHISPER_DEVICE: cpu
+      WHISPER_COMPUTE: int8
+    ports:
+      - "127.0.0.1:9100:9100"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:9100/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  # GPU mode — 운영 서버용 (docker compose --profile gpu up whisper-gpu)
+  whisper-gpu:
+    <<: *dsket_infra_service
+    build:
+      context: ../services/whisper
+      dockerfile: Dockerfile
+      args:
+        BASE_IMAGE: nvidia/cuda:12.4.0-runtime-ubuntu22.04
+    environment:
+      WHISPER_MODEL: large-v3-turbo
+      WHISPER_DEVICE: cuda
+      WHISPER_COMPUTE: float16
+    ports:
+      - "127.0.0.1:9100:9100"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:9100/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+    profiles:
+      - gpu
+    networks:
+      - d-sket-canvas-network
+
+# ==========================================================================
+# Networks
+# ==========================================================================
+networks:
+  d-sket-canvas-network:
+    driver: bridge
+
+# ==========================================================================
+# Volumes
+# ==========================================================================
+volumes:
+  postgres_data: {}
+  redis_data: {}
+  pgadmin_data: {}

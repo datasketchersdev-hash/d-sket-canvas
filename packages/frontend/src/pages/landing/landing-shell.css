@@ -1,0 +1,99 @@
+@import './landing-fonts.css';
+
+.canvas-landing {
+  --lp-width: 1240px;
+  --lp-section-title-size: clamp(1.625rem, 2.5vw, 2.25rem);
+  --lp-ink: var(--color-text-primary);
+  --lp-muted: var(--color-text-secondary);
+  --lp-line: var(--color-border);
+  --lp-paper: var(--color-background);
+  --lp-surface: var(--color-background-secondary);
+  --lp-blue: var(--color-primary-600);
+  min-height: 100dvh;
+  color: var(--lp-ink);
+  background: var(--lp-paper);
+  font-family: 'Canvas Landing Hangul', 'Pretendard Std Variable', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+
+.canvas-landing:lang(ja) {
+  font-family: 'Canvas Landing Hangul', 'Pretendard Std Variable', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', system-ui, sans-serif;
+  word-break: normal;
+}
+
+.dark .canvas-landing {
+  --lp-blue: var(--color-primary);
+}
+
+.canvas-landing :focus-visible { outline: 3px solid var(--color-button-focus); outline-offset: 4px; }
+.canvas-landing :is(#workflow, #pricing, #main-content) { scroll-margin-top: 76px; }
+.lp-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--lp-paper);
+  border-bottom: 1px solid var(--lp-line);
+}
+.lp-header-inner {
+  width: min(var(--lp-width), calc(100% - clamp(40px, 8vw, 112px)));
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+.lp-header-inner { min-height: 66px; gap: clamp(24px, 5vw, 76px); }
+.lp-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--lp-ink);
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: -.045em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.lp-account-links {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: 18px;
+  color: var(--lp-ink);
+  font-size: 14px;
+  font-weight: 550;
+}
+.lp-account-links > a:not(.lp-signup), .lp-account-links > button { color: inherit; }
+.lp-header :is(a, button) { text-decoration: none; }
+.lp-header a:not(.lp-signup):hover { color: var(--lp-blue); }
+.lp-account-links .lp-signup {
+  min-height: 38px;
+  padding: 0 16px;
+}
+.lp-install { min-height: 40px; padding-inline: 0; font: inherit; }
+.lp-skip-link {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  z-index: 2;
+  transform: translateY(-200%);
+  padding: 10px 14px;
+  border-radius: 5px;
+  background: var(--lp-paper);
+  color: var(--lp-ink);
+}
+.lp-skip-link:focus { transform: none; }
+@media (max-width: 720px) {
+  .lp-header-inner { min-height: 59px; gap: 12px; }
+  .lp-wordmark { font-size: 18px; gap: 7px; }
+  .lp-account-links { gap: 12px; font-size: 13px; }
+  .lp-install { min-width: 30px; justify-content: center; }
+  .lp-install-label { display: none; }
+}
+@media (max-width: 380px) {
+  .lp-header-inner { width: calc(100% - 24px); gap: 5px; }
+  .lp-header .lp-wordmark { font-size: 16px; }
+  .lp-header .lp-wordmark img { width: 24px; height: 24px; }
+  .lp-account-links { gap: 7px; }
+  .lp-account-links .lp-signup { padding-inline: 10px; }
+}

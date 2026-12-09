@@ -1,0 +1,29 @@
+@keyframes beta-survey-forward {
+  from {
+    opacity: 0;
+    transform: translateX(0.875rem);
+  }
+}
+
+@keyframes beta-survey-back {
+  from {
+    opacity: 0;
+    transform: translateX(-0.875rem);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-survey-direction='forward'] {
+    animation: beta-survey-forward 185ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  [data-survey-direction='back'] {
+    animation: beta-survey-back 185ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-beta-survey-dialog][data-state] {
+    animation: none;
+  }
+}

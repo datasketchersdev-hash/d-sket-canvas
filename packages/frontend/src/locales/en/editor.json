@@ -1,0 +1,166 @@
+{
+  "canvasGeneratedSuccess": "Canvas generated successfully!",
+  "loading": "Loading canvas...",
+  "failedToLoad": "Failed to load canvas",
+  "goBackHome": "Go back home",
+  "canvasCrashed": "Canvas crashed",
+  "tryAgain": "Try Again",
+  "goHome": "Go Home",
+  "undone": "Undone: {{description}}",
+  "redone": "Redone: {{description}}",
+  "itemsDeleted": "{{count}} items deleted",
+  "undo": "Undo",
+  "restoringVersion": "Restoring version...",
+  "history": {
+    "title": "History",
+    "refresh": "Refresh history",
+    "close": "Close history",
+    "searchPlaceholder": "Search history...",
+    "filters": "Filters",
+    "clearAll": "Clear all",
+    "filterByUser": "Filter by user",
+    "allUsers": "All users",
+    "filterByType": "Filter by type",
+    "noHistory": "No history yet",
+    "startEditing": "Start editing to see changes here",
+    "noMatchingEntries": "No entries match your filters",
+    "loadingHistory": "Loading history...",
+    "loadMore": "Load more",
+    "entries": "{{count}} entries",
+    "currentVersion": "Current: v{{version}}",
+    "changes_one": "{{count}} change",
+    "changes_other": "{{count}} changes",
+    "loadError": "Failed to load history",
+    "retry": "Retry",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "clearFilters": "Clear filters",
+    "active": "Active"
+  },
+  "comment": {
+    "panelTitle": "Comments",
+    "placeholder": "Write a comment...",
+    "send": "Send",
+    "reply": "Reply",
+    "edit": "Edit",
+    "delete": "Delete",
+    "resolve": "Resolve",
+    "unresolve": "Unresolve",
+    "show": "Show comments",
+    "hide": "Hide comments"
+  },
+  "export": {
+    "title": "Export",
+    "import": "Import"
+  },
+  "ai": {
+    "title": "AI Generate",
+    "diagramType": "Diagram Type",
+    "describe": "Describe",
+    "describePlaceholder": "Describe what you want to create...",
+    "generate": "Generate",
+    "promptTooShort": "Prompt must be at least {{count}} characters",
+    "promptTooLong": "Prompt exceeds maximum length of {{count}} characters",
+    "availableCredits": "Available Credits",
+    "getMoreCredits": "Get More Credits",
+    "estimatedCost": "Estimated cost:",
+    "credits": "credits",
+    "balance": "Balance:",
+    "creditBreakdown": "Credit Breakdown",
+    "subscription": "Subscription:",
+    "purchased": "Purchased:",
+    "bonus": "Bonus:",
+    "expiringSoon": "Expiring soon:",
+    "lowCreditWarning": "Your credits are running low. Consider purchasing more.",
+    "criticalCreditWarning": "Credits running low! Purchase more to continue generating.",
+    "noTemplates": "No templates available for selected type"
+  },
+  "autoSave": {
+    "blocked": "Auto-save disabled after repeated failures. Save manually to avoid losing changes.",
+    "saveNow": "Save Now"
+  },
+  "guest": {
+    "bannerTitle": "Guest mode",
+    "bannerMessage": "Editing is saved on this browser. Sign in to save to your workspace, share, use AI, or start meetings.",
+    "signIn": "Sign in",
+    "continueEditing": "Keep editing",
+    "gateTitle": "Sign in to use {{action}}",
+    "gateMessage": "Guest mode supports local canvas editing only. Your current work stays on this browser while you sign in.",
+    "claimTitle": "Save your guest canvas?",
+    "claimMessage": "You have work from guest mode on this browser. Save it to your workspace to keep editing across devices.",
+    "claimSummary": "{{name}} · {{count}} nodes",
+    "saveToWorkspace": "Save to workspace",
+    "later": "Later",
+    "discard": "Discard",
+    "claimSuccess": "Guest canvas saved to your workspace.",
+    "claimError": "Failed to save guest canvas",
+    "nodeLimitTitle": "Guest node limit reached",
+    "nodeLimitMessage": "Sign in to create more than {{count}} nodes.",
+    "actions": {
+      "ai": "AI",
+      "history": "history",
+      "meeting": "meetings",
+      "share": "sharing",
+      "save": "workspace save"
+    }
+  },
+  "minimap": {
+    "show": "Show minimap",
+    "hide": "Hide minimap"
+  },
+  "grid": {
+    "show": "Show grid",
+    "hide": "Hide grid"
+  },
+  "connection": {
+    "tapToConnect": "Tap a node to connect"
+  },
+  "selection": {
+    "nodesSelected_one": "{{count}} node selected",
+    "nodesSelected_other": "{{count}} nodes selected"
+  },
+  "importPosition": {
+    "title": "Select a position on the canvas",
+    "hint": "Click to place the node",
+    "cancel": "Cancel"
+  },
+  "upload": {
+    "dropHere": "Drop images here",
+    "supportedFormats": "Supported formats: PNG, JPG, GIF, WebP, SVG",
+    "uploading": "Uploading file {{current}} of {{total}}...",
+    "complete": "{{total}} files uploaded",
+    "error": "Upload failed: {{message}}"
+  },
+  "conflict": {
+    "types": {
+      "content": "Content conflict",
+      "position": "Position conflict",
+      "delete": "Delete conflict",
+      "edit": "Edit conflict"
+    },
+    "descriptions": {
+      "content": "The same element's content was modified simultaneously. Please choose which change to apply.",
+      "position": "The same node was moved simultaneously. Please choose the final position.",
+      "delete": "You tried to modify an element that another user deleted. Please choose how to handle this.",
+      "default": "A simultaneous edit occurred with another user."
+    },
+    "keepMine": "Keep my changes",
+    "useServer": "Use server version",
+    "tryMerge": "Try merge",
+    "recommended": "Recommended",
+    "mergeHint": "The fields in both changes do not overlap, so they can be merged automatically.",
+    "mergePreview": "Merge result preview",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "close": "Close"
+  },
+  "ws": {
+    "disconnected": {
+      "title": "Realtime connection lost",
+      "message": "Collaboration is temporarily paused. We are trying to reconnect. Check the save status before leaving."
+    },
+    "reconnected": {
+      "title": "Realtime connection restored"
+    }
+  }
+}

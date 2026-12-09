@@ -1,0 +1,2 @@
+# TypeORM migration files will be stored here
+# Run `npm run migration:generate` to create new migrations

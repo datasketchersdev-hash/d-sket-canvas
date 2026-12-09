@@ -1,0 +1,15 @@
+/* ── Frontend Styles 진입점 ────────────────────────────────────────────────
+ * main.tsx에서 import. 디자인 시스템 글로벌(토큰/베이스/유틸) +
+ * frontend 도메인 전용 CSS(diagram/landing/markdown)를 한 번에 로드.
+ *
+ * 디자인 시스템 토큰을 바꿀 때는 packages/design-system/src/styles/globals.css
+ * 또는 tailwind-preset.ts를 수정한다 — 이 파일은 import 진입점만 담당.
+ * ─────────────────────────────────────────────────────────────────────────── */
+
+/* 1) 디자인 시스템 글로벌 (CSS 변수, 베이스 스타일, glass/animations) */
+@import '@d-sket/design-system/styles/globals.css';
+
+/* 2) Frontend 도메인 전용 CSS (canvas diagram, landing page, markdown 렌더) */
+@import './diagram.css';
+@import './landing.css';
+@import './markdown.css';

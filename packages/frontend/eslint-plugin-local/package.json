@@ -1,0 +1,13 @@
+{
+  "name": "eslint-plugin-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repo-local ESLint rules for @d-sket/canvas-frontend",
+  "main": "index.cjs",
+  "scripts": {
+    "test": "node --test __tests__"
+  },
+  "peerDependencies": {
+    "eslint": ">=8"
+  }
+}

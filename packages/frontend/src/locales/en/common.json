@@ -1,0 +1,274 @@
+{
+  "appName": "D-Sket Canvas",
+  "analytics": {
+    "title": "Optional analytics",
+    "description": "Allow Google Analytics to receive page categories and feature usage to help improve Canvas. You can change your choice at any time.",
+    "decline": "Decline",
+    "accept": "Allow analytics",
+    "privacy": "Privacy policy",
+    "settings": "Analytics settings"
+  },
+  "loading": "Loading...",
+  "save": "Save",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "delete": "Delete",
+  "edit": "Edit",
+  "close": "Close",
+  "done": "Done",
+  "back": "Back",
+  "next": "Next",
+  "previous": "Previous",
+  "search": "Search",
+  "filter": "Filter",
+  "reset": "Reset",
+  "retry": "Retry",
+  "enable": "Enable",
+  "disable": "Disable",
+  "create": "Create",
+  "duplicate": "Duplicate",
+  "rename": "Rename",
+  "move": "Move",
+  "share": "Share",
+  "export": "Export",
+  "import": "Import",
+  "open": "Open",
+  "openInNewTab": "Open in New Tab",
+  "profile": "Profile",
+  "signOut": "Sign out",
+  "noResults": "No results",
+  "error": {
+    "generic": "An error occurred",
+    "unexpected": "An unexpected error occurred.",
+    "tryAgain": "Please try again.",
+    "failedToLoad": "Failed to load items. Please try again later.",
+    "somethingWentWrong": "Something went wrong"
+  },
+  "nav": {
+    "home": "Home",
+    "settings": "Settings",
+    "help": "Help",
+    "helpCenter": "Help Center",
+    "billing": "Billing"
+  },
+  "notification": {
+    "title": "Notifications",
+    "markAllRead": "Mark all read",
+    "noNotifications": "No notifications",
+    "allCaughtUp": "You're all caught up!",
+    "loadMore": "Load more",
+    "viewAll": "View all notifications"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{{count}}m ago",
+    "hoursAgo": "{{count}}h ago",
+    "today": "Today",
+    "yesterday": "Yesterday"
+  },
+  "pagination": {
+    "page": "Page {{current}} / {{total}}"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "goHome": "Go back home",
+    "logoAriaLabel": "Go to D-Sket Canvas home"
+  },
+  "login": "Sign in",
+  "share_viewer": {
+    "loading": "Loading canvas...",
+    "readOnly": "This canvas is read-only",
+    "openInEditor": "Open in editor",
+    "goBack": "Go to D-Sket",
+    "viewInEditor": "View full content in the editor",
+    "passwordProtected": "Password-protected link",
+    "enterPassword": "Enter password to continue",
+    "passwordPlaceholder": "Enter password",
+    "incorrectPassword": "Incorrect password.",
+    "passwordFailed": "Password verification failed.",
+    "verifying": "Verifying...",
+    "enter": "Enter",
+    "canvas": "Canvas",
+    "error": {
+      "expired": "This link has expired",
+      "expiredDesc": "The share link has passed its validity period. Please request the link again.",
+      "revoked": "This link has been deactivated",
+      "revokedDesc": "The share link has been revoked. Please request the link again.",
+      "maxUses": "This link has exceeded its usage limit",
+      "maxUsesDesc": "The maximum access count for this share link has been reached. Please request the link again.",
+      "notFound": "Invalid share link",
+      "notFoundDesc": "The link does not exist or has expired.",
+      "unknown": "Cannot open share link",
+      "unknownDesc": "An unknown error occurred. Please try again later."
+    },
+    "role": {
+      "owner": "Owner",
+      "editor": "Editor",
+      "commenter": "Commenter",
+      "viewer": "View only"
+    },
+    "cta": {
+      "message": "Create your own canvas for free with D-Sket",
+      "action": "Get started free",
+      "dismiss": "Dismiss banner"
+    },
+    "tooManyAttempts": "Too many attempts. Please try again later.",
+    "seconds": "s",
+    "wait": "to retry"
+  },
+  "invitation": {
+    "loading": "Loading invitation...",
+    "invalid": "Invalid Invitation",
+    "invalidLink": "Invalid invitation link",
+    "failedToLoad": "Failed to load invitation",
+    "failedToAccept": "Failed to accept invitation",
+    "failedToDecline": "Failed to decline invitation",
+    "goHome": "Go Home",
+    "accepted": "Invitation Accepted",
+    "declined": "Invitation Declined",
+    "acceptedDesc": "You are now a {{role}} of {{name}}. Redirecting...",
+    "declinedDesc": "You have declined this invitation. Redirecting...",
+    "expired": "Invitation Expired",
+    "expiredDesc": "This invitation has expired. Please ask {{name}} to send a new one.",
+    "youreInvited": "You're invited!",
+    "invitedToJoin": "{{name}} has invited you to join",
+    "asRole": "as {{role}}",
+    "invitedBy": "Invited by",
+    "unknownInviter": "Unknown",
+    "expiresIn": "This invitation expires in {{time}}",
+    "decline": "Decline",
+    "accept": "Accept",
+    "signInToAccept": "Sign in to Accept",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up",
+    "goToCanvas": "Go to D-Sket Canvas",
+    "expiration": {
+      "expired": "Expired",
+      "lessThanHour": "Less than an hour",
+      "hours": "{{count}} hours",
+      "oneDay": "1 day",
+      "days": "{{count}} days"
+    },
+    "type": {
+      "workspace": "workspace",
+      "team": "team",
+      "canvas": "canvas",
+      "item": "item"
+    },
+    "unknown": {
+      "workspace": "Unknown Workspace",
+      "team": "Unknown Team",
+      "canvas": "Unknown Canvas",
+      "item": "Unknown"
+    }
+  },
+  "oauth": {
+    "authFailed": "Authentication Failed",
+    "oauthFailed": "OAuth authentication failed",
+    "invalidCallback": "Invalid OAuth callback - missing required parameters",
+    "invalidProvider": "Invalid OAuth provider",
+    "failedToComplete": "Failed to complete OAuth login",
+    "authVerifyFailed": "Failed to verify authentication. Please sign in again.",
+    "tryAgain": "Try Again",
+    "goHome": "Go Home",
+    "completingSignIn": "Completing sign in...",
+    "processing": "Processing authentication...",
+    "checkAuthTimeout": "Authentication check timed out. Please try again."
+  },
+  "creditDisplay": {
+    "availableCredits": "Available Credits",
+    "criticalWarning": "Credits running low! Purchase more to continue generating.",
+    "lowWarning": "Your credits are running low. Consider purchasing more.",
+    "breakdown": "Credit Breakdown",
+    "subscription": "Subscription:",
+    "purchased": "Purchased:",
+    "bonus": "Bonus:",
+    "expiringSoon": "Expiring soon:",
+    "thisMonth": "This month:",
+    "usedOf": "{{used}} used of {{limit}}",
+    "getMoreCredits": "Get More Credits"
+  },
+  "offline": {
+    "restored": "Internet connection restored.",
+    "disconnected": "Internet connection lost. Some features may be limited.",
+    "dismiss": "Dismiss offline notification"
+  },
+  "canvasLoader": {
+    "loading": "Loading Canvas",
+    "preparing": "Preparing your workspace..."
+  },
+  "pendingInvitations": {
+    "title": "Pending Invitations",
+    "invitedToJoin": "{{name}} invited you to join {{target}}",
+    "fetchError": "Failed to load invitations. Please try again later.",
+    "expiration": {
+      "expired": "Expired",
+      "tomorrow": "Expires tomorrow",
+      "inDays": "Expires in {{count}} days",
+      "onDate": "Expires on {{date}}"
+    }
+  },
+  "nodes": "nodes",
+  "node_one": "node",
+  "node_other": "nodes",
+  "edges": "edges",
+  "edge_one": "edge",
+  "edge_other": "edges",
+  "planLimit": {
+    "canvas": {
+      "title": "Canvas limit reached",
+      "desc": "The Free plan allows up to {{limit}} canvases.",
+      "descNoLimit": "You have reached the canvas limit on the Free plan."
+    },
+    "member": {
+      "title": "Member limit reached",
+      "desc": "The Free plan allows up to {{limit}} team members.",
+      "descNoLimit": "You have reached the team member limit on the Free plan."
+    },
+    "workspace": {
+      "title": "Workspace limit reached",
+      "desc": "The Free plan allows up to {{limit}} workspaces.",
+      "descNoLimit": "You have reached the workspace limit on the Free plan."
+    },
+    "proFeatures": "Pro plan benefits",
+    "highlights": {
+      "unlimitedCanvases": "Unlimited canvases",
+      "unlimitedMembers": "Unlimited team members",
+      "aiPriority": "Priority AI processing",
+      "versionHistory": "Version history"
+    },
+    "upgrade": "Upgrade to Pro",
+    "dismiss": "Maybe later"
+  },
+  "errorCodes": {
+    "UNAUTHORIZED": "Authentication required",
+    "TOKEN_EXPIRED": "Session expired. Please sign in again.",
+    "CREDIT_INSUFFICIENT": "Insufficient credits",
+    "CANVAS_NOT_FOUND": "Canvas not found",
+    "CANVAS_ACCESS_DENIED": "You do not have permission to access this canvas",
+    "CANVAS_EMPTY": "Canvas is empty. Please add nodes before retrying.",
+    "PRO_PLAN_REQUIRED": "Pro plan required",
+    "SHARE_LINK_EXPIRED": "This share link has expired",
+    "SHARE_LINK_REVOKED": "This share link has been deactivated",
+    "SHARE_LINK_PASSWORD_REQUIRED": "This link is password protected",
+    "AI_GENERATION_FAILED": "AI generation failed. Please try again.",
+    "AI_OVERLOADED": "AI service is currently overloaded. Please try again later.",
+    "URL_TIMEOUT": "URL request timed out",
+    "URL_UNREACHABLE": "URL is unreachable",
+    "HOST_UNRESOLVABLE": "Cannot resolve hostname",
+    "HOST_PRIVATE_NETWORK": "Requests to private network addresses are not allowed",
+    "VALIDATION_ERROR": "Invalid input",
+    "INTERNAL_ERROR": "An internal error occurred",
+    "RATE_LIMIT_EXCEEDED": "Too many requests. Please slow down."
+  },
+  "exportInProgress": "Exporting canvas...",
+  "exportComplete": "Export complete",
+  "folderTree": {
+    "ariaLabel": "Folder tree",
+    "empty": {
+      "title": "No folders yet",
+      "description": "Create a folder to organize your canvases"
+    }
+  }
+}

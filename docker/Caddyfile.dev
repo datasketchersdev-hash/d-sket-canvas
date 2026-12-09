@@ -1,0 +1,30 @@
+{
+	auto_https off
+	log {
+		format filter {
+			request delete
+		}
+	}
+}
+
+:80 {
+	encode zstd gzip
+
+	@tokenized path /share/* /shared/* /embed/* /invite/* /api/v1/shared/*
+	header @tokenized {
+		X-Robots-Tag "noindex, nofollow"
+		Referrer-Policy no-referrer
+	}
+
+	handle /api/* {
+		reverse_proxy backend-dev:4000
+	}
+
+	handle /socket.io/* {
+		reverse_proxy backend-dev:4000
+	}
+
+	handle {
+		reverse_proxy frontend-dev:3000
+	}
+}

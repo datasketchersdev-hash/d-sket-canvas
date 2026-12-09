@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whisper STT</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0f0f0f;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: #fff;
+        }
+        .status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #555;
+        }
+        .status-dot.connected { background: #4caf50; }
+        .status-dot.recording { background: #f44336; animation: pulse 1s infinite; }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        .controls {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        button {
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        #btnRecord {
+            background: #4caf50;
+            color: #fff;
+        }
+        #btnRecord:hover { background: #45a049; }
+        #btnRecord.recording {
+            background: #f44336;
+        }
+        #btnRecord.recording:hover { background: #d32f2f; }
+        #btnRecord:disabled {
+            background: #555;
+            cursor: not-allowed;
+        }
+        #btnClear {
+            background: #333;
+            color: #ccc;
+        }
+        #btnClear:hover { background: #444; }
+        select {
+            padding: 0.75rem 1rem;
+            border: 1px solid #444;
+            border-radius: 8px;
+            background: #222;
+            color: #e0e0e0;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        select:focus { outline: 1px solid #4caf50; }
+        .language-info {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 1rem;
+        }
+        #transcript {
+            width: 100%;
+            max-width: 800px;
+            min-height: 300px;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            white-space: pre-wrap;
+            overflow-y: auto;
+            max-height: 60vh;
+        }
+        .chunk { margin-bottom: 0.5rem; }
+        .chunk-new { color: #90caf9; }
+    </style>
+</head>
+<body>
+    <h1>Whisper STT Server</h1>
+
+    <div class="status">
+        <div class="status-dot" id="statusDot"></div>
+        <span id="statusText">Connecting...</span>
+    </div>
+
+    <div class="controls">
+        <select id="langSelect">
+            <option value="">Auto Detect</option>
+            <option value="ko" selected>Korean</option>
+            <option value="en">English</option>
+            <option value="ja">Japanese</option>
+            <option value="zh">Chinese</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="vi">Vietnamese</option>
+            <option value="th">Thai</option>
+        </select>
+        <button id="btnRecord" disabled>Start</button>
+        <button id="btnClear">Clear</button>
+    </div>
+
+    <div class="language-info">Detected language: <span id="detectedLang">-</span></div>
+
+    <div id="transcript"></div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

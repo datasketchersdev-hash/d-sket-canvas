@@ -1,0 +1,149 @@
+# D-Sket Canvas - Full Stack Dockerfile
+# NestJS Backend serving Vite Frontend (Monorepo, pnpm)
+
+# =============================================================================
+# Stage 1: Dependencies
+# =============================================================================
+FROM node:24-alpine AS deps
+
+WORKDIR /app
+
+# Install dependencies for native modules
+RUN apk add --no-cache libc6-compat python3 make g++
+
+# Enable pnpm via corepack
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+
+# Copy root workspace manifests
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+
+# Copy all workspace package.json files
+COPY packages/backend/package.json ./packages/backend/
+COPY packages/frontend/package.json ./packages/frontend/
+COPY packages/design-system/package.json ./packages/design-system/
+# The frontend has a file: dependency required even for a frozen install.
+COPY packages/frontend/eslint-plugin-local ./packages/frontend/eslint-plugin-local
+
+# Install dependencies for backend + frontend (and their workspace deps)
+RUN pnpm install --frozen-lockfile
+
+# =============================================================================
+# Stage 2: Frontend Builder
+# =============================================================================
+FROM node:24-alpine AS frontend-builder
+
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+WORKDIR /app
+
+# Copy dependencies from deps stage
+COPY --from=deps /app/node_modules ./node_modules
+COPY --from=deps /app/packages/frontend/node_modules ./packages/frontend/node_modules
+COPY --from=deps /app/packages/design-system/node_modules ./packages/design-system/node_modules
+
+# Copy frontend source code (with design-system workspace dep)
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+COPY packages/frontend ./packages/frontend
+COPY packages/design-system ./packages/design-system
+COPY docs/legal/canvas-beta-terms.ko.md docs/legal/canvas-beta-privacy.ko.md ./docs/legal/
+
+# Build arguments for environment
+ARG VITE_API_URL=/api/v1
+ARG VITE_WS_URL
+ARG VITE_APP_ENV=production
+ARG VITE_SITE_URL
+ARG VITE_CANVAS_TERMS_URL
+ARG VITE_CANVAS_PRIVACY_URL
+ARG VITE_CANVAS_GOOGLE_OAUTH_ENABLED
+ARG VITE_GA_MEASUREMENT_ID
+ARG VITE_SENTRY_DSN
+ARG VITE_SENTRY_TEST_PROBE_ENABLED=false
+
+ENV VITE_API_URL=${VITE_API_URL}
+ENV VITE_WS_URL=${VITE_WS_URL}
+ENV VITE_APP_ENV=${VITE_APP_ENV}
+ENV VITE_SITE_URL=${VITE_SITE_URL}
+ENV VITE_CANVAS_TERMS_URL=${VITE_CANVAS_TERMS_URL}
+ENV VITE_CANVAS_PRIVACY_URL=${VITE_CANVAS_PRIVACY_URL}
+ENV VITE_CANVAS_GOOGLE_OAUTH_ENABLED=${VITE_CANVAS_GOOGLE_OAUTH_ENABLED}
+ENV VITE_GA_MEASUREMENT_ID=${VITE_GA_MEASUREMENT_ID}
+ENV VITE_SENTRY_DSN=${VITE_SENTRY_DSN}
+ENV VITE_SENTRY_TEST_PROBE_ENABLED=${VITE_SENTRY_TEST_PROBE_ENABLED}
+
+# Build the frontend application
+RUN pnpm --filter @d-sket/canvas-frontend build
+
+# =============================================================================
+# Stage 3: Backend Builder
+# =============================================================================
+FROM node:24-alpine AS backend-builder
+
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+WORKDIR /app
+
+# Copy dependencies from deps stage
+COPY --from=deps /app/node_modules ./node_modules
+COPY --from=deps /app/packages/backend/node_modules ./packages/backend/node_modules
+
+# Copy backend source code
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+COPY packages/backend ./packages/backend
+COPY scripts ./scripts
+
+# Build the backend application
+RUN pnpm --filter @d-sket/canvas-backend build
+
+# =============================================================================
+# Stage 4: Production Dependencies
+# =============================================================================
+FROM node:24-alpine AS deps-runtime
+
+WORKDIR /app
+RUN apk add --no-cache libc6-compat python3 make g++
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+COPY packages/backend/package.json ./packages/backend/
+RUN pnpm install --prod --frozen-lockfile
+
+# =============================================================================
+# Stage 5: Production Runner
+# =============================================================================
+FROM node:24-alpine AS runner
+
+WORKDIR /app
+
+ENV NODE_ENV=production
+
+# Install runtime dependencies
+RUN apk add --no-cache dumb-init wget fontconfig font-dejavu ffmpeg
+
+# Create non-root user for security
+RUN addgroup --system --gid 1001 nodejs && \
+    adduser --system --uid 1001 nestjs
+
+# Copy built backend application (production node_modules only)
+COPY --from=backend-builder --chown=nestjs:nodejs /app/packages/backend/dist ./packages/backend/dist
+COPY --from=deps-runtime --chown=nestjs:nodejs /app/node_modules ./node_modules
+COPY --from=deps-runtime --chown=nestjs:nodejs /app/packages/backend/node_modules ./packages/backend/node_modules
+COPY --from=backend-builder --chown=nestjs:nodejs /app/packages/backend/package.json ./packages/backend/
+COPY --chown=nestjs:nodejs packages/backend/LICENSE ./packages/backend/LICENSE
+
+# Copy frontend static files to be served by NestJS
+COPY --from=frontend-builder --chown=nestjs:nodejs /app/packages/frontend/dist ./packages/backend/public
+
+RUN mkdir -p /app/packages/backend/storage /app/packages/backend/logs && \
+    chown -R nestjs:nodejs /app/packages/backend/storage /app/packages/backend/logs
+
+WORKDIR /app/packages/backend
+USER nestjs
+
+EXPOSE 3000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 \
+    CMD wget --no-verbose --tries=1 --spider http://localhost:3000/api/v1/health/live || exit 1
+
+# Use dumb-init to handle PID 1 and signal handling
+ENTRYPOINT ["dumb-init", "--"]
+
+# Start the application
+CMD ["node", "dist/main.js"]

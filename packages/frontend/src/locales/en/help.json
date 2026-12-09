@@ -1,0 +1,99 @@
+{
+  "title": "Help Center",
+  "subtitle": "Find answers to common questions and learn how to use D-Sket Canvas.",
+  "searchPlaceholder": "Search for help...",
+  "faqTitle": "Frequently Asked Questions",
+  "noResults": "No results found for \"{{query}}\"",
+
+  "categories": {
+    "gettingStarted": {
+      "title": "Getting Started",
+      "items": {
+        "createCanvas": {
+          "question": "How do I create a new canvas?",
+          "answer": "Click the \"New Canvas\" button on the home page or use the keyboard shortcut Ctrl/Cmd + N. You can also create a canvas from a template by clicking \"Generate with AI\" for AI-powered suggestions."
+        },
+        "navigateCanvas": {
+          "question": "How do I navigate the canvas?",
+          "answer": "Use the mouse wheel to zoom in/out, hold Space and drag to pan around the canvas. You can also use the minimap in the bottom right corner for quick navigation."
+        },
+        "offlineMode": {
+          "question": "Can I work offline?",
+          "answer": "Yes! D-Sket Canvas supports offline mode. Your changes will be saved locally and synced when you reconnect to the internet."
+        }
+      }
+    },
+    "canvasFeatures": {
+      "title": "Canvas Features",
+      "items": {
+        "nodeTypes": {
+          "question": "What types of nodes can I create?",
+          "answer": "You can create text nodes, sticky notes, images, code blocks, links, and more. Right-click on the canvas or use the toolbar to add different types of nodes."
+        },
+        "connectNodes": {
+          "question": "How do I connect nodes?",
+          "answer": "Hover over a node to reveal connection points, then drag from a connection point to another node. You can customize the edge style, color, and add labels."
+        },
+        "groupNodes": {
+          "question": "Can I group nodes together?",
+          "answer": "Yes! Select multiple nodes (Shift + Click or drag to select) and right-click to group them. Groups can be collapsed, expanded, and styled."
+        }
+      }
+    },
+    "aiFeatures": {
+      "title": "AI Features",
+      "items": {
+        "aiCapabilities": {
+          "question": "What can the AI assistant do?",
+          "answer": "The AI can help you brainstorm ideas, generate content, summarize text, create diagrams from descriptions, and suggest improvements to your canvas structure."
+        },
+        "generateDiagrams": {
+          "question": "How do I use AI to generate diagrams?",
+          "answer": "Click the \"Generate with AI\" button and describe what you want to create. The AI will generate a complete diagram based on your description."
+        }
+      }
+    },
+    "collaboration": {
+      "title": "Collaboration",
+      "items": {
+        "shareCanvas": {
+          "question": "How do I share a canvas with others?",
+          "answer": "Click the \"Share\" button in the top right corner. You can invite specific people by email, create a shareable link, or make the canvas public."
+        },
+        "realtimeEditing": {
+          "question": "Can multiple people edit at the same time?",
+          "answer": "Yes! D-Sket Canvas supports real-time collaboration. You can see other users' cursors and changes as they happen."
+        },
+        "workspacesTeams": {
+          "question": "What are workspaces and teams?",
+          "answer": "Workspaces are shared spaces for organizing canvases. Teams within workspaces help you manage access and collaborate with specific groups of people."
+        }
+      }
+    }
+  },
+
+  "shortcuts": {
+    "title": "Keyboard Shortcuts",
+    "createCanvas": "Create new canvas",
+    "save": "Save canvas",
+    "undo": "Undo",
+    "redo": "Redo",
+    "pan": "Pan canvas",
+    "zoom": "Zoom in/out",
+    "delete": "Delete selected",
+    "selectAll": "Select all",
+    "duplicate": "Duplicate selected"
+  },
+
+  "quickLinks": {
+    "title": "Quick Links",
+    "documentation": "Documentation",
+    "communityForum": "Community Forum"
+  },
+
+  "support": {
+    "title": "Need more help?",
+    "description": "Our support team is here to help you.",
+    "contactButton": "Contact Support"
+  }
+}

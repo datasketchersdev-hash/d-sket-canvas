@@ -1,0 +1,292 @@
+{
+  "title": "Billing & Subscription",
+  "subtitle": "Manage subscription plans, purchase credits, and view payment history.",
+  "tabs": {
+    "overview": "Overview",
+    "plans": "Plans",
+    "credits": "Credits",
+    "history": "History"
+  },
+  "payment": {
+    "success": "Payment completed",
+    "successDesc": "Payment was successfully processed.",
+    "successDescSubscription": "Your subscription is now active. Enjoy all Pro features.",
+    "successDescCredit": "Credits have been added to your account.",
+    "verificationFailed": "Payment verification failed",
+    "verificationFailedDesc": "An error occurred during payment verification. Please contact support.",
+    "canceled": "Payment was canceled",
+    "canceledDesc": "Payment was not completed. Please try again.",
+    "initiateFailed": "Failed to initiate payment. Please try again.",
+    "cancelPendingFailed": "Failed to cancel pending payment. Please try again later.",
+    "pendingConflictTitle": "Previous payment is in progress",
+    "pendingConflictDesc": "Would you like to cancel the previous payment and start a new subscription?",
+    "cancelingPending": "Canceling...",
+    "cancelAndRetry": "Cancel previous payment and retry",
+    "pendingConflictDescGeneric": "Would you like to cancel the previous payment and start a new one?",
+    "close": "Close",
+    "closeError": "Dismiss error",
+    "unknownError": "An unknown error occurred during payment. Please try again.",
+    "serviceUnavailable": "Payment service is temporarily unavailable. Please try again.",
+    "genericError": "An error occurred during payment. Please try again."
+  },
+  "plans": {
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyDiscount": "17% off",
+    "popular": "Popular",
+    "currentPlan": "Current Plan",
+    "perMonth": "mo",
+    "perYear": "yr",
+    "monthlyEquivalent": "{{price}}/mo (save {{percent}}% annually)",
+    "freeForever": "Free forever",
+    "startFree": "Start Free",
+    "upgrade": "Upgrade",
+    "contactSales": "Contact Sales",
+    "monthlyCreditsLabel": "500 credits/month auto-refilled",
+    "loadError": "Failed to load plans",
+    "loadErrorDesc": "Please try again later.",
+    "allPlansInclude": "All plans include basic canvas editing, export, and template features.",
+    "features": {
+      "monthlyCredits": "Monthly Credits",
+      "maxTeamMembers": "Team Members",
+      "maxWorkspaces": "Workspaces",
+      "maxCanvasesPerWorkspace": "Canvases per Workspace",
+      "maxStorageMb": "Storage",
+      "aiPriority": "AI Priority",
+      "realtimeCollaboration": "Real-time Collaboration",
+      "versionHistory": "Version History",
+      "historyRetentionDays": "History Retention",
+      "exportEnabled": "Export",
+      "apiAccess": "API Access",
+      "customBranding": "Custom Branding",
+      "prioritySupport": "Priority Support",
+      "ssoEnabled": "SSO Authentication"
+    },
+    "featureValues": {
+      "included": "Included",
+      "notIncluded": "Not included",
+      "unlimited": "Unlimited",
+      "normal": "Normal",
+      "high": "High",
+      "highest": "Highest",
+      "notSupported": "Not supported",
+      "oneYear": "1 year",
+      "days": "{{count}} days"
+    }
+  },
+  "credits": {
+    "title": "Purchase Credits",
+    "subtitle": "Purchase credits to use for AI canvas generation",
+    "credit": "credits",
+    "bonus": "+{{count}} bonus",
+    "mostPopular": "Most Popular",
+    "discount": "{{percent}}% off",
+    "perCredit": "{{price}} per credit",
+    "purchase": "Purchase",
+    "processing": "Processing...",
+    "note": "Credits are applied immediately after purchase with a 1-year validity period.",
+    "loadError": "Failed to load credit packages",
+    "loadErrorDesc": "Please try again later.",
+    "refundNote": "Unused credits can be refunded within 7 days of purchase.",
+    "explainer": {
+      "title": "What are Credits?",
+      "subtitle": "Points consumed when using AI features",
+      "unit": "credits",
+      "costs": {
+        "meetingStart": "Start meeting",
+        "speechRecognition": "Speech recognition",
+        "aiStructuring": "AI structuring",
+        "aiSummary": "AI summary"
+      },
+      "example": {
+        "title": "With 500 Pro credits,",
+        "desc": "you can run about 20 meetings with 30-min voice recognition"
+      },
+      "separatePurchase": "Buy credits separately without a subscription",
+      "buyNow": "Buy Credits"
+    }
+  },
+  "history": {
+    "title": "Payment History",
+    "totalSummary": "{{count}} total · Cumulative {{amount}}",
+    "filters": "Filters",
+    "status": "Status:",
+    "type": "Type:",
+    "all": "All",
+    "noHistory": "No payment history",
+    "columns": {
+      "paymentInfo": "Payment Info",
+      "status": "Status",
+      "amount": "Amount",
+      "date": "Date",
+      "receipt": "Receipt"
+    },
+    "statusLabels": {
+      "completed": "Completed",
+      "pending": "Pending",
+      "processing": "Processing",
+      "failed": "Failed",
+      "refunded": "Refunded",
+      "canceled": "Canceled",
+      "disputed": "Disputed"
+    },
+    "methodLabels": {
+      "card": "Card",
+      "bankTransfer": "Bank Transfer",
+      "virtualAccount": "Virtual Account",
+      "mobile": "Mobile Payment",
+      "easyPay": "Easy Pay"
+    },
+    "typeLabels": {
+      "subscription": "Subscription",
+      "creditPurchase": "Credit Purchase",
+      "addon": "Add-on",
+      "refund": "Refund"
+    },
+    "refund": "refund",
+    "loadError": "Failed to load payment history",
+    "action": {
+      "retryPayment": "Retry payment",
+      "pendingDesc": "Processing..."
+    }
+  },
+  "usage": {
+    "plan": "{{name}} Plan",
+    "activeSubscription": "Active subscription",
+    "trialing": "Trial period",
+    "canceledNote": "Canceled (expires at period end)",
+    "inactive": "Inactive",
+    "creditUsage": "Credit Usage",
+    "used": "{{percent}}% used",
+    "remaining": "{{count}} remaining",
+    "lowCredits": "Credits running low",
+    "upgradeToPro": "Upgrade to Pro",
+    "buyCredits": "Buy Credits",
+    "thisMonthSpent": "This Month",
+    "totalSpent": "Total cumulative:",
+    "paymentCount": "Payments",
+    "count": "",
+    "nextBilling": "Next Billing",
+    "noScheduledPayment": "No scheduled payment",
+    "expectedAmount": "Expected amount:",
+    "recentPayments": "Recent Payments",
+    "billingInterval": {
+      "yearly": "Yearly",
+      "monthly": "Monthly"
+    },
+    "autoRenew": "Auto-renew",
+    "daysUntilRenewal": "Renews in {{count}} days",
+    "autoRenewOff": "Auto-renew off",
+    "expires": "Expires {{date}}",
+    "loadError": "Failed to load usage data",
+    "loading": "Loading usage data…",
+    "retry": "Retry"
+  },
+  "trial": {
+    "inline": {
+      "title": "Pro 14-day free trial",
+      "subtitle": "500 credits, team collaboration, AI priority — start instantly, no card required",
+      "starting": "Starting...",
+      "start": "Start free trial"
+    },
+    "cta": {
+      "title": "Try Pro free for {{days}} days",
+      "subtitle": "Access all Pro features — no credit card required.",
+      "button": "Start {{days}}-day free trial"
+    },
+    "active": {
+      "title": "Pro trial active · {{days}} days remaining",
+      "expiresOn": "Trial ends {{date}}",
+      "upgradeCta": "Upgrade to Pro"
+    },
+    "expired": {
+      "title": "Your free trial has ended",
+      "subtitle": "Subscribe to Pro to keep all your features.",
+      "upgradeCta": "Subscribe to Pro"
+    },
+    "started": {
+      "message": "Your Pro trial has started! Enjoy all Pro features."
+    },
+    "errors": {
+      "alreadyUsed": "You have already used your free trial.",
+      "startFailed": "Failed to start trial. Please try again."
+    }
+  },
+  "subscription": {
+    "planName": "{{name}} Plan",
+    "billing": "billing",
+    "free": "Free",
+    "status": {
+      "active": "Active",
+      "trialing": "Trialing",
+      "canceled": "Canceled",
+      "pastDue": "Past Due",
+      "expired": "Expired"
+    },
+    "canceledWarning": "Subscription has been canceled",
+    "canceledUntil": "You can use the current plan until {{date}}.",
+    "currentPeriod": "Current Period",
+    "autoRenew": "Auto-renew",
+    "on": "On",
+    "off": "Off",
+    "change": "Change",
+    "monthlyCredits": "Monthly Credits",
+    "changePlan": "Change Plan",
+    "cancelSubscription": "Cancel Subscription",
+    "reactivate": "Reactivate Subscription",
+    "pastDue": {
+      "title": "Payment failed — subscription at risk",
+      "description": "Your last payment could not be processed. Please update your payment method to keep your subscription active.",
+      "updatePayment": "Update payment method"
+    },
+    "cancel": {
+      "title": "Cancel Subscription",
+      "description": "Are you sure you want to cancel? You can still use the service until the end of the current billing period.",
+      "reasonLabel": "Cancellation reason (optional)",
+      "reasonPlaceholder": "Please share your feedback to help us improve",
+      "immediate": "Cancel immediately (no refund for remaining period)",
+      "goBack": "Go Back",
+      "confirm": "Cancel Subscription",
+      "reasonTooLong": "Cancellation reason must be 500 characters or less"
+    },
+    "changePlanDialog": {
+      "title": "Change Plan",
+      "description": "Select a new plan. Upgrades take effect immediately; downgrades take effect at the end of the current period.",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "creditsPerMonth": "{{amount}} credits/mo"
+    },
+    "planChangeSuccess": "Plan changed successfully",
+    "errors": {
+      "cancelFailed": "Failed to cancel subscription",
+      "reactivateFailed": "Failed to reactivate subscription",
+      "settingsChangeFailed": "Failed to update settings",
+      "planChangeFailed": "Failed to change plan"
+    },
+    "billingLabel": {
+      "yearly": "Yearly billing",
+      "monthly": "Monthly billing"
+    },
+    "perMonth": "mo",
+    "perYear": "yr"
+  },
+  "usageInfo": {
+    "close": "Close",
+    "credits": {
+      "title": "Credit Usage",
+      "body": "Credits are consumed when using AI features (diagram generation, AI reports, etc.). Credits renew monthly with your plan. You can purchase additional credits at any time."
+    },
+    "monthlySpent": {
+      "title": "This Month's Spending",
+      "body": "Total amount billed this month, including subscription fees and additional credit purchases. Refunded amounts are excluded."
+    },
+    "paymentCount": {
+      "title": "Payment Count",
+      "body": "Total number of transactions over your account lifetime, including subscription renewals, credit purchases, and refunds."
+    },
+    "nextBilling": {
+      "title": "Next Billing Date",
+      "body": "Your next subscription renewal date and expected charge. If auto-renew is off, your subscription will expire on this date."
+    }
+  }
+}

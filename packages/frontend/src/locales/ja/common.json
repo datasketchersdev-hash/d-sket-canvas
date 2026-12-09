@@ -1,0 +1,274 @@
+{
+  "appName": "D-Sket Canvas",
+  "analytics": {
+    "title": "利用状況の分析（任意）",
+    "description": "サービスの改善に向け、画面の種類や機能の利用状況を Google Analytics に送信できます。設定はいつでも変更できます。",
+    "decline": "許可しない",
+    "accept": "分析を許可",
+    "privacy": "プライバシーポリシー",
+    "settings": "分析設定"
+  },
+  "loading": "読み込み中...",
+  "save": "保存",
+  "cancel": "キャンセル",
+  "confirm": "確認",
+  "delete": "削除",
+  "edit": "編集",
+  "close": "閉じる",
+  "done": "完了",
+  "back": "戻る",
+  "next": "次へ",
+  "previous": "前へ",
+  "search": "検索",
+  "filter": "フィルター",
+  "reset": "リセット",
+  "retry": "再試行",
+  "enable": "有効にする",
+  "disable": "無効にする",
+  "create": "作成",
+  "duplicate": "複製",
+  "rename": "名前を変更",
+  "move": "移動",
+  "share": "共有",
+  "export": "エクスポート",
+  "import": "インポート",
+  "open": "開く",
+  "openInNewTab": "新しいタブで開く",
+  "profile": "プロフィール",
+  "signOut": "サインアウト",
+  "noResults": "結果がありません",
+  "error": {
+    "generic": "エラーが発生しました",
+    "unexpected": "予期しないエラーが発生しました。",
+    "tryAgain": "もう一度お試しください。",
+    "failedToLoad": "アイテムの読み込みに失敗しました。しばらくしてからもう一度お試しください。",
+    "somethingWentWrong": "問題が発生しました"
+  },
+  "nav": {
+    "home": "ホーム",
+    "settings": "設定",
+    "help": "ヘルプ",
+    "helpCenter": "ヘルプセンター",
+    "billing": "お支払い"
+  },
+  "notification": {
+    "title": "通知",
+    "markAllRead": "すべて既読にする",
+    "noNotifications": "通知はありません",
+    "allCaughtUp": "すべて確認済みです！",
+    "loadMore": "さらに読み込む",
+    "viewAll": "すべての通知を見る"
+  },
+  "time": {
+    "justNow": "たった今",
+    "minutesAgo": "{{count}}分前",
+    "hoursAgo": "{{count}}時間前",
+    "today": "今日",
+    "yesterday": "昨日"
+  },
+  "pagination": {
+    "page": "{{current}} / {{total}} ページ"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは存在しないか、移動した可能性があります。",
+    "goHome": "ホームに戻る",
+    "logoAriaLabel": "D-Sket Canvas ホームへ移動"
+  },
+  "login": "サインイン",
+  "share_viewer": {
+    "loading": "キャンバスを読み込み中...",
+    "readOnly": "このキャンバスは読み取り専用です",
+    "openInEditor": "エディターで開く",
+    "goBack": "D-Sket に戻る",
+    "viewInEditor": "エディターでフルコンテンツを表示する",
+    "passwordProtected": "パスワード保護リンク",
+    "enterPassword": "続けるにはパスワードを入力してください",
+    "passwordPlaceholder": "パスワードを入力",
+    "incorrectPassword": "パスワードが正しくありません。",
+    "passwordFailed": "パスワードの確認に失敗しました。",
+    "verifying": "確認中...",
+    "enter": "入力",
+    "canvas": "キャンバス",
+    "error": {
+      "expired": "このリンクは有効期限が切れています",
+      "expiredDesc": "共有リンクの有効期限が過ぎています。もう一度リンクをリクエストしてください。",
+      "revoked": "このリンクは無効化されています",
+      "revokedDesc": "共有リンクが取り消されました。もう一度リンクをリクエストしてください。",
+      "maxUses": "このリンクは利用上限に達しています",
+      "maxUsesDesc": "この共有リンクの最大アクセス数に達しました。もう一度リンクをリクエストしてください。",
+      "notFound": "無効な共有リンク",
+      "notFoundDesc": "リンクが存在しないか、有効期限が切れています。",
+      "unknown": "共有リンクを開けません",
+      "unknownDesc": "不明なエラーが発生しました。しばらくしてからもう一度お試しください。"
+    },
+    "role": {
+      "owner": "オーナー",
+      "editor": "編集者",
+      "commenter": "コメント者",
+      "viewer": "閲覧のみ"
+    },
+    "cta": {
+      "message": "D-Sketで無料で自分だけのキャンバスを作りましょう",
+      "action": "無料で始める",
+      "dismiss": "バナーを閉じる"
+    },
+    "tooManyAttempts": "試行回数が多すぎます。しばらくしてから再度お試しください。",
+    "seconds": "秒",
+    "wait": "後に再試行"
+  },
+  "invitation": {
+    "loading": "招待を読み込み中...",
+    "invalid": "無効な招待",
+    "invalidLink": "無効な招待リンク",
+    "failedToLoad": "招待の読み込みに失敗しました",
+    "failedToAccept": "招待の承諾に失敗しました",
+    "failedToDecline": "招待の辞退に失敗しました",
+    "goHome": "ホームに戻る",
+    "accepted": "招待を承諾しました",
+    "declined": "招待を辞退しました",
+    "acceptedDesc": "{{name}} の {{role}} になりました。リダイレクト中...",
+    "declinedDesc": "この招待を辞退しました。リダイレクト中...",
+    "expired": "招待の有効期限が切れています",
+    "expiredDesc": "この招待は有効期限が切れています。{{name}} に新しい招待を送るよう依頼してください。",
+    "youreInvited": "招待が届いています！",
+    "invitedToJoin": "{{name}} から参加の招待が届いています",
+    "asRole": "{{role}} として",
+    "invitedBy": "招待者",
+    "unknownInviter": "不明なユーザー",
+    "expiresIn": "この招待は {{time}} 後に期限切れになります",
+    "decline": "辞退する",
+    "accept": "承諾する",
+    "signInToAccept": "サインインして承諾する",
+    "noAccount": "アカウントをお持ちでないですか？",
+    "signUp": "サインアップ",
+    "goToCanvas": "D-Sket Canvas へ",
+    "expiration": {
+      "expired": "期限切れ",
+      "lessThanHour": "1時間未満",
+      "hours": "{{count}} 時間",
+      "oneDay": "1日",
+      "days": "{{count}} 日"
+    },
+    "type": {
+      "workspace": "ワークスペース",
+      "team": "チーム",
+      "canvas": "キャンバス",
+      "item": "アイテム"
+    },
+    "unknown": {
+      "workspace": "不明なワークスペース",
+      "team": "不明なチーム",
+      "canvas": "不明なキャンバス",
+      "item": "不明"
+    }
+  },
+  "oauth": {
+    "authFailed": "認証に失敗しました",
+    "oauthFailed": "OAuth 認証に失敗しました",
+    "invalidCallback": "無効な OAuth コールバック - 必要なパラメーターがありません",
+    "invalidProvider": "無効な OAuth プロバイダー",
+    "failedToComplete": "OAuth ログインを完了できませんでした",
+    "authVerifyFailed": "認証の確認に失敗しました。再度サインインしてください。",
+    "tryAgain": "再試行する",
+    "goHome": "ホームに戻る",
+    "completingSignIn": "サインインを完了しています...",
+    "processing": "認証を処理中...",
+    "checkAuthTimeout": "認証の確認がタイムアウトしました。もう一度お試しください。"
+  },
+  "creditDisplay": {
+    "availableCredits": "利用可能なクレジット",
+    "criticalWarning": "クレジットが不足しています！生成を続けるには追加購入してください。",
+    "lowWarning": "クレジットが少なくなっています。追加購入をご検討ください。",
+    "breakdown": "クレジット内訳",
+    "subscription": "サブスクリプション:",
+    "purchased": "購入済み:",
+    "bonus": "ボーナス:",
+    "expiringSoon": "まもなく期限切れ:",
+    "thisMonth": "今月:",
+    "usedOf": "{{limit}} 中 {{used}} 使用",
+    "getMoreCredits": "クレジットを追加購入"
+  },
+  "offline": {
+    "restored": "インターネット接続が回復しました。",
+    "disconnected": "インターネット接続が切断されました。一部の機能が制限される場合があります。",
+    "dismiss": "オフライン通知を閉じる"
+  },
+  "canvasLoader": {
+    "loading": "キャンバスを読み込み中",
+    "preparing": "ワークスペースを準備中..."
+  },
+  "pendingInvitations": {
+    "title": "保留中の招待",
+    "invitedToJoin": "{{name}} から {{target}} への招待が届いています",
+    "fetchError": "招待の読み込みに失敗しました。後でもう一度お試しください。",
+    "expiration": {
+      "expired": "期限切れ",
+      "tomorrow": "明日期限切れ",
+      "inDays": "{{count}}日後に期限切れ",
+      "onDate": "{{date}}に期限切れ"
+    }
+  },
+  "nodes": "ノード",
+  "node_one": "ノード",
+  "node_other": "ノード",
+  "edges": "エッジ",
+  "edge_one": "エッジ",
+  "edge_other": "エッジ",
+  "planLimit": {
+    "canvas": {
+      "title": "キャンバスの上限に達しました",
+      "desc": "Freeプランでは最大{{limit}}個のキャンバスを作成できます。",
+      "descNoLimit": "FreeプランのキャンバスURLに達しました。"
+    },
+    "member": {
+      "title": "メンバーの上限に達しました",
+      "desc": "Freeプランでは最大{{limit}}人のチームメンバーを招待できます。",
+      "descNoLimit": "Freeプランのチームメンバー招待上限に達しました。"
+    },
+    "workspace": {
+      "title": "ワークスペースの上限に達しました",
+      "desc": "Freeプランでは最大{{limit}}個のワークスペースを作成できます。",
+      "descNoLimit": "Freeプランのワークスペース上限に達しました。"
+    },
+    "proFeatures": "Proプランの特典",
+    "highlights": {
+      "unlimitedCanvases": "無制限のキャンバス",
+      "unlimitedMembers": "無制限のチームメンバー招待",
+      "aiPriority": "AI優先処理",
+      "versionHistory": "バージョン履歴"
+    },
+    "upgrade": "Proにアップグレード",
+    "dismiss": "後で"
+  },
+  "errorCodes": {
+    "UNAUTHORIZED": "認証が必要です",
+    "TOKEN_EXPIRED": "セッションが期限切れです。再度サインインしてください。",
+    "CREDIT_INSUFFICIENT": "クレジットが不足しています",
+    "CANVAS_NOT_FOUND": "キャンバスが見つかりません",
+    "CANVAS_ACCESS_DENIED": "このキャンバスへのアクセス権がありません",
+    "CANVAS_EMPTY": "キャンバスが空です。ノードを追加してから再試行してください。",
+    "PRO_PLAN_REQUIRED": "Proプランが必要です",
+    "SHARE_LINK_EXPIRED": "この共有リンクは有効期限が切れています",
+    "SHARE_LINK_REVOKED": "この共有リンクは無効化されています",
+    "SHARE_LINK_PASSWORD_REQUIRED": "このリンクはパスワードで保護されています",
+    "AI_GENERATION_FAILED": "AI生成に失敗しました。もう一度お試しください。",
+    "AI_OVERLOADED": "AIサービスが現在過負荷状態です。しばらくしてからもう一度お試しください。",
+    "URL_TIMEOUT": "URLリクエストがタイムアウトしました",
+    "URL_UNREACHABLE": "URLにアクセスできません",
+    "HOST_UNRESOLVABLE": "ホスト名を解決できません",
+    "HOST_PRIVATE_NETWORK": "プライベートネットワークアドレスへのリクエストは許可されていません",
+    "VALIDATION_ERROR": "入力値が正しくありません",
+    "INTERNAL_ERROR": "内部エラーが発生しました",
+    "RATE_LIMIT_EXCEEDED": "リクエストが多すぎます。しばらくしてからもう一度お試しください。"
+  },
+  "exportInProgress": "エクスポート中...",
+  "exportComplete": "エクスポート完了",
+  "folderTree": {
+    "ariaLabel": "フォルダーツリー",
+    "empty": {
+      "title": "フォルダーはまだありません",
+      "description": "フォルダーを作成してキャンバスを整理しましょう"
+    }
+  }
+}

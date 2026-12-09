@@ -1,0 +1,271 @@
+{
+  "seo": {
+    "title": "D-Sket Canvas — 会議のリアルタイム文字起こしとダイアグラム",
+    "description": "会議の発言をリアルタイムで文字起こしし、議題ごとのダイアグラムに整理できます。会議後も同じキャンバスをチームで編集できます。",
+    "ogTitle": "D-Sket Canvas — 会議のリアルタイム文字起こしとダイアグラム",
+    "ogDescription": "会議の発言をリアルタイムで文字起こしし、議題ごとのダイアグラムに整理できます。会議後も同じキャンバスをチームで編集できます。",
+    "jsonLdDescription": "会議の発言をリアルタイムで文字起こしし、議題ごとのダイアグラムに整理できます。会議後も同じキャンバスをチームで編集できます。",
+    "priceCurrency": "JPY"
+  },
+  "header": {
+    "login": "ログイン",
+    "tryDemo": "デモを試す",
+    "installApp": "アプリをインストール",
+    "getStarted": "はじめる"
+  },
+  "hero": {
+    "badge": "会議をダイアグラムに、AIキャンバス",
+    "headline1": "会議を",
+    "headline2": "ダイアグラムに",
+    "subheadline1": "会議内容をAIがフローチャート・マインドマップに即変換。",
+    "subheadline2": "チームとリアルタイムで編集、複雑な議論を一目で。",
+    "ctaPrimary": "無料で始める",
+    "ctaTrial": "ログインせずに試す",
+    "ctaLogin": "ログイン",
+    "trustNote": "クレジットカード不要・キャンバス3つ無料",
+    "aiConnecting": "AIに接続中...",
+    "flowVoiceMeeting": "音声会議",
+    "flowAiStructure": "AI構造化",
+    "flowDiagram": "ダイアグラム"
+  },
+  "designPricing": {
+    "title": "料金プラン",
+    "description": "無料アカウントで始められます。有料プランは登録後に選択できます。",
+    "interval": "支払い期間",
+    "monthly": "月払い",
+    "yearly": "年払い",
+    "plan": "プラン",
+    "monthlyPrice": "月額料金",
+    "annualPrice": "年間合計",
+    "perMonth": "/ 月",
+    "perYear": "/ 年",
+    "credits": "月間クレジット",
+    "members": "チーム人数の上限",
+    "canvases": "ワークスペースごとのキャンバス数",
+    "unlimited": "無制限",
+    "register": "無料アカウントを作成",
+    "tryGuest": "登録せずに試す",
+    "loading": "利用条件を確認しています。",
+    "noPlans": "現在表示できる料金プランはありません。"
+  },
+  "betaPricing": {
+    "title": "無料公開ベータ",
+    "description": "公開ベータ期間中は、お支払いなしでご利用いただけます。",
+    "allowances": "会議の文字起こし利用枠",
+    "standardTitle": "標準の文字起こし利用枠",
+    "couponTitle": "クーポンの文字起こし利用枠",
+    "minutes": "{{minutes}}分",
+    "standardValidity": "初回付与日から{{days}}日間ご利用いただけます。",
+    "couponValidity": "有効なクーポンを登録した日から{{days}}日間ご利用いただけます。",
+    "couponTerms": "クーポンを登録できるのは1アカウントにつき1回です。標準の利用枠がクーポン利用枠に切り替わります。",
+    "limitsAfterLogin": "会議機能とAI機能の利用上限はログイン後にご確認いただけます。",
+    "terms": "利用規約"
+  },
+  "pricing": {
+    "title": "シンプルな料金プラン",
+    "subtitle": "無料で始めて、必要に応じてアップグレード",
+    "loadError": "プランを読み込めませんでした。もう一度お試しください。",
+    "free": "Free",
+    "pro": "Pro",
+    "freePriceLabel": "¥0",
+    "proPriceLabel": "¥990",
+    "proPriceSuffix": "/月",
+    "freeDesc": "個人利用・お試し用",
+    "proDesc": "チームで本格的に",
+    "ctaFree": "無料で始める",
+    "ctaPro": "Proを始める",
+    "compareTitle": "プラン比較",
+    "rows": {
+      "canvases": "キャンバス",
+      "aiPerMonth": "AI生成（月）",
+      "collaboration": "リアルタイム共同編集",
+      "versionHistory": "バージョン履歴",
+      "export": "エクスポート",
+      "watermark": "ウォーターマーク",
+      "support": "サポート"
+    },
+    "freeValues": {
+      "canvases": "3つ",
+      "aiPerMonth": "3回",
+      "collaboration": "-",
+      "versionHistory": "-",
+      "export": "PNG/SVG",
+      "watermark": "あり",
+      "support": "コミュニティ"
+    },
+    "proValues": {
+      "canvases": "100",
+      "aiPerMonth": "50回",
+      "collaboration": "無制限",
+      "versionHistory": "30日",
+      "export": "PNG/SVG/PDF",
+      "watermark": "なし",
+      "support": "優先サポート"
+    }
+  },
+  "common": {
+    "retry": "再試行"
+  },
+  "mobileCta": {
+    "startFree": "無料で始める"
+  },
+  "designWorkflow": {
+    "title": "ベータ公開の準備を一枚に",
+    "intro": "金曜日にベータを公開するなら、何を終わらせておくべきか。会議の発言と次の作業をつなげた例です。",
+    "caption": "ベータ版の公開準備を整理した編集画面",
+    "alt": "ベータ版の公開に向けた議論、決定事項と次の作業をつないだD-Sket Canvasの編集画面",
+    "expand": "編集画面を拡大",
+    "fit": "全体を表示",
+    "actual": "原寸大",
+    "close": "閉じる",
+    "steps": {
+      "record": {
+        "title": "話し合い",
+        "text": "決済を確認してからベータ版を公開することにしました。"
+      },
+      "organize": {
+        "title": "決定事項",
+        "text": "金曜日の午前10時にベータ版を公開します。"
+      },
+      "share": {
+        "title": "次の作業",
+        "text": "木曜日までに決済と返金の流れを確認し、金曜日の午前中にテスターを招待します。"
+      }
+    }
+  },
+  "howItWorks": {
+    "badge": "3ステップで始める",
+    "title": "こんなに簡単",
+    "subtitle": "複雑なセットアップは不要、すぐに始められます。",
+    "steps": {
+      "prompt": {
+        "title": "プロンプトひとつ",
+        "desc": "自然言語でアイデアを入力するだけ。どの言語でも入力できます。",
+        "example": "「サインアップフローを作成して」"
+      },
+      "generate": {
+        "title": "AIが即座に生成",
+        "desc": "AIがノード、エッジ、レイアウトを自動で構成します。10秒以内に完成。",
+        "example": "フローチャート・マインドマップ・ER図"
+      },
+      "collaborate": {
+        "title": "チームで仕上げる",
+        "desc": "リンクひとつでチームメンバーを招待。リアルタイムカーソルとコメントで一緒に編集できます。",
+        "example": "リンク共有 → リアルタイム共同編集"
+      }
+    }
+  },
+  "features": {
+    "badge": "主な機能",
+    "title": "会議からダイアグラムまで、ひとつの場所で",
+    "subtitle": "AIが会議を構造化し、チームで一緒に完成させましょう。",
+    "ai": {
+      "title": "AIダイアグラム生成",
+      "desc": "ひとつのプロンプトでフローチャート、マインドマップ、ER図を10秒で自動生成。",
+      "tags": [
+        "プロンプト生成",
+        "自動レイアウト",
+        "10秒完成"
+      ]
+    },
+    "meeting": {
+      "title": "リアルタイム会議構造化",
+      "desc": "音声会議の内容をAIがリアルタイムで分析、主要議題をダイアグラムに変換。",
+      "tags": [
+        "音声認識",
+        "議題抽出",
+        "自動変換"
+      ]
+    },
+    "collaboration": {
+      "title": "チームコラボレーション",
+      "desc": "リンクひとつでチーム招待。ライブカーソル、コメント、バージョン履歴で一緒に編集。",
+      "tags": [
+        "ライブカーソル",
+        "コメント",
+        "アクセス管理"
+      ]
+    },
+    "diagramTypes": {
+      "title": "10以上のダイアグラムタイプ",
+      "desc": "フローチャート、マインドマップ、ERD、組織図、シーケンス図など多様なタイプに対応。",
+      "tags": [
+        "フローチャート",
+        "マインドマップ",
+        "ERD",
+        "組織図"
+      ]
+    }
+  },
+  "socialProof": {
+    "badge": "急成長中",
+    "title": "メイカーが選ぶキャンバス",
+    "subtitle": "スタートアップから大学、フリーランサーまで — D-SKET Canvasでアイデアを形に",
+    "stats": {
+      "users": "ベータユーザー",
+      "canvases": "作成済みキャンバス",
+      "aiGenerations": "AI図生成数"
+    },
+    "trustedBy": "すでに使っているチーム",
+    "testimonials": [
+      {
+        "name": "キム・ミンス",
+        "role": "スタートアップ PM",
+        "quote": "AIでマインドマップがあっという間に作れて、ブレストの時間が半分に。チームもリアルタイムで編集できるので、会議がずっと効率的になりました。"
+      },
+      {
+        "name": "Yuki Tanaka",
+        "role": "UX デザイナー",
+        "quote": "プロンプト一行でフローチャートが生成される — まるで魔法です。ユーザージャーニーマッピングに毎日使っています。リモートのデザインレビューもスムーズに。"
+      },
+      {
+        "name": "イ・ソヨン",
+        "role": "フリーランス開発者",
+        "quote": "企画書をERDに直変換できるので、クライアントミーティングですぐ見せられます。音声会議→ダイアグラム機能は本当に革新的です。"
+      }
+    ]
+  },
+  "cta": {
+    "title": "今すぐ始めましょう",
+    "subtitle": "無料で始めて、必要に応じてアップグレード",
+    "button": "無料でキャンバスを作成",
+    "trustNote": "クレジットカード不要・無料プランはずっと利用可能"
+  },
+  "footer": {
+    "copyright": "© 2025 D-Sket Canvas. All rights reserved.",
+    "login": "ログイン",
+    "getStartedFree": "無料で始める"
+  },
+  "designNav": {
+    "skip": "本文へ移動",
+    "primary": "メインメニュー",
+    "signup": "新規登録",
+    "footer": "フッターメニュー",
+    "top": "ページ上部へ"
+  },
+  "designHero": {
+    "titleLine1": "会議が終わったら、",
+    "titleLine2": "次にやることが見えてくる",
+    "description": "会議で決まったことと次の作業を一枚にまとめ、チームで同じキャンバスを見ながら進めましょう。",
+    "cta": "登録せずに編集を試す",
+    "seeCanvas": "キャンバスの例を見る",
+    "accessNote": "会議の記録、AI生成、チームでの共有にはログインが必要です。"
+  },
+  "designUseCases": {
+    "title": "どんな会議でも、次の一歩を明確に",
+    "cases": {
+      "record": {
+        "title": "企画会議",
+        "description": "合意した方針と、これから確認する質問を一つの画面に残せます。"
+      },
+      "organize": {
+        "title": "顧客フィードバック",
+        "description": "繰り返し寄せられる意見をまとめ、どこから改善するかを決められます。"
+      },
+      "share": {
+        "title": "チームワークショップ",
+        "description": "一人ひとりのアイデアをつなげ、選んだ案で次の作業を始められます。"
+      }
+    }
+  }
+}

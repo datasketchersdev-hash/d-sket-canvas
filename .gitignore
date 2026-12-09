@@ -1,0 +1,111 @@
+# =============================================================================
+# D-Sket Canvas - Git Ignore
+# =============================================================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment (시크릿 포함, 절대 커밋 X)
+.env*
+!.env.example
+!.env.*.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# pnpm
+.pnpm-store/
+
+# Temp files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Cache
+.cache/
+.eslintcache
+.prettiercache
+*.cache
+
+# Helm
+helm/*/charts/
+helm/*/*.lock
+
+# Docker volumes (local)
+.docker-data/
+
+# Secrets (never commit)
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.kdbx
+*.bak
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+secrets/
+credentials/
+
+# Local development
+.local/
+*.local
+.dev-*/
+.dev-*.pid
+
+# Backend runtime storage (사용자 업로드, 절대 커밋 X)
+packages/backend/storage/
+recordings/
+transcripts/
+evidence/
+
+# Generated files
+*.generated.*
+
+# Local AI tool state
+/.claude/
+/.serena/
+.mcp.json
+.omo/

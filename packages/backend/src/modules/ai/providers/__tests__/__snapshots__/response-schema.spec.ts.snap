@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`parseAndValidateCanvasResponse snapshot: parsed mindmap response 1`] = `
+{
+  "data": {
+    "edges": [
+      {
+        "fromNode": "root",
+        "id": "e1",
+        "toNode": "branch",
+      },
+    ],
+    "nodes": [
+      {
+        "depth": 0,
+        "id": "root",
+        "label": "Topic",
+        "mindmapLevel": "root",
+        "type": "mindmap-root",
+        "x": 0,
+        "y": 0,
+      },
+      {
+        "depth": 1,
+        "id": "branch",
+        "label": "Sub",
+        "mindmapLevel": "branch",
+        "type": "mindmap-branch",
+        "x": 0,
+        "y": 0,
+      },
+    ],
+    "summary": "Mindmap test",
+  },
+  "success": true,
+}
+`;

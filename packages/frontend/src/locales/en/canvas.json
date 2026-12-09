@@ -1,0 +1,618 @@
+{
+  "saveRecovery": {
+  "title": "Save conflict",
+  "preserved": "Both versions are preserved in this browser. Choose which changes to apply, or download both versions.",
+  "memoryOnly": "Both versions are preserved in memory. Browser storage is unavailable; download both versions before leaving.",
+  "mine": "My version",
+  "server": "Server version",
+  "download": "Download both versions",
+  "useServer": "Use server version",
+  "reapply": "Reapply my changes",
+  "revoked": "Access revoked — your draft is preserved"
+},
+  "cardMenu": {
+    "open": "Open",
+    "openInNewTab": "Open in New Tab",
+    "rename": "Rename",
+    "duplicate": "Duplicate",
+    "moveToFolder": "Move to folder",
+    "share": "Share",
+    "export": "Export",
+    "delete": "Delete",
+    "canvasOptions": "Canvas options"
+  },
+  "rename": {
+    "title": "Rename Canvas",
+    "description": "Enter a new name for this canvas.",
+    "label": "Canvas name",
+    "placeholder": "Enter canvas name",
+    "submit": "Rename"
+  },
+  "delete": {
+    "title": "Delete Canvas",
+    "description": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
+    "confirm": "Delete"
+  },
+  "settings": {
+    "title": "Canvas Settings",
+    "description": "Configure your canvas preferences",
+    "close": "Close",
+    "cancel": "Cancel",
+    "canvasName": "Canvas Name",
+    "canvasNamePlaceholder": "Enter canvas name",
+    "minimap": {
+      "title": "Minimap",
+      "showMinimap": "Show Minimap",
+      "showMinimapDesc": "Display minimap overview panel"
+    },
+    "grid": {
+      "title": "Grid Settings",
+      "showGrid": "Show Grid",
+      "showGridDesc": "Display grid lines on canvas",
+      "snapToGrid": "Snap to Grid",
+      "snapToGridDesc": "Align nodes to grid when moving",
+      "gridSize": "Grid Size"
+    },
+    "saveChanges": "Save Changes"
+  },
+  "commandPalette": {
+    "placeholder": "Search commands...",
+    "empty": "No results found",
+    "recentlyUsed": "Recently Used",
+    "recentAutoSave": "Recent commands auto-saved",
+    "navigate": "Navigate",
+    "execute": "Execute",
+    "ariaLabel": "Command palette",
+    "categories": {
+      "addNode": "Add Node",
+      "ai": "AI",
+      "file": "File",
+      "tool": "Tools",
+      "canvas": "Canvas"
+    },
+    "actions": {
+      "aiGenerate": "Generate AI Diagram",
+      "export": "Export",
+      "import": "Import",
+      "save": "Save",
+      "settings": "Settings",
+      "share": "Share",
+      "history": "History",
+      "templates": "Templates",
+      "newCanvas": "New Canvas",
+      "goHome": "Go Home",
+      "fitView": "Fit View",
+      "toggleGrid": "Toggle Grid",
+      "toggleComment": "Toggle Comments",
+      "undo": "Undo",
+      "redo": "Redo"
+    },
+    "nodes": {
+      "text": "Add Text Node",
+      "sticky": "Add Sticky Note",
+      "file": "Add File Node",
+      "link": "Add Link Node",
+      "group": "Add Group Node",
+      "embed": "Add Embed Node",
+      "markdown": "Add Markdown Node",
+      "erdEntity": "Add ERD Entity",
+      "flowchartDecision": "Add Flowchart Decision",
+      "flowchartStart": "Add Flowchart Start",
+      "flowchartEnd": "Add Flowchart End",
+      "flowchartProcess": "Add Flowchart Process",
+      "mindmapRoot": "Add Mindmap Root",
+      "mindmapBranch": "Add Mindmap Branch",
+      "mindmapLeaf": "Add Mindmap Leaf",
+      "sequenceParticipant": "Add Sequence Participant",
+      "orgProfile": "Add Org Profile",
+      "timelineEvent": "Add Timeline Event",
+      "timelineMilestone": "Add Timeline Milestone"
+    }
+  },
+  "nodeSearch": {
+    "placeholder": "Search nodes... (Enter: next, Shift+Enter: prev)",
+    "ariaLabel": "Node search",
+    "inputAriaLabel": "Search query",
+    "prevResult": "Previous result",
+    "nextResult": "Next result",
+    "close": "Close search",
+    "noResults": "0",
+    "noResultsHint": "No results found. Try a different keyword."
+  },
+  "contextMenu": {
+    "ariaLabel": "Node menu",
+    "copy": "Copy",
+    "duplicate": "Duplicate",
+    "convertType": "Convert Type",
+    "changeColor": "Change Color",
+    "aiAnalyze": "Analyze with AI",
+    "delete": "Delete",
+    "convertSubMenu": {
+      "backLabel": "Convert Type"
+    }
+  },
+  "toolbar": {
+    "backToHome": "Back to home",
+    "save": "Save",
+    "saving": "Saving...",
+    "savedJustNow": "Saved just now",
+    "savedMinutesAgo": "Saved {{count}}m ago",
+    "savedAt": "Saved at {{time}}",
+    "notSavedYet": "Not saved yet",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "aiGenerate": "AI Generate",
+    "importCanvas": "Import canvas",
+    "exportCanvas": "Export canvas",
+    "viewHistory": "View history (Ctrl+H)",
+    "hideGrid": "Hide grid",
+    "showGrid": "Show grid",
+    "hideComments": "Hide comments",
+    "showComments": "Show comments",
+    "voiceEnhancement": {
+      "label": "Voice Enhancement",
+      "connected": "Connected",
+      "connecting": "Connecting",
+      "reconnecting": "Reconnecting",
+      "disconnected": "Disconnected"
+    }
+  },
+  "share": {
+    "title": "Share \"{{name}}\"",
+    "description": "Invite people or teams to collaborate on this canvas",
+    "tabs": {
+      "people": "People",
+      "link": "Link",
+      "teams": "Teams",
+      "embed": "Embed"
+    },
+    "embed": {
+      "noLinks": "No share links yet",
+      "noLinksDesc": "Create a share link first to get an embed code",
+      "selectLink": "Select a link to embed",
+      "embedUrl": "Embed URL",
+      "iframeCode": "iframe Code",
+      "copy": "Copy",
+      "copied": "Copied!",
+      "hint": "Paste this code into your website or blog to embed this canvas."
+    },
+    "createLink": "Create shareable link",
+    "createLinkDesc": "Anyone with the link can access",
+    "createLinkButton": "Create Link",
+    "noShareLinks": "No share links yet",
+    "noShareLinksDesc": "Create a link to share this canvas with anyone",
+    "noPermissions": "No one has access yet. Invite people to collaborate.",
+    "noTeamPermissions": "No teams have access yet. Grant access to a team to collaborate.",
+    "removeAccess": "Remove access",
+    "downloadHtml": "Download HTML"
+  },
+  "collaboration": {
+    "nodesSelected": "{{count}} nodes selected",
+    "selectPosition": "Select a position on the canvas",
+    "clickToPlace": "Click to set node placement position",
+    "onlyYou": "Only you",
+    "collaboratorsTitle": "Collaborators ({{count}})",
+    "moreCollaborators": "{{count}} more"
+  },
+  "error": {
+    "failedToCreate": "Failed to create canvas",
+    "failedToLoad": "Failed to load canvas",
+    "failedToRename": "Failed to rename canvas",
+    "failedToDuplicate": "Failed to duplicate canvas",
+    "failedToDelete": "Failed to delete canvas",
+    "loadTimeout": "Canvas loading timed out. Please try again."
+  },
+  "upload": {
+    "dropImagesHere": "Drop images here",
+    "supportedFormats": "Supported formats: PNG, JPG, GIF, WebP, SVG",
+    "uploading": "Uploading image...",
+    "onlyImages": "Only image files are supported"
+  },
+  "generation": {
+    "success": "Canvas generated successfully!",
+    "generatingCanvas": "Generating Canvas",
+    "initializing": "Initializing...",
+    "cancelGeneration": "Cancel Generation",
+    "cancelling": "Cancelling...",
+    "generationFailed": "Generation Failed",
+    "generationComplete": "Generation Complete",
+    "createdNodesAndEdges": "Created {{nodeCount}} nodes and {{edgeCount}} edges",
+    "nodesCreated": "{{count}} nodes created",
+    "edgesCreated": "{{count}} edges created",
+    "latestNodes": "Latest nodes",
+    "generating": "Generating..."
+  },
+  "templates": {
+    "createNew": "New Canvas",
+    "createNewDesc": "Choose a template or start with a blank canvas",
+    "close": "Close",
+    "blankCanvas": "Blank Canvas",
+    "blankCanvasDesc": "Start freely from scratch",
+    "orSelectTemplate": "or choose a template",
+    "proRequired": "Pro Plan Required",
+    "proOnlyTemplate": "Pro Only Template",
+    "proOnlyDesc": "{{name}} is available on Pro plan or higher.",
+    "upgradeButton": "Upgrade to Pro",
+    "viewFreeTemplates": "View Free Templates",
+    "use": "Use",
+    "loadError": "Failed to load templates. Please check your connection and try again.",
+    "retry": "Retry"
+  },
+  "edge": {
+    "solid": "Solid",
+    "dotted": "Dotted",
+    "dashed": "Dashed",
+    "noDirection": "No Direction (─)",
+    "singleDirection": "One-way (→)",
+    "bothDirections": "Two-way (↔)",
+    "thin": "Thin (1px)",
+    "medium": "Medium (2px)",
+    "thick": "Thick (4px)",
+    "addLabel": "Add Label",
+    "deleteEdge": "Delete Edge",
+    "bezier": "Curve",
+    "straight": "Straight",
+    "smoothstep": "Smooth Step",
+    "step": "Step"
+  },
+  "mobileToolbar": {
+    "ariaLabel": "Mobile toolbar",
+    "undo": "Undo",
+    "redo": "Redo",
+    "hand": "Hand",
+    "select": "Select",
+    "fitView": "Fit View"
+  },
+  "mobileUtilityBar": {
+    "toggleGrid": "Toggle grid",
+    "hideGrid": "Hide grid",
+    "showGrid": "Show grid",
+    "fitView": "Fit to screen",
+    "search": "Search commands",
+    "toggleComments": "Toggle comments",
+    "hideComments": "Hide comments",
+    "showComments": "Show comments",
+    "share": "Share",
+    "mic": "Start meeting",
+    "micActive": "Meeting in progress",
+    "micDisabled": "Mic disabled during meeting",
+    "openMeetingPanel": "Open meeting panel",
+    "collapseMeetingPanel": "Collapse meeting panel",
+    "more": "More options",
+    "import": "Import",
+    "export": "Export",
+    "settings": "Canvas Settings"
+  },
+  "floatingToolbar": {
+    "lassoActive": "Lasso select mode (active) — tap to deactivate",
+    "lassoInactive": "Lasso select mode — tap to activate",
+    "undo": "Undo (Ctrl+Z)",
+    "redo": "Redo (Ctrl+Shift+Z)",
+    "fitView": "Fit to screen"
+  },
+  "nodePalette": {
+    "ariaLabel": "Node palette",
+    "collapse": "Collapse",
+    "expand": "Expand",
+    "collapsePalette": "Collapse palette",
+    "expandPalette": "Expand palette",
+    "dragToAdd": "Drag to add",
+    "addNode": "Add {{label}} node",
+    "addNodeShortcut": "Add {{label}} node ({{shortcut}})",
+    "selectMode": "Select diagram mode",
+    "aiGenerateHint": "Generate diagram with AI",
+    "modes": {
+      "free": "Free",
+      "flowchart": "Flowchart",
+      "mindmap": "Mindmap",
+      "erd": "ERD",
+      "sequence": "Sequence",
+      "orgchart": "Org Chart",
+      "timeline": "Timeline"
+    },
+    "sections": {
+      "basic": "Basic",
+      "flowchart": "Flowchart",
+      "mindmap": "Mindmap",
+      "erd": "ERD",
+      "sequence": "Sequence",
+      "orgChart": "Org Chart",
+      "timeline": "Timeline"
+    },
+    "types": {
+      "text": {
+        "label": "Text",
+        "description": "Add a text note"
+      },
+      "file": {
+        "label": "File",
+        "description": "Add an image or file"
+      },
+      "link": {
+        "label": "Link",
+        "description": "Add a URL link"
+      },
+      "group": {
+        "label": "Group",
+        "description": "Group nodes together"
+      },
+      "sticky": {
+        "label": "Sticky Note",
+        "description": "Add a sticky note"
+      },
+      "embed": {
+        "label": "YouTube",
+        "description": "Embed a YouTube video"
+      },
+      "markdown": {
+        "label": "Markdown",
+        "description": "Add a markdown document"
+      },
+      "flowchart-start": {
+        "label": "Start",
+        "description": "Flowchart start node"
+      },
+      "flowchart-end": {
+        "label": "End",
+        "description": "Flowchart end node"
+      },
+      "flowchart-decision": {
+        "label": "Decision",
+        "description": "Conditional branch"
+      },
+      "flowchart-process": {
+        "label": "Process",
+        "description": "Process step"
+      },
+      "mindmap-root": {
+        "label": "Root",
+        "description": "Central topic"
+      },
+      "mindmap-branch": {
+        "label": "Branch",
+        "description": "Branch topic"
+      },
+      "mindmap-leaf": {
+        "label": "Leaf",
+        "description": "Leaf topic"
+      },
+      "erd-entity": {
+        "label": "Entity",
+        "description": "Database entity"
+      },
+      "sequence-participant": {
+        "label": "Participant",
+        "description": "Sequence participant"
+      },
+      "org-profile": {
+        "label": "Profile",
+        "description": "Org chart profile"
+      },
+      "timeline-event": {
+        "label": "Event",
+        "description": "Timeline event"
+      },
+      "timeline-milestone": {
+        "label": "Milestone",
+        "description": "Timeline milestone"
+      }
+    }
+  },
+  "gestureOnboarding": {
+    "ariaLabel": "Gesture usage guide",
+    "title": "Gesture Guide",
+    "subtitle": "D-Sket Canvas touch controls",
+    "move": {
+      "label": "Move",
+      "description": "Tap a node to select, swipe empty space to pan"
+    },
+    "dragNode": {
+      "label": "Move Node",
+      "description": "Long press then drag to move a node"
+    },
+    "zoom": {
+      "label": "Zoom",
+      "description": "Pinch with two fingers to zoom in or out"
+    },
+    "dismiss": "Got it"
+  },
+  "onboarding": {
+    "steps": {
+      "addNode": {
+        "title": "Add a Node",
+        "description": "Drag from the palette or double-click the canvas to add a node. You can use text, images, links, and more."
+      },
+      "aiGenerate": {
+        "title": "Generate with AI",
+        "description": "Click the AI Generate button and just type a prompt — AI will create diagrams automatically. Try mind maps, flowcharts, ERDs, and more!"
+      },
+      "meeting": {
+        "title": "Real-time Meeting",
+        "description": "Start a meeting to convert speech into real-time diagrams. Speaker identification and AI summaries are also supported."
+      },
+      "share": {
+        "title": "Share with Your Team",
+        "description": "Invite teammates and edit together in real-time. Cursor positions and selections sync instantly."
+      }
+    },
+    "complete": {
+      "title": "Tutorial Complete!",
+      "description": "Now explore all the features of D-SKET Canvas freely."
+    },
+    "skip": "Skip",
+    "next": "Next",
+    "start": "Get Started!"
+  },
+  "meetingDialog": {
+    "cancel": "Cancel",
+    "start": "Start Meeting",
+    "insufficientCredits": "Insufficient credits. AI summary requires {{required}} credits but you have {{balance}}."
+  },
+  "shareLink": {
+    "expired": "Expired",
+    "expires": "Expires {{date}}",
+    "copy": "Copy",
+    "copied": "Copied",
+    "twitterText": "Check out this canvas on D-Sket Canvas!",
+    "twitterTextWithName": "\"{{name}}\" on D-Sket Canvas",
+    "kakaoDesc": "Check out this canvas made with D-Sket!",
+    "passwordProtected": "Password protected",
+    "uses": "{{count}}{{max}} uses",
+    "active": "Active",
+    "inactive": "Inactive",
+    "deleteLink": "Delete link"
+  },
+  "connection": {
+    "connected": {
+      "label": "Connected",
+      "description": "Real-time sync is active"
+    },
+    "connecting": {
+      "label": "Connecting",
+      "description": "Establishing connection..."
+    },
+    "reconnecting": {
+      "label": "Reconnecting",
+      "description": "Connection lost. Attempting to reconnect..."
+    },
+    "disconnected": {
+      "label": "Disconnected",
+      "description": "Not connected to server"
+    },
+    "reconnectAttempt": "Attempt {{current}} of {{max}}",
+    "pendingSync": "{{count}} changes pending sync"
+  },
+  "import": {
+    "importing": "Importing data..."
+  },
+  "meeting": {
+    "transcript": {
+      "waiting": "Waiting for speech..."
+    }
+  },
+  "comment": {
+    "loading": "Loading comments...",
+    "empty": {
+      "title": "No comments yet",
+      "description": "Start a conversation by adding a comment"
+    },
+    "addComment": "Add Comment",
+    "error": {
+      "create": "Failed to post comment",
+      "edit": "Failed to edit comment",
+      "delete": "Failed to delete comment",
+      "resolve": "Failed to update comment status",
+      "reaction": "Failed to add reaction"
+    }
+  },
+  "templateGallery": {
+    "loading": "Loading templates",
+    "error": {
+      "title": "Failed to load templates",
+      "description": "Please check your connection and try again.",
+      "retry": "Retry"
+    },
+    "sortPopular": "Popular",
+    "sortLatest": "Latest",
+    "usageCount": "{{usage}} uses",
+    "use": "Use"
+  },
+  "zoom": {
+    "controls": "Zoom controls",
+    "zoomOut": "Zoom out",
+    "zoomOutTitle": "Zoom out (-)",
+    "resetTitle": "Reset to 100%",
+    "levelAriaLabel": "Zoom level {{level}}%, click to reset",
+    "zoomIn": "Zoom in",
+    "zoomInTitle": "Zoom in (+)",
+    "fitView": "Fit to view",
+    "fitViewTitle": "Fit to view (F)"
+  },
+  "ai": {
+    "chat": {
+      "empty": {
+        "title": "AI Assistant",
+        "description": "Ask about your canvas or request diagram generation."
+      },
+      "creditEstimateFailed": "Credit estimate unavailable. Actual usage may vary.",
+      "clearChat": "Clear chat",
+      "close": "Close AI chat"
+    }
+  },
+  "nodes": {
+    "lockedBy": "Locked by {{userName}}",
+    "doubleClickToEdit": "Double-click to edit",
+    "enterText": "Enter text...",
+    "writeANote": "Write a note...",
+    "enterMarkdown": "Enter markdown...",
+    "doubleClickToEditMarkdown": "Double-click to edit markdown",
+    "markdownLabel": "Markdown",
+    "enterUrl": "Enter URL...",
+    "noUrl": "No URL",
+    "openLink": "Open",
+    "enterYouTubeUrl": "Enter YouTube URL...",
+    "pasteYouTubeUrlHint": "Paste a YouTube URL and press Enter",
+    "doubleClickToAddYouTube": "Double-click to add YouTube URL",
+    "playVideo": "Play video",
+    "openVideoInNewTab": "Open video in new tab",
+    "openVideo": "Open",
+    "youtubeVideoTitle": "YouTube video",
+    "videoThumbnail": "Video thumbnail",
+    "defaultGroupLabel": "Group",
+    "erdEditHint": "Line 1: Entity name | PK/FK prefix | name: type | Ctrl+Enter to save, Esc to cancel",
+    "erdAttributeEditAriaLabel": "Edit ERD attributes",
+    "erdDoubleClickToEdit": "Double-click to edit attributes",
+    "fileUploadHint": "Drag a file or\ndouble-click to upload",
+    "mindmapDefaultRoot": "Topic",
+    "mindmapDefaultBranch": "Branch",
+    "mindmapDefaultSubtopic": "Sub-topic",
+    "mindmapDefaultDetail": "Detail",
+    "mindmapCollapse": "Collapse",
+    "mindmapExpand": "Expand",
+    "orgDefaultMember": "Member",
+    "orgDoubleClickToEdit": "Double-click to edit",
+    "orgEditHint": "Line 1: Name  Line 2: Title  Line 3: Dept | Ctrl+Enter to save, Esc to cancel",
+    "orgEditAriaLabel": "Edit org profile",
+    "orgPlaceholder": "Name\nTitle / Role\nDepartment",
+    "sequenceDefaultParticipant": "Participant",
+    "flowchartDefaultProcess": "Process",
+    "flowchartDefaultStart": "Start",
+    "flowchartDefaultEnd": "End",
+    "flowchartDefaultDecision": "Decision?"
+  },
+  "nodeTypeChanger": {
+    "showMore": "More",
+    "showLess": "Less",
+    "aiAssistant": "AI Assistant"
+  },
+  "mobileNodeBar": {
+    "undo": "Undo",
+    "redo": "Redo",
+    "switchToPointer": "Switch to pointer mode",
+    "selectMode": "Select mode",
+    "categories": {
+      "flowchart": "Flowchart",
+      "mindmap": "Mindmap",
+      "erd": "ERD",
+      "etc": "Other"
+    }
+  },
+  "dialog": {
+    "cancel": "Cancel",
+    "start": "Start Meeting"
+  },
+  "aiReview": {
+    "title": "Review AI Results",
+    "subtitle": "{{accepted}} of {{total}} nodes selected",
+    "selectAll": "Select all",
+    "deselectAll": "Deselect all",
+    "rejectAll": "Reject All",
+    "acceptSelected": "Accept ({{count}})"
+  },
+  "watermark": {
+    "upgradeToRemove": "Upgrade to Pro to remove the watermark"
+  },
+  "exportDialog": {
+    "saveBeforeExport": "Save your changes before exporting."
+  }
+}

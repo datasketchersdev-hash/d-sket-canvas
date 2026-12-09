@@ -1,0 +1,107 @@
+# Development stack with a single local Caddy entry point.
+
+x-dsket-dev-service: &dsket_dev_service
+  restart: unless-stopped
+  networks:
+    - d-sket-canvas-network
+
+services:
+
+  # ==========================================================================
+  # Caddy (single dev entrypoint, host port 1080)
+  # ==========================================================================
+  caddy:
+    <<: *dsket_dev_service
+    image: caddy:2.8-alpine
+    ports:
+      - "127.0.0.1:${CADDY_HTTP_PORT:-1080}:80"
+    volumes:
+      - ./Caddyfile.dev:/etc/caddy/Caddyfile:ro
+    depends_on:
+      backend-dev:
+        condition: service_started
+      frontend-dev:
+        condition: service_started
+
+  # ==========================================================================
+  # Backend (NestJS, PM2 reload, port 4000)
+  # ==========================================================================
+  backend-dev:
+    <<: *dsket_dev_service
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    env_file: ../.env
+    environment:
+      NODE_ENV: development
+      PORT: "4000"
+      DATABASE_HOST: postgres
+      REDIS_HOST: redis
+      REDIS_URL: redis://redis:6379
+      STORAGE_BASE_URL: ${STORAGE_BASE_URL:-${FRONTEND_URL:-http://localhost:1080}/api/v1/storage}
+      APP_URL: ${APP_URL:-http://localhost:1080}
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:1080}
+      CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:1080}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:1080}
+      WS_CORS_ORIGIN: ${WS_CORS_ORIGIN:-http://localhost:1080}
+      WS_CORS_ORIGINS: ${WS_CORS_ORIGINS:-http://localhost:1080}
+      GOOGLE_CALLBACK_URL: ${GOOGLE_CALLBACK_URL:-http://localhost:1080/api/v1/auth/google/callback}
+      GITHUB_CALLBACK_URL: ${GITHUB_CALLBACK_URL:-http://localhost:1080/api/v1/auth/github/callback}
+    volumes:
+      # 소스 bind mount (저장 즉시 반영) — compose 파일 기준 상위가 repo root
+      - ..:/app
+      # node_modules는 컨테이너 안에서만 — 호스트 OS와 격리
+      - backend_node_modules:/app/node_modules
+      - backend_be_node_modules:/app/packages/backend/node_modules
+      - backend_fe_node_modules:/app/packages/frontend/node_modules
+      - backend_shared_node_modules:/app/packages/shared/node_modules
+      - backend_design_node_modules:/app/packages/design-system/node_modules
+      - dev_storage:/app/packages/backend/storage
+    command: ["pm2-runtime", "start", "ecosystem.config.cjs"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:4000/api/v1/health/live').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      start_period: 60s
+      retries: 5
+
+  # ==========================================================================
+  # Frontend (Vite dev server, HMR, port 3000)
+  # ==========================================================================
+  frontend-dev:
+    <<: *dsket_dev_service
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    env_file: ../.env
+    environment:
+      VITE_API_URL: /api/v1
+      VITE_SITE_URL: ${FRONTEND_URL:-http://localhost:1080}
+      VITE_FORCE_OPTIMIZE_DEPS: "true"
+      # Vite가 polling 없이 inotify로 watch 잘 됨. polling 필요 시 USE_POLLING=true.
+      CHOKIDAR_USEPOLLING: "false"
+    volumes:
+      - ..:/app
+      - frontend_node_modules:/app/node_modules
+      - frontend_fe_node_modules:/app/packages/frontend/node_modules
+      - frontend_design_node_modules:/app/packages/design-system/node_modules
+    working_dir: /app/packages/frontend
+    # vite.config.ts에 이미 port:3000, host:true 설정되어 있으므로 인자 불필요.
+    command: ["corepack", "pnpm", "run", "dev"]
+    depends_on:
+      backend-dev:
+        condition: service_started
+
+# ==========================================================================
+# Volumes — node_modules 격리 (컨테이너 OS/아키텍처에 맞춤)
+# ==========================================================================
+volumes:
+  dev_storage: {}
+  backend_node_modules: {}
+  backend_be_node_modules: {}
+  backend_fe_node_modules: {}
+  backend_shared_node_modules: {}
+  frontend_node_modules: {}
+  frontend_fe_node_modules: {}
+  backend_design_node_modules: {}
+  frontend_design_node_modules: {}

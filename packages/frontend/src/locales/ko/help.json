@@ -1,0 +1,99 @@
+{
+  "title": "도움말 센터",
+  "subtitle": "자주 묻는 질문에 대한 답변을 찾고 D-Sket Canvas 사용법을 알아보세요.",
+  "searchPlaceholder": "도움말 검색...",
+  "faqTitle": "자주 묻는 질문",
+  "noResults": "\"{{query}}\"에 대한 검색 결과가 없습니다",
+
+  "categories": {
+    "gettingStarted": {
+      "title": "시작하기",
+      "items": {
+        "createCanvas": {
+          "question": "새 캔버스는 어떻게 만드나요?",
+          "answer": "홈 페이지에서 \"새 캔버스\" 버튼을 클릭하거나 단축키 Ctrl/Cmd + N을 사용하세요. \"AI로 생성\" 버튼을 클릭하면 AI 기반 추천 템플릿으로 캔버스를 만들 수도 있습니다."
+        },
+        "navigateCanvas": {
+          "question": "캔버스를 어떻게 탐색하나요?",
+          "answer": "마우스 휠로 확대/축소하고, Space를 누른 채 드래그하면 캔버스를 이동할 수 있습니다. 오른쪽 하단의 미니맵으로 빠르게 이동할 수도 있습니다."
+        },
+        "offlineMode": {
+          "question": "오프라인에서도 작업할 수 있나요?",
+          "answer": "네! D-Sket Canvas는 오프라인 모드를 지원합니다. 변경 사항은 로컬에 저장되며 인터넷에 다시 연결되면 자동으로 동기화됩니다."
+        }
+      }
+    },
+    "canvasFeatures": {
+      "title": "캔버스 기능",
+      "items": {
+        "nodeTypes": {
+          "question": "어떤 종류의 노드를 만들 수 있나요?",
+          "answer": "텍스트 노드, 스티키 노트, 이미지, 코드 블록, 링크 등 다양한 노드를 만들 수 있습니다. 캔버스에서 우클릭하거나 툴바를 사용하여 다양한 유형의 노드를 추가하세요."
+        },
+        "connectNodes": {
+          "question": "노드를 어떻게 연결하나요?",
+          "answer": "노드 위에 마우스를 올리면 연결 포인트가 나타납니다. 연결 포인트에서 다른 노드로 드래그하세요. 엣지 스타일, 색상을 커스터마이즈하고 레이블을 추가할 수 있습니다."
+        },
+        "groupNodes": {
+          "question": "노드를 그룹으로 묶을 수 있나요?",
+          "answer": "네! 여러 노드를 선택(Shift + 클릭 또는 드래그로 선택)한 후 우클릭하여 그룹으로 묶을 수 있습니다. 그룹은 접기, 펼치기, 스타일 지정이 가능합니다."
+        }
+      }
+    },
+    "aiFeatures": {
+      "title": "AI 기능",
+      "items": {
+        "aiCapabilities": {
+          "question": "AI 어시스턴트는 무엇을 할 수 있나요?",
+          "answer": "AI는 아이디어 브레인스토밍, 콘텐츠 생성, 텍스트 요약, 설명으로부터 다이어그램 생성, 캔버스 구조 개선 제안 등을 도와줍니다."
+        },
+        "generateDiagrams": {
+          "question": "AI로 다이어그램을 어떻게 생성하나요?",
+          "answer": "\"AI로 생성\" 버튼을 클릭하고 만들고 싶은 것을 설명하세요. AI가 설명을 기반으로 완전한 다이어그램을 생성합니다."
+        }
+      }
+    },
+    "collaboration": {
+      "title": "협업",
+      "items": {
+        "shareCanvas": {
+          "question": "캔버스를 다른 사람과 어떻게 공유하나요?",
+          "answer": "오른쪽 상단의 \"공유\" 버튼을 클릭하세요. 이메일로 특정 사람을 초대하거나, 공유 가능한 링크를 만들거나, 캔버스를 공개할 수 있습니다."
+        },
+        "realtimeEditing": {
+          "question": "여러 사람이 동시에 편집할 수 있나요?",
+          "answer": "네! D-Sket Canvas는 실시간 협업을 지원합니다. 다른 사용자의 커서와 변경 사항을 실시간으로 볼 수 있습니다."
+        },
+        "workspacesTeams": {
+          "question": "워크스페이스와 팀이란 무엇인가요?",
+          "answer": "워크스페이스는 캔버스를 정리하는 공유 공간입니다. 워크스페이스 내의 팀을 통해 접근 권한을 관리하고 특정 그룹과 협업할 수 있습니다."
+        }
+      }
+    }
+  },
+
+  "shortcuts": {
+    "title": "키보드 단축키",
+    "createCanvas": "새 캔버스 만들기",
+    "save": "캔버스 저장",
+    "undo": "실행 취소",
+    "redo": "다시 실행",
+    "pan": "캔버스 이동",
+    "zoom": "확대/축소",
+    "delete": "선택 항목 삭제",
+    "selectAll": "전체 선택",
+    "duplicate": "선택 항목 복제"
+  },
+
+  "quickLinks": {
+    "title": "바로가기",
+    "documentation": "문서",
+    "communityForum": "커뮤니티 포럼"
+  },
+
+  "support": {
+    "title": "더 많은 도움이 필요하신가요?",
+    "description": "지원팀이 도와드리겠습니다.",
+    "contactButton": "고객 지원 문의"
+  }
+}

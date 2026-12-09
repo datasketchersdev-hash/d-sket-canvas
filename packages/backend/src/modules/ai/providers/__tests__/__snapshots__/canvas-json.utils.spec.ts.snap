@@ -1,0 +1,178 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`validateAndCleanCanvas — snapshot regression (#1142-5) snapshot: edge cleanup (self-loop + missing ref) 1`] = `
+{
+  "canvas": {
+    "edges": [
+      {
+        "fromNode": "n1",
+        "id": "e1",
+        "toNode": "n2",
+      },
+    ],
+    "nodes": [
+      {
+        "height": 80,
+        "id": "n1",
+        "type": "text",
+        "width": 200,
+        "x": 0,
+        "y": 0,
+      },
+      {
+        "height": 80,
+        "id": "n2",
+        "type": "text",
+        "width": 200,
+        "x": 0,
+        "y": 0,
+      },
+    ],
+    "summary": "test",
+  },
+  "sequenceIssueCount": undefined,
+  "warnings": [
+    "Self-referencing edge "e2" removed (node "n1")",
+  ],
+}
+`;
+
+exports[`validateAndCleanCanvas — snapshot regression (#1142-5) snapshot: flowchart with dimensions 1`] = `
+{
+  "canvas": {
+    "edges": [
+      {
+        "fromNode": "start",
+        "id": "e1",
+        "toNode": "process",
+      },
+      {
+        "fromNode": "process",
+        "id": "e2",
+        "toNode": "end",
+      },
+    ],
+    "nodes": [
+      {
+        "diagramRole": "flowchart-start",
+        "height": 48,
+        "id": "start",
+        "type": "flowchart-start",
+        "width": 120,
+        "x": 0,
+        "y": 0,
+      },
+      {
+        "diagramRole": "flowchart-process",
+        "height": 80,
+        "id": "process",
+        "type": "flowchart-process",
+        "width": 200,
+        "x": 0,
+        "y": 0,
+      },
+      {
+        "diagramRole": "flowchart-end",
+        "height": 48,
+        "id": "end",
+        "type": "flowchart-end",
+        "width": 120,
+        "x": 0,
+        "y": 0,
+      },
+    ],
+    "summary": "test",
+  },
+  "sequenceIssueCount": undefined,
+  "warnings": [],
+}
+`;
+
+exports[`validateAndCleanCanvas — snapshot regression (#1142-5) snapshot: mindmap with role promotion 1`] = `
+{
+  "canvas": {
+    "edges": [
+      {
+        "fromNode": "root",
+        "fromSide": "right",
+        "id": "e1",
+        "toNode": "branch1",
+        "toSide": "left",
+      },
+      {
+        "fromNode": "branch1",
+        "fromSide": "right",
+        "id": "e2",
+        "toNode": "leaf1",
+        "toSide": "left",
+      },
+    ],
+    "nodes": [
+      {
+        "diagramRole": "mindmap-root",
+        "height": 80,
+        "id": "root",
+        "type": "mindmap-root",
+        "width": 200,
+        "x": 0,
+        "y": 0,
+      },
+      {
+        "diagramRole": "mindmap-branch",
+        "height": 60,
+        "id": "branch1",
+        "type": "mindmap-branch",
+        "width": 160,
+        "x": 0,
+        "y": 0,
+      },
+      {
+        "diagramRole": "mindmap-leaf",
+        "height": 80,
+        "id": "leaf1",
+        "type": "mindmap-leaf",
+        "width": 200,
+        "x": 0,
+        "y": 0,
+      },
+    ],
+    "summary": "test",
+  },
+  "sequenceIssueCount": undefined,
+  "warnings": [],
+}
+`;
+
+exports[`validateAndCleanCanvas — snapshot regression (#1142-5) snapshot: parseCanvasJson full response 1`] = `
+{
+  "edges": [
+    {
+      "fromNode": "n1",
+      "id": "e1",
+      "label": "connects",
+      "toNode": "n2",
+    },
+  ],
+  "nodes": [
+    {
+      "height": 80,
+      "id": "n1",
+      "text": "Hello",
+      "type": "text",
+      "width": 200,
+      "x": 0,
+      "y": 0,
+    },
+    {
+      "height": 80,
+      "id": "n2",
+      "text": "World",
+      "type": "text",
+      "width": 200,
+      "x": 300,
+      "y": 0,
+    },
+  ],
+  "summary": "Snapshot test canvas",
+}
+`;

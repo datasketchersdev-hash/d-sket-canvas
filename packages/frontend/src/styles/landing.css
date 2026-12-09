@@ -1,0 +1,64 @@
+/* Landing page animations — scoped to landing-* class names to avoid global pollution */
+
+/* Floating orbs */
+@keyframes landing-float-1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(3%, 5%) scale(1.04); }
+  66%       { transform: translate(-2%, 3%) scale(0.97); }
+}
+@keyframes landing-float-2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  40%       { transform: translate(-4%, 3%) scale(1.06); }
+  70%       { transform: translate(2%, -4%) scale(0.95); }
+}
+@keyframes landing-float-3 {
+  0%, 100% { transform: translate(0, 0); }
+  50%       { transform: translate(3%, -5%); }
+}
+
+/* Node subtle pulse */
+@keyframes landing-node-pulse-a {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.68; }
+}
+@keyframes landing-node-pulse-b {
+  0%, 100% { opacity: 1; }
+  60%       { opacity: 0.62; }
+}
+
+/* SVG edge draw-in */
+@keyframes landing-edge-draw {
+  to { stroke-dashoffset: 0; }
+}
+
+/* #92: Flow arrow pulse */
+@keyframes landing-flow-pulse {
+  0%, 100% { opacity: 0.4; transform: translateX(0); }
+  50%      { opacity: 1; transform: translateX(2px); }
+}
+
+.landing-orb-1 { animation: landing-float-1 13s ease-in-out infinite; }
+.landing-orb-2 { animation: landing-float-2 9s  ease-in-out infinite; }
+.landing-orb-3 { animation: landing-float-3 16s ease-in-out infinite; }
+
+.landing-node-1 { animation: landing-node-pulse-a 3.2s ease-in-out infinite; }
+.landing-node-2 { animation: landing-node-pulse-b 4.6s ease-in-out infinite; animation-delay: 0.8s; }
+.landing-node-3 { animation: landing-node-pulse-a 3.9s ease-in-out infinite; animation-delay: 1.8s; }
+.landing-node-4 { animation: landing-node-pulse-b 5.1s ease-in-out infinite; animation-delay: 0.4s; }
+
+.landing-edge-draw {
+  animation: landing-edge-draw 1.4s ease-out forwards;
+}
+
+.landing-flow-arrow {
+  animation: landing-flow-pulse 1.5s ease-in-out infinite;
+}
+
+/* #231: prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .landing-orb-1, .landing-orb-2, .landing-orb-3,
+  .landing-node-1, .landing-node-2, .landing-node-3, .landing-node-4,
+  .landing-edge-draw, .landing-flow-arrow {
+    animation: none !important;
+  }
+}

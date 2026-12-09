@@ -1,0 +1,27 @@
+# =============================================================================
+# Dev Preview 컨테이너 — BE/FE 공용 베이스
+# =============================================================================
+# 빌드 산출물을 만들지 않는다. 소스는 bind mount로 호스트와 동기화되고,
+# nodemon/vite watch가 변경을 감지해 PM2 reload(BE) 또는 HMR(FE)로 반영한다.
+# =============================================================================
+FROM node:24-bookworm-slim
+
+WORKDIR /app
+
+# 빌드 도구 (네이티브 모듈, sharp 등 컴파일 필요할 때)
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      python3 make g++ ca-certificates curl ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
+
+# PM2 (BE reload 관리)
+RUN npm install -g pm2@latest
+
+# Plan-8: pnpm 활성화 (corepack)
+RUN corepack enable && corepack prepare pnpm@10.33.0 --activate
+
+# 의존성 설치는 entrypoint에서 (bind mount로 source가 들어온 뒤)
+# 컨테이너 첫 기동 시 node_modules 비어있으면 pnpm install 실행
+COPY docker/dev-entrypoint.sh /usr/local/bin/dev-entrypoint.sh
+RUN chmod +x /usr/local/bin/dev-entrypoint.sh
+
+ENTRYPOINT ["/usr/local/bin/dev-entrypoint.sh"]

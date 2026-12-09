@@ -1,0 +1,80 @@
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: dsket-canvas-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: dsket_canvas
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: dsket-canvas-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Backend API (for development with hot reload)
+  api:
+    build:
+      context: ../..
+      dockerfile: docker/Dockerfile.fullstack
+      target: backend-builder
+    container_name: dsket-canvas-api
+    restart: unless-stopped
+    command: pnpm --filter @d-sket/canvas-backend start:dev
+    environment:
+      NODE_ENV: development
+      PORT: 3000
+      API_PREFIX: api/v1
+      DATABASE_HOST: postgres
+      DATABASE_PORT: 5432
+      DATABASE_NAME: dsket_canvas
+      DATABASE_USER: postgres
+      DATABASE_PASSWORD: postgres_dev_password
+      DATABASE_SSL: "false"
+      DATABASE_SYNCHRONIZE: "true"
+      DATABASE_LOGGING: "true"
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      JWT_SECRET: dev-jwt-secret-change-in-production
+      JWT_REFRESH_SECRET: dev-refresh-secret-change-in-production
+      CORS_ORIGINS: "http://localhost:3001,http://localhost:5173"
+      LOG_LEVEL: debug
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./src:/app/packages/backend/src
+      - ./test:/app/packages/backend/test
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  default:
+    name: dsket-canvas-network

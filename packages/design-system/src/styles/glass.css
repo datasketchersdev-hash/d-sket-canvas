@@ -1,0 +1,46 @@
+/* ── Glassmorphism canvas UI utilities (#355) ──────────────────────────────── */
+@layer utilities {
+  /**
+   * Glass panel — side panels, drawers (e.g. CommentPanel, MeetingPanel)
+   * bg: 85% opacity light / 75% opacity dark to avoid "too dark" effect
+   */
+  .glass-panel {
+    background: var(--glass-bg-panel);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-color: var(--glass-border);
+  }
+
+  /**
+   * Glass bar — floating toolbars, node bars
+   * bg: 80% opacity light / 70% opacity dark
+   */
+  .glass-bar {
+    background: var(--glass-bg-bar);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-color: var(--glass-border);
+  }
+
+  /**
+   * Glass popup — dropdowns, context menus, popovers
+   * bg: 92% opacity light / 82% opacity dark
+   */
+  .glass-popup {
+    background: var(--glass-bg-popup);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-color: var(--glass-border);
+  }
+}
+
+/* ── #178 Gradient Border utility ─────────────────────────────────────────── */
+@layer utilities {
+  .gradient-border {
+    border: 2px solid transparent;
+    background:
+      linear-gradient(var(--color-surface), var(--color-surface)) padding-box,
+      linear-gradient(135deg, rgba(0, 136, 255, 0.4), rgba(0, 109, 204, 0.4)) border-box;
+    border-radius: inherit;
+  }
+}

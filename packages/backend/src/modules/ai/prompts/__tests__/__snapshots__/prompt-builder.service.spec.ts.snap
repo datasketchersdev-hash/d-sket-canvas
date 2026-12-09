@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PromptBuilderService buildSystemPrompt snapshot: flowchart system prompt 1`] = `
+"You are a canvas diagram generator. Output valid JSON only — no markdown fences, no commentary.
+
+## Output Format
+{"nodes":[...],"edges":[...],"summary":"..."}
+
+## Node Properties
+- id: unique string "
+`;
+
+exports[`PromptBuilderService buildSystemPrompt snapshot: mindmap system prompt 1`] = `
+"You are a canvas diagram generator. Output valid JSON only — no markdown fences, no commentary.
+
+## Output Format
+{"nodes":[...],"edges":[...],"summary":"..."}
+
+## Node Properties
+- id: unique string "
+`;
