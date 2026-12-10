@@ -4,9 +4,9 @@ D-SKET Canvas is a shared diagram editor for turning meeting conversations into 
 
 ## From meeting to diagram
 
-![A sample meeting in D-SKET Canvas. Speech appears in the transcript as agenda cards and connections are added to the canvas.](docs/media/meeting-to-diagram.gif)
+![An English-language meeting transcript becomes an agenda diagram in D-SKET Canvas.](docs/media/meeting-to-diagram.gif)
 
-Canvas transcribes the conversation and builds an editable agenda diagram as the meeting progresses. This recording uses synthetic speech and is shortened for the README.
+Canvas transcribes the conversation and builds an editable agenda diagram as the meeting progresses. [Watch the English product demo](https://data-sketchers.com/en/products/canvas#canvas-demo-title)
 
 ## Run Canvas locally
 
