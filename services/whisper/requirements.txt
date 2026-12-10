@@ -1,4 +1,6 @@
 faster-whisper>=1.1.0
+# Released faster-whisper still passes metadata_errors, which PyAV 19 removed.
+av>=11,<19
 fastapi>=0.115.0
 uvicorn[standard]>=0.32.0
 python-multipart>=0.0.17

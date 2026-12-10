@@ -24,11 +24,41 @@ Open http://localhost:3000. Use the signup form to create a local account. The r
 ## Optional integrations
 
 - **Admin** can be granted to existing accounts by setting ADMIN_USER_IDS to the selected account IDs and restarting the backend. The default leaves this setting empty.
-- **Meeting audio** can use the included faster-whisper service. Set STT_BACKEND_PROVIDER=faster-whisper and WHISPER_API_URL=http://whisper:9100 in .env. Start the whisper service with --profile local-whisper in the same Compose project, then restart the app. The model is downloaded on first startup. Operators can instead configure their own provider endpoint.
-- **AI diagram generation** requires an AI provider. Use your own credentials via the settings screen or configure the OpenAI-compatible settings in .env for the server. For meeting structuring use the MEETING_STRUCTURING_OPENAI settings.
+- **Meeting transcription and diagrams** can use [local models](#local-meeting-models) or operator-configured endpoints.
+- **Prompt-to-diagram outside meetings** can use local Ollama with `OPENAI_BASE_URL=http://ollama:11434/v1`, `OPENAI_API_KEY=ollama` and `OPENAI_MODEL=qwen2.5:1.5b`. For a different service, set its endpoint, key and model ID.
 - **Google login** requires your own Google OAuth client and callback URL at /api/v1/auth/google/callback on the public HTTPS origin. Configure the client ID, client secret and callback in .env, set VITE_CANVAS_GOOGLE_OAUTH_ENABLED=true and rebuild the app. Keep email login available unless you have confirmed that Google login is working for your deployment.
 - **Object storage** uses a persistent app_storage volume by default. Set STORAGE_PROVIDER=s3 and supply your own S3-compatible endpoint, bucket and credentials for an external object store.
 - **Policy pages** can point to your deployment's documents via VITE_CANVAS_TERMS_URL and VITE_CANVAS_PRIVACY_URL. Rebuild after changing these values.
+
+## Local meeting models
+
+faster-whisper downloads the multilingual base model and runs it on CPU by default. Ollama serves the model you pull over the Compose network. Named volumes keep the downloaded weights between container recreations.
+
+After installing Canvas, add these values to `.env`.
+
+~~~dotenv
+STT_BACKEND_PROVIDER=faster-whisper
+WHISPER_API_URL=http://whisper:9100
+MEETING_STRUCTURING_PROVIDER=openai
+MEETING_STRUCTURING_OPENAI_BASE_URL=http://ollama:11434/v1
+MEETING_STRUCTURING_OPENAI_API_KEY=ollama
+MEETING_STRUCTURING_LOCAL_MODEL=qwen2.5:1.5b
+~~~
+
+Use the same Compose project name as your Canvas installation. The OpenAI client requires a key value and the local Ollama server ignores the `ollama` placeholder.
+
+~~~sh
+docker compose --env-file .env -p canvas-self-host -f docker/docker-compose.yml -f docker/docker-compose.app.yml --profile local-whisper --profile local-llm up -d --wait whisper ollama
+docker compose --env-file .env -p canvas-self-host -f docker/docker-compose.yml -f docker/docker-compose.app.yml --profile local-llm exec -T ollama ollama pull qwen2.5:1.5b
+docker compose --env-file .env -p canvas-self-host -f docker/docker-compose.yml -f docker/docker-compose.app.yml --profile local-llm exec -T ollama ollama run qwen2.5:1.5b --keepalive 15m ''
+docker compose --env-file .env -p canvas-self-host -f docker/docker-compose.yml -f docker/docker-compose.app.yml up -d --no-deps --force-recreate --wait app
+~~~
+
+The first download requires internet access. The empty Ollama prompt loads the model and keeps it available for 15 minutes. This lets a slower CPU load the model before the first meeting request. Check `http://127.0.0.1:9100/health` for `model_loaded: true`. Then open Canvas over localhost or HTTPS, start a meeting with transcription enabled and speak a short test sentence. Check that the transcript and the agenda diagram both appear.
+
+Canvas streams audio to its backend by default. Set `STT_REST_FALLBACK_ENABLED=true` to also allow a same-origin REST upload if the streaming transport is unavailable. To switch speech models, set `LOCAL_WHISPER_MODEL` and recreate the Whisper service. To switch language models, pull the desired Ollama model and update `MEETING_STRUCTURING_LOCAL_MODEL`. Choose a model that returns structured JSON. CPU speed and model size affect live diagram latency.
+
+[faster-whisper base model](https://huggingface.co/Systran/faster-whisper-base) | [Ollama OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility) | [Qwen2.5 1.5B](https://ollama.com/library/qwen2.5:1.5b)
 
 ## Development
 

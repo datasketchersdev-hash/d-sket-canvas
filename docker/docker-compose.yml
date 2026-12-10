@@ -91,9 +91,11 @@ services:
       context: ../services/whisper
       dockerfile: Dockerfile
     environment:
-      WHISPER_MODEL: base
+      WHISPER_MODEL: ${LOCAL_WHISPER_MODEL:-base}
       WHISPER_DEVICE: cpu
       WHISPER_COMPUTE: int8
+    volumes:
+      - whisper_models:/root/.cache/huggingface
     ports:
       - "127.0.0.1:9100:9100"
     healthcheck:
@@ -102,6 +104,21 @@ services:
       timeout: 10s
       retries: 3
       start_period: 60s
+
+  # Local chat-completion service on the Compose network.
+  ollama:
+    profiles: [local-llm]
+    <<: *dsket_infra_service
+    image: ollama/ollama:latest
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    volumes:
+      - ollama_models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
 
   # GPU mode — 운영 서버용 (docker compose --profile gpu up whisper-gpu)
   whisper-gpu:
@@ -149,3 +166,5 @@ volumes:
   postgres_data: {}
   redis_data: {}
   pgadmin_data: {}
+  whisper_models: {}
+  ollama_models: {}

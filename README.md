@@ -2,13 +2,28 @@
 
 D-SKET Canvas is a shared diagram editor for turning meeting conversations into editable diagrams. This repository includes the editor, API server and a self-hosted Docker Compose setup.
 
+## From meeting to diagram
+
+![A sample meeting in D-SKET Canvas. Speech appears in the transcript as agenda cards and connections are added to the canvas.](docs/media/meeting-to-diagram.gif)
+
+Canvas transcribes the conversation and builds an editable agenda diagram as the meeting progresses. This recording uses synthetic speech and is shortened for the README.
+
 ## Run Canvas locally
 
 1. Install Docker with Compose v2. Use Node.js 24 and pnpm 10.33.0 if developing the source.
 2. Copy [.env.example](.env.example) to .env and set distinct random values for DATABASE_PASSWORD, JWT_SECRET, JWT_REFRESH_SECRET, STORAGE_SECRET and AI_ENCRYPTION_KEY.
 3. Follow the [self-hosting guide](docs/dev/self-hosting.md) to initialize PostgreSQL and start Canvas at http://localhost:3000.
 
-The setup uses a private PostgreSQL and Redis network and a persistent local file volume. You can create a local account and edit canvases without third-party credentials. Configure an AI provider and a speech-to-text server to use automated meeting diagrams.
+The setup uses a private PostgreSQL and Redis network and a persistent local file volume. You can create a local account and edit canvases without third-party credentials.
+
+### Download local meeting models
+
+| Task | Local model | Download |
+|---|---|---|
+| Speech transcription | faster-whisper `base` | The optional `local-whisper` service downloads it on first startup. |
+| Agenda and diagram generation | Qwen2.5 1.5B with Ollama | Run `ollama pull qwen2.5:1.5b` in the optional `local-llm` service. |
+
+The models are downloaded from their upstream projects and stored in Docker volumes. Follow the [local model setup](docs/dev/self-hosting.md#local-meeting-models) for the Compose commands and environment variables.
 
 ## Develop the source
 
