@@ -171,9 +171,13 @@ export class AnthropicStructuringProvider implements StructuringProvider {
     const apiKey = this.configService.get<string>('MEETING_STRUCTURING_OPENAI_API_KEY')?.trim();
     const modelId = this.configService.get<string>('MEETING_STRUCTURING_LOCAL_MODEL')?.trim();
     if (!endpoint || !apiKey || !modelId) return null;
+    const configuredTimeout = Number(this.configService.get<string>('MEETING_STRUCTURING_OPENAI_TIMEOUT_MS'));
+    const timeout = Number.isInteger(configuredTimeout) && configuredTimeout >= 1_000 && configuredTimeout <= 300_000
+      ? configuredTimeout
+      : 30_000;
     return {
       provider: 'openai', anthropic: null,
-      openai: new OpenAI({ apiKey, baseURL: endpoint, timeout: 30_000, fetch: operatorFetch }),
+      openai: new OpenAI({ apiKey, baseURL: endpoint, timeout, fetch: operatorFetch }),
       modelId,
     };
   }

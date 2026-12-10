@@ -42,6 +42,7 @@ WHISPER_API_URL=http://whisper:9100
 MEETING_STRUCTURING_PROVIDER=openai
 MEETING_STRUCTURING_OPENAI_BASE_URL=http://ollama:11434/v1
 MEETING_STRUCTURING_OPENAI_API_KEY=ollama
+MEETING_STRUCTURING_OPENAI_TIMEOUT_MS=180000
 MEETING_STRUCTURING_LOCAL_MODEL=qwen2.5:1.5b
 ~~~
 
@@ -56,7 +57,7 @@ docker compose --env-file .env -p canvas-self-host -f docker/docker-compose.yml 
 
 The first download requires internet access. The empty Ollama prompt loads the model and keeps it available for 15 minutes. This lets a slower CPU load the model before the first meeting request. Check `http://127.0.0.1:9100/health` for `model_loaded: true`. Then open Canvas over localhost or HTTPS, start a meeting with transcription enabled and speak a short test sentence. Check that the transcript and the agenda diagram both appear.
 
-Canvas streams audio to its backend by default. Set `STT_REST_FALLBACK_ENABLED=true` to also allow a same-origin REST upload if the streaming transport is unavailable. To switch speech models, set `LOCAL_WHISPER_MODEL` and recreate the Whisper service. To switch language models, pull the desired Ollama model and update `MEETING_STRUCTURING_LOCAL_MODEL`. Choose a model that returns structured JSON. CPU speed and model size affect live diagram latency.
+Canvas streams audio to its backend by default. Set `STT_REST_FALLBACK_ENABLED=true` to also allow a same-origin REST upload if the streaming transport is unavailable. To switch speech models, set `LOCAL_WHISPER_MODEL` and recreate the Whisper service. To switch language models, pull the desired Ollama model and update `MEETING_STRUCTURING_LOCAL_MODEL`. Choose a model that returns structured JSON. CPU speed and model size affect live diagram latency. The example allows up to three minutes per request to the configured meeting model so that slower CPU inference can finish.
 
 [faster-whisper base model](https://huggingface.co/Systran/faster-whisper-base) | [Ollama OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility) | [Qwen2.5 1.5B](https://ollama.com/library/qwen2.5:1.5b)
 

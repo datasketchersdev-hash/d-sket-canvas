@@ -236,6 +236,27 @@ describe('AnthropicStructuringProvider', () => {
       expect(mockOpenAICreate).toHaveBeenCalledTimes(1);
     });
 
+    it.each([
+      ['120000', 120_000],
+      [undefined, 30_000],
+      ['0', 30_000],
+      ['45000.5', 30_000],
+      ['300001', 30_000],
+      ['slow', 30_000],
+    ])('uses the dedicated OpenAI timeout %s as %i ms', (setting, timeout) => {
+      const OpenAI = require('openai').default;
+      new AnthropicStructuringProvider(new ConfigService({
+        MEETING_STRUCTURING_OPENAI_BASE_URL: 'http://canvas-model-relay:18081/v1',
+        MEETING_STRUCTURING_OPENAI_API_KEY: 'meeting-key',
+        MEETING_STRUCTURING_LOCAL_MODEL: 'canvas-diagram-qwen3-8b',
+        MEETING_STRUCTURING_OPENAI_TIMEOUT_MS: setting,
+      }));
+      expect(OpenAI).toHaveBeenLastCalledWith(expect.objectContaining({
+        baseURL: 'http://canvas-model-relay:18081/v1',
+        timeout,
+      }));
+    });
+
     it('uses the dedicated meeting model for text generation if no general provider is configured', async () => {
       const dedicated = new AnthropicStructuringProvider(new ConfigService({
         MEETING_STRUCTURING_OPENAI_BASE_URL: 'http://canvas-model-relay:18081/v1',
